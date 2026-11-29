@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T12:54:46-06:00",
+  "updated": "2026-11-29T05:56:27-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
@@ -26,11 +26,18 @@
           "url": "https://cyprusshippingnews.com/2026/11/27/disruptions-still-dominate-tanker-market-outlook/"
         },
         {
-          "title": "Diesel tanker that capsized off Ibiza: one crew member confirmed dead; no pollution reported so far",
-          "summary": "gCaptain reports at least one crew member died after the diesel-laden tanker capsized and partly sank off Ibiza. Authorities had reported no pollution as of the latest update.",
-          "source": "gCaptain",
-          "date": "2026-11-26",
-          "url": "https://gcaptain.com/crew-member-dies-after-diesel-tanker-capsizes-off-ibiza-no-pollution-so-far/"
+          "title": "EU's 22nd Russia sanctions package, including a ban on Russian-insured tankers, held up by Bulgaria",
+          "summary": "The European Commission's proposed 22nd package would bar tankers insured in Russia and repair services at Russian refineries. The Kyiv Independent reports Bulgaria is withholding its approval in an effort to secure concessions; no adoption date has been set.",
+          "source": "Kyiv Independent / Cyprus Shipping News",
+          "date": "2026-11-27",
+          "url": "https://kyivindependent.com/bulgaria-holding-eus-22nd-russia-sanctions-package-hostage-in-bid-to-extract-concessions/"
+        },
+        {
+          "title": "US-led consortium agrees $10bn deal for Lukoil's international assets",
+          "summary": "Splash247 reports that a US-led group has reached a deal valued at about $10bn for the sanctioned Russian producer's assets outside Russia. Buyer line-up, asset list and regulatory approvals were not detailed in the report summary reviewed.",
+          "source": "Splash247",
+          "date": "2026-11-27",
+          "url": "https://splash247.com/us-led-consortium-strikes-10bn-deal-for-lukoil-international-assets/"
         },
         {
           "title": "Hafnia defers decision on its $687m stake in Torm",
@@ -45,19 +52,26 @@
           "source": "Hellenic Shipping News",
           "date": "2026-11-26",
           "url": "https://www.hellenicshippingnews.com/new-clause-available-for-tanker-ship-to-ship-transfers-and-special-operations/"
-        },
-        {
-          "title": "EU's 22nd Russia sanctions package, including a ban on Russian-insured tankers, held up by Bulgaria",
-          "summary": "The European Commission's proposed 22nd package would bar tankers insured in Russia and repair services at Russian refineries. The Kyiv Independent reports Bulgaria is withholding its approval in an effort to secure concessions; no adoption date has been set.",
-          "source": "Kyiv Independent / Cyprus Shipping News",
-          "date": "2026-11-27",
-          "url": "https://kyivindependent.com/bulgaria-holding-eus-22nd-russia-sanctions-package-hostage-in-bid-to-extract-concessions/"
         }
       ]
     },
     {
       "name": "Shipping, Ports & Security",
       "items": [
+        {
+          "title": "Houthis threaten Jeddah and other Saudi Red Sea ports; coalition warns civilians to leave Ras Isa",
+          "summary": "On Nov 29 the Saudi-led coalition told civilians to evacuate Ras Isa, the main fuel-import port for Houthi-held Yemen in Hodeidah province, and said it was carrying out a military response. The Houthis then said Jeddah and all Saudi Red Sea ports would be targeted and told shipping companies to leave them; a Saudi strike on Ras Isa has not been confirmed by the coalition.",
+          "source": "RTÉ / CBS News",
+          "date": "2026-11-29",
+          "url": "https://www.rte.ie/news/middle-east/2026/1129/1601052-saudi-arabia-yemen/"
+        },
+        {
+          "title": "Gulf of Aden: armed group boards cargo ship 63 nm southwest of Balhaf, then lets it go",
+          "summary": "UKMTO reported on Nov 28 that armed men took control of a cargo vessel about 63 nautical miles southwest of Balhaf, Yemen, before leaving the ship, which then continued its voyage. No group has claimed responsibility and the vessel was not named.",
+          "source": "CBS News (UKMTO)",
+          "date": "2026-11-28",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
+        },
         {
           "title": "CENTCOM: US aircraft disabled Palau-flagged Pacific Archer in Gulf of Oman on Nov 26; six ships disabled since July",
           "summary": "US Central Command said an American aircraft struck the stern of the Pacific Archer, which had left Bandar Abbas, after it ignored repeated warnings while trying to run the blockade; propulsion was disabled and the crew was unharmed. CENTCOM counts six ships disabled and 158 redirected since the blockade resumed in July. Separately, the IRGC claimed one of two tankers attempting a Hormuz transit on Friday hit a mine — this is unverified.",
@@ -73,25 +87,11 @@
           "url": "https://gcaptain.com/hormuz-tanker-traffic-rises-this-month-even-as-attacks-increase/"
         },
         {
-          "title": "Jazan refinery strike kills one worker; coalition says it hit 50 Houthi targets",
-          "summary": "A strike on Saudi Aramco's Jazan refinery on Nov 26 killed a Nepali worker, injured others and caused a fire and temporary shutdown of some operations, according to the Saudi energy ministry; the Saudi-led coalition blamed the Houthis. The coalition said it then destroyed 50 targets in Sanaa, Hodeidah and Saada, including the launcher used in the attack.",
-          "source": "Gulf News",
+          "title": "Eight shipping associations oppose transit fees for international straits",
+          "summary": "A group of eight international shipping associations has asked governments to reject any attempt to charge vessels fees for passing through straits used for international navigation, Splash247 reports.",
+          "source": "Splash247",
           "date": "2026-11-27",
-          "url": "https://gulfnews.com/world/mena/middle-east-tensions-trump-signals-victory-as-iran-offers-kuwait-drone-probe-1.500762639"
-        },
-        {
-          "title": "Abu Dhabi restricts tanker movements over Gulf security",
-          "summary": "Abu Dhabi authorities have placed restrictions on tanker movements in response to rising security risks in Gulf waters. ADNOC also confirmed that a Jordanian crew member missing since the Nov 17 attack on an ADNOC L&S vessel in Hormuz was found dead; two of 11 injured crew remain in care.",
-          "source": "Splash247 / Gulf News",
-          "date": "2026-11-26",
-          "url": "https://splash247.com/abu-dhabi-restricts-tanker-movements-amid-mounting-gulf-security-concerns/"
-        },
-        {
-          "title": "UNCTAD: seaborne trade flat in 2026; IMO confirms 141 attacks in Hormuz region",
-          "summary": "UNCTAD's Review of Maritime Transport 2026 says global maritime trade stalled this year after 1.9% growth in 2025 to 12.3bn tonnes. The IMO has confirmed 141 attacks across Hormuz and the wider Middle East as of Nov 23, with 25 seafarer deaths; late-November Hormuz traffic averaged about 4–28 ships a day against 85–140 before the war. UKMTO logged about 22 incidents in November, 10 involving tankers.",
-          "source": "The National",
-          "date": "2026-11-27",
-          "url": "https://thenationalnews.com/news/uae/2026/11/27/shipping-review-shows-further-pain-ahead-as-disruption-fuels-cost-of-living-crisis"
+          "url": "https://splash247.com/shipping-industry-draws-red-line-on-strait-transit-fees/"
         },
         {
           "title": "Containership sinks off Cuba; one seafarer dead, three missing",
@@ -114,17 +114,24 @@
       "items": [
         {
           "title": "Close Fri Nov 27 (half day): S&P 500 7,297.49 (+1.60%), Dow 50,774.94 (+1.18%), Nasdaq 24,129.50 (+2.31%)",
-          "summary": "In the holiday-shortened session (stocks closed 1 p.m. ET) the S&P 500 rose 114.71 points, the Dow 591.99 and the Nasdaq 543.70, led by a rebound in technology and chip shares (PHLX Semiconductor index +4.69%); all 11 S&P sectors gained on thin volume. For the week the S&P 500 rose 5.6%, the Dow 5.5% and the Nasdaq 6.7%, though recaps note November remains a down month.",
+          "summary": "In the holiday-shortened session (stocks closed 1 p.m. ET) the S&P 500 rose 114.71 points, the Dow 591.99 and the Nasdaq 543.70, led by a rebound in technology and chip shares (PHLX Semiconductor index +4.69%); all 11 S&P sectors gained on thin volume. For the week the S&P 500 rose 5.6%, the Dow 5.5% and the Nasdaq 6.7%, though recaps note November remains a down month. Markets were closed for the weekend; trading resumes Monday, Nov 30.",
           "source": "Investrade / Capp Notes",
           "date": "2026-11-27",
           "url": "https://investrade.com/market-review-november-27-2026/"
         },
         {
           "title": "Oil Friday: WTI settles $83.08 (−0.72%), Brent January $95.44 (+0.88%); US natural gas +6.8% to $3.491",
-          "summary": "Capp Notes' closing recap gives WTI at $83.08 and Brent at $95.44 for Friday, with WTI posting a fourth weekly loss; other recaps show differing figures for the thin holiday trade, so treat these as provisional. US natural gas futures rose 6.79% to $3.491/MMBtu. OPEC+ meets Sunday, Nov 29, and Reuters reported output targets are expected to stay unchanged through at least Q1 2027, an agreement described as in principle, not final.",
+          "summary": "Capp Notes' closing recap gives WTI at $83.08 and Brent at $95.44 for Friday, with WTI posting a fourth weekly loss; other recaps show differing figures for the thin holiday trade, so treat these as provisional. US natural gas futures rose 6.79% to $3.491/MMBtu.",
           "source": "Capp Notes / Eurasia Business News (Reuters)",
           "date": "2026-11-27",
           "url": "https://cappnotes.substack.com/p/closing-look-friday-november-27-2026"
+        },
+        {
+          "title": "OPEC+ ministers meet Nov 29; delegates point to a rollover of current quotas",
+          "summary": "OPEC+ holds a virtual ministerial meeting on Sunday, Nov 29, alongside its monitoring committee, with 2027 production baselines still tied to an unfinished capacity assessment. According to two delegates cited by Rio Times, a one-month rollover of current limits into January is under discussion, and Reuters earlier reported an in-principle agreement to hold targets through Q1 2027; OPEC had not confirmed any outcome at the time of this update. Reference targets include Saudi Arabia at 10.5 mb/d and Russia at 9.9 mb/d.",
+          "source": "Rio Times / Wisevoter (APA)",
+          "date": "2026-11-29",
+          "url": "https://www.riotimesonline.com/opec-plus-weighs-january-oil-quota-rollover-2026"
         },
         {
           "title": "10-year Treasury yield 4.94% (+9 bp); markets price near-certain 25 bp Fed hike at Dec 8–9 meeting",
@@ -134,11 +141,11 @@
           "url": "https://cappnotes.substack.com/p/closing-look-friday-november-27-2026"
         },
         {
-          "title": "Dollar index 104.04 (+0.36%); yen at 159.55; Brazil's real gains about 4% on finance minister pick",
-          "summary": "The dollar index ended near 104.04 after touching a 22-month high of 104.53 earlier in the week; EUR/USD was 1.0939 and USD/JPY 159.55. USD/BRL fell 3.97% to 5.5156 after President Lula named Bradesco chairman Luiz Carlos Trabuco as finance minister. Gold futures rose 3.75% to $3,668.50, silver 9.11% to $43.70 and copper 5.03% to $5.60/lb.",
-          "source": "Capp Notes / Investrade",
+          "title": "Week ahead: November jobs report Friday, Dec 4; Fed meets Dec 8–9",
+          "summary": "The November payrolls report is due Friday, Dec 4, with forecasts of about +90,000 jobs and a 4.1% unemployment rate, after +165,000 in October. The report is the last major data point before the Dec 8–9 FOMC meeting, where a quarter-point hike is widely expected; Governor Waller has argued for a half-point move. The S&P 500 is about 8% below its Oct 6 record and the Nasdaq more than 14% below.",
+          "source": "QNC News",
           "date": "2026-11-27",
-          "url": "https://cappnotes.substack.com/p/closing-look-friday-november-27-2026"
+          "url": "https://qncnews.com/2026/11/27/wall-street-faces-jobs-data-and-a-federal-reserve-meeting-after-sliding-from-record-highs/"
         },
         {
           "title": "Deals and data: Targa in talks to buy Kinetik; US October goods trade deficit widens to $149.5bn",
@@ -148,9 +155,9 @@
           "url": "https://investrade.com/market-review-november-27-2026/"
         },
         {
-          "title": "Asia and Europe Friday: Kospi +4.34%, Shanghai +3.73%, Nikkei +2.11%; Stoxx 600 +1.08%",
-          "summary": "Asian markets rose after Beijing pledged support for equities: the Nikkei 225 closed at 58,711.11, the Hang Seng at 22,694.77 (+2.11%), the Shanghai Composite at 3,606.49 and the Kospi at 4,915.68, while India's Nifty 50 fell 1.07%. Europe's Stoxx 600 gained 1.08% to 643.85.",
-          "source": "Capp Notes",
+          "title": "Dollar index 104.04 (+0.36%); yen at 159.55; Brazil's real gains about 4% on finance minister pick",
+          "summary": "The dollar index ended near 104.04 after touching a 22-month high of 104.53 earlier in the week; EUR/USD was 1.0939 and USD/JPY 159.55. USD/BRL fell 3.97% to 5.5156 after President Lula named Bradesco chairman Luiz Carlos Trabuco as finance minister. Gold futures rose 3.75% to $3,668.50, silver 9.11% to $43.70 and copper 5.03% to $5.60/lb.",
+          "source": "Capp Notes / Investrade",
           "date": "2026-11-27",
           "url": "https://cappnotes.substack.com/p/closing-look-friday-november-27-2026"
         }
@@ -160,59 +167,66 @@
       "name": "World",
       "items": [
         {
-          "title": "Iran says Hormuz could reopen within two days if US conditions are met, including lifting the blockade",
-          "summary": "Euronews reports the Iranian side has said the Strait of Hormuz could reopen within two days if its demands — among them an end to the US naval blockade — are accepted.",
-          "source": "Euronews",
+          "title": "Pakistan to send troops to reinforce Saudi defenses as Houthi missile fire continues",
+          "summary": "Pakistan's military said on Nov 29 it will deploy troops to Saudi Arabia under existing defense arrangements, without giving numbers, tasks or timing; the move follows a trilateral Pakistan–Turkey–Saudi meeting in Islamabad two days earlier. Saudi Arabia reported intercepting five ballistic missiles in 12 hours on Nov 28 and a missile aimed at Riyadh overnight.",
+          "source": "CBS News",
+          "date": "2026-11-29",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
+        },
+        {
+          "title": "Houthis claim strikes on Riyadh airport and Saudi energy sites; Riyadh has not confirmed",
+          "summary": "The Houthis said on Nov 28 they targeted King Khalid International Airport, the Jazan refinery, the Hawiyah gas plant and the Al-Shuqaiq and Jazan power stations; these claims are unverified. The coalition said it carried out a retaliatory operation against Houthi missile and drone assets but gave no locations or casualty figures.",
+          "source": "Daily News Egypt",
           "date": "2026-11-28",
-          "url": "https://www.euronews.com/2026/11/28/us-military-fires-at-a-ship-that-violated-blockade-of-iranian-ports"
+          "url": "https://africa.dailynewsegypt.com/world-news-today-riyadh-airport/"
         },
         {
-          "title": "Drone attack in Kuwait kills two Italian technicians; Iran denies role and offers joint probe",
-          "summary": "A drone struck an air-defence system in Kuwait, injuring four people; two Italians working for Rheinmetall Italia later died. Iran's military denied involvement and Foreign Minister Abbas Araghchi offered a joint investigation with Kuwait and Italy. Saudi Arabia and the UK condemned the attack, and EU Commission President Ursula von der Leyen called for more pressure on Iran.",
-          "source": "Gulf News",
-          "date": "2026-11-27",
-          "url": "https://gulfnews.com/world/mena/middle-east-tensions-trump-signals-victory-as-iran-offers-kuwait-drone-probe-1.500762639"
-        },
-        {
-          "title": "Russia launches 162 drones overnight as Ukraine marks Holodomor Remembrance Day",
-          "summary": "Ukraine's air force said Russia launched 162 drones from the evening of Nov 27, 74 of them jet-powered, and that 141 were shot down or suppressed; impacts were recorded at 13 locations. Officials report the toll in Nizhyn rose to three dead and seven injured. Figures are from Ukrainian official sources compiled in a secondary summary.",
-          "source": "The Wire Tap (Ukrainian official data)",
+          "title": "Iran's army chief says Hormuz stays closed until Tehran's conditions are met; rial at record low",
+          "summary": "Iran's army chief said via Mehr that the strait will remain closed until Iran's terms are accepted, and Iranian air defenses claimed to have downed a US drone over the strait, which the US has not confirmed. Reuters, citing Bonbast, put the rial at a record low of about 2.99 million per US dollar.",
+          "source": "Daily News Egypt (Mehr, Reuters)",
           "date": "2026-11-28",
-          "url": "https://thechrissampson.substack.com/p/ukraine-daily-november-28-2026-russia"
+          "url": "https://africa.dailynewsegypt.com/world-news-today-riyadh-airport/"
         },
         {
-          "title": "Ukraine halts electricity exports as Russian strikes strain the power grid",
-          "summary": "Ukraine has stopped exporting electricity as repeated Russian attacks on energy infrastructure strain its grid; Russian strikes over the previous day killed six people and injured 25, with outages in six regions.",
-          "source": "Kyiv Independent",
-          "date": "2026-11-27",
-          "url": "https://kyivindependent.com/ukraine-stops-electricity-exports-as-russian-attacks-strain-power-grid/"
+          "title": "Ukraine strikes oil sites in Rostov and Samara; Russia launches 162 drones overnight",
+          "summary": "The Institute for the Study of War's Nov 28 assessment reports Ukrainian strikes on oil infrastructure in Russia's Rostov and Samara oblasts overnight Nov 27–28, while Russia sent 162 drones against Ukraine. ISW recorded no confirmed advances by either side on Nov 28.",
+          "source": "Kyiv Post (ISW)",
+          "date": "2026-11-29",
+          "url": "https://www.kyivpost.com/post/91508"
         },
         {
-          "title": "Trump adds Ukraine to a warning against widening the war, departing from a joint NATO statement",
-          "summary": "The Kyiv Independent reports President Trump's statement cautioning against expanding the conflict also named Ukraine, a difference from the wording of the joint NATO statement.",
-          "source": "Kyiv Independent",
-          "date": "2026-11-27",
-          "url": "https://kyivindependent.com/trump-adds-ukraine-to-warning-against-expanding-war-diverging-from-joint-nato-statement/"
+          "title": "Spain votes in a snap general election called over housing costs",
+          "summary": "Spaniards vote on Sunday, Nov 29, in an early general election called by Prime Minister Pedro Sánchez in October amid pressure over housing; pre-election polls showed the conservative PP well ahead, with the far-right Vox a possible partner. Results are expected Sunday evening European time.",
+          "source": "The Star / AP via Plain News",
+          "date": "2026-11-29",
+          "url": "https://www.thestar.com.my/news/world/2026/11/09/spain039s-right-well-ahead-in-polls-for-november-29-election"
         },
         {
-          "title": "EU budget summit ends without agreement",
-          "summary": "An EU leaders' summit on the bloc's budget broke up without a deal on Nov 27, with leaders holding to their positions, Euronews reports. Spain holds a general election on Sunday, Nov 29.",
-          "source": "Euronews",
-          "date": "2026-11-27",
-          "url": "https://www.euronews.com/2026/11/27/europe-tonight-eu-budget-summit-collapses-as-spain-braces-for-vote-and-uk-unveils-deal"
+          "title": "Netanyahu offers Eisenkot first turn as prime minister in a rotation government",
+          "summary": "Prime Minister Netanyahu offered opposition leader Gadi Eisenkot the first term in a rotating unity government. Eisenkot has agreements with parties holding 36 of the Knesset's 120 seats, short of the 61 needed, and faces a Dec 6 deadline to form a coalition; Likud was due to meet his team on Sunday.",
+          "source": "Daily News Egypt",
+          "date": "2026-11-28",
+          "url": "https://africa.dailynewsegypt.com/world-news-today-riyadh-airport/"
         },
         {
-          "title": "Bundestag approves record 2027 budget with €210bn borrowing, including nearly €12bn for Ukraine",
-          "summary": "German lawmakers passed the 2027 federal budget with record net borrowing of €210 billion. The plan includes close to €12 billion in support for Ukraine.",
-          "source": "Euronews / Kyiv Independent",
-          "date": "2026-11-27",
-          "url": "https://www.euronews.com/2026/11/27/german-bundestag-approves-record-2027-budget-as-borrowing-hits-210bn"
+          "title": "Supreme Court agrees to review state and local assault-weapons bans",
+          "summary": "The US Supreme Court has agreed to hear a case on whether state and local bans on assault-style weapons, including AR-15 variants, are consistent with the Second Amendment, AP reports.",
+          "source": "AP via Plain News",
+          "date": "2026-11-29",
+          "url": "https://plain.news/"
         }
       ]
     },
     {
       "name": "Sports",
       "items": [
+        {
+          "title": "Texans (4–6) host Ravens (4–7) today at noon CT on CBS; Danielle Hunter ruled out",
+          "summary": "Houston's final injury report rules out DE Danielle Hunter (hamstring), WR Kayshon Boutte (hip), TE Brevin Jordan (finger/foot) and C/G Keylan Rutledge (neck/shoulder); LB Jake Hummel is questionable, and Sheldon Rankins is off the report after a full Friday practice. Baltimore is without DT Nnamdi Madubuike, S Jaylinn Hawkins and G Vega Ioane. Houston then plays at Pittsburgh on Dec 6 at 7:20 pm CT.",
+          "source": "Houston Texans / NFL.com",
+          "date": "2026-11-27",
+          "url": "https://www.houstontexans.com/news/week-12-injury-report-texans-vs-ravens"
+        },
         {
           "title": "Steelers 27, Broncos 5: Denver falls to 8–3; next vs Dolphins Sun Dec 6, 3:05 pm CT",
           "summary": "Pittsburgh scored two defensive touchdowns — a fumble recovery in the end zone and a Jalen Ramsey interception return — and led 24–5 at halftime. Bo Nix went 22 of 40 for 169 yards with two interceptions and a lost fumble. At 8–3, SB Nation says Denver still leads Kansas City in the AFC West on a common-opponents tiebreaker; ESPN notes Denver is two games behind Buffalo for the AFC's top seed.",
@@ -221,25 +235,11 @@
           "url": "https://www.espn.com/nfl/story/_/id/50599095/steelers-beat-broncos-black-friday-two-defensive-touchdowns"
         },
         {
-          "title": "Texans (4–6) host Ravens (4–7) Sunday at noon CT on CBS; Hunter questionable",
-          "summary": "Houston hosts Baltimore on Nov 29; the Ravens arrive on a six-game losing streak and, per AP, without Lamar Jackson. On ESPN's injury report Danielle Hunter (hamstring), Dalton Schultz (illness), Kayshon Boutte (hip), Sheldon Rankins (ankle) and Woody Marks (concussion) are questionable for Houston; Derrick Henry (concussion) is questionable for Baltimore. The Texans then play at Pittsburgh on Dec 6 at 7:20 pm CT.",
-          "source": "ESPN (AP)",
-          "date": "2026-11-28",
-          "url": "https://www.espn.com/nfl/game/_/gameId/401873085/ravens-texans"
-        },
-        {
-          "title": "Davis Cup: defending champion Italy beats Czechia to reach a fourth straight final",
-          "summary": "Italy defeated Czechia in Friday's semifinal in Bologna to advance to Sunday's championship tie; Lorenzo Musetti had won the opening rubber over Jakub Mensik 6-3, 6-4. Full rubber scores were not available in the sources checked.",
-          "source": "Davis Cup / Tennis Majors",
-          "date": "2026-11-27",
-          "url": "https://www.daviscup.com/en/news/italy-v-czechia-semifinal-recap"
-        },
-        {
-          "title": "Davis Cup: Spain beats Great Britain 2–0 in Bologna to set up a final rematch with Italy",
-          "summary": "Rafael Jodar opened the semifinal at BolognaFiere Arena by defeating Cameron Norrie 6-2 7-5, and Carlos Alcaraz then closed out the tie against Arthur Fery (set scores not given in the sources read). Spain, captained by David Ferrer, meets defending champion Italy in Sunday's final (Nov 29, scheduled 8 am CT); Italy is without the injured Jannik Sinner.",
-          "source": "BBC Sport via Yahoo Sports / LTA / Reuters via Arab News",
-          "date": "2026-11-28",
-          "url": "https://sports.yahoo.com/tennis/articles/gb-miss-davis-cup-final-144348407.html"
+          "title": "Davis Cup final today: Italy vs Spain in Bologna at 8 am CT",
+          "summary": "Three-time defending champion Italy (captain Filippo Volandri) meets Spain (captain David Ferrer) in Sunday's final, scheduled for 15:00 CET / 8:00 am CT. Italy beat Czechia and Spain beat Great Britain 2–0 in the semifinals; Italy is without the injured Jannik Sinner, while Spain's squad includes Carlos Alcaraz. Rubber nominations were not yet confirmed at the time of this update.",
+          "source": "VAVEL",
+          "date": "2026-11-29",
+          "url": "https://www.vavel.com/en/more-sport/2026/11/29/tennis/1281340-italy-vs-spain-live-score-updates-davis-cup-final-tennis-results.html"
         }
       ]
     }
