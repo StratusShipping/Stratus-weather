@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T05:56:27-06:00",
+  "updated": "2026-11-29T12:49:39-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
@@ -59,6 +59,13 @@
       "name": "Shipping, Ports & Security",
       "items": [
         {
+          "title": "Iran's IRGC Navy says two tankers struck mines in the Strait of Hormuz on Sunday",
+          "summary": "Citing Tasnim, Iran's Revolutionary Guards Navy said one tanker carrying more than 2 million barrels of crude hit a mine north of Oman's Khasab and a second hit a mine in the eastern part of the strait while exiting. The claims have not been independently verified, and vessel names were not given.",
+          "source": "Middle East Eye (Tasnim)",
+          "date": "2026-11-29",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-two-tankers-hit-naval-mines-strait-hormuz"
+        },
+        {
           "title": "Houthis threaten Jeddah and other Saudi Red Sea ports; coalition warns civilians to leave Ras Isa",
           "summary": "On Nov 29 the Saudi-led coalition told civilians to evacuate Ras Isa, the main fuel-import port for Houthi-held Yemen in Hodeidah province, and said it was carrying out a military response. The Houthis then said Jeddah and all Saudi Red Sea ports would be targeted and told shipping companies to leave them; a Saudi strike on Ras Isa has not been confirmed by the coalition.",
           "source": "RTÉ / CBS News",
@@ -99,13 +106,6 @@
           "source": "Splash247",
           "date": "2026-11-27",
           "url": "https://splash247.com/one-dead-three-missing-as-boxship-sinks-off-cuba/"
-        },
-        {
-          "title": "Lower Mississippi at New Orleans: Coast Guard safety zone remains through Dec 11",
-          "summary": "The Coast Guard's safety zone for the salvage of a river cruise ship after its collision with a tanker near New Orleans remains in place through Dec 11, with traffic restrictions on that stretch of the river.",
-          "source": "gCaptain",
-          "date": "2026-11-18",
-          "url": "https://gcaptain.com/coast-guard-restricts-mississippi-river-traffic-for-monthlong-cruise-ship-salvage/"
         }
       ]
     },
@@ -127,11 +127,11 @@
           "url": "https://cappnotes.substack.com/p/closing-look-friday-november-27-2026"
         },
         {
-          "title": "OPEC+ ministers meet Nov 29; delegates point to a rollover of current quotas",
-          "summary": "OPEC+ holds a virtual ministerial meeting on Sunday, Nov 29, alongside its monitoring committee, with 2027 production baselines still tied to an unfinished capacity assessment. According to two delegates cited by Rio Times, a one-month rollover of current limits into January is under discussion, and Reuters earlier reported an in-principle agreement to hold targets through Q1 2027; OPEC had not confirmed any outcome at the time of this update. Reference targets include Saudi Arabia at 10.5 mb/d and Russia at 9.9 mb/d.",
-          "source": "Rio Times / Wisevoter (APA)",
+          "title": "OPEC+ ends Nov 29 meeting without agreeing 2027 output baselines",
+          "summary": "OPEC+ did not settle 2027 production decisions after Iraq disputed a production-capacity assessment; the group's statement lists no 2027 quotas and defers the matter to its June 2027 meeting or earlier, with current targets left in place. Rystad Energy estimates a 2027 supply surplus of about 5 million b/d. Delegate accounts are via Reuters.",
+          "source": "TimesLIVE (Reuters)",
           "date": "2026-11-29",
-          "url": "https://www.riotimesonline.com/opec-plus-weighs-january-oil-quota-rollover-2026"
+          "url": "https://www.timeslive.co.za/news/world/2026-11-29-opec-fails-to-agree-on-key-2027-decisions-as-rifts-emerge/"
         },
         {
           "title": "10-year Treasury yield 4.94% (+9 bp); markets price near-certain 25 bp Fed hike at Dec 8–9 meeting",
@@ -195,11 +195,11 @@
           "url": "https://www.kyivpost.com/post/91508"
         },
         {
-          "title": "Spain votes in a snap general election called over housing costs",
-          "summary": "Spaniards vote on Sunday, Nov 29, in an early general election called by Prime Minister Pedro Sánchez in October amid pressure over housing; pre-election polls showed the conservative PP well ahead, with the far-right Vox a possible partner. Results are expected Sunday evening European time.",
-          "source": "The Star / AP via Plain News",
+          "title": "Spain's snap election: turnout 68.14% at 6 pm, results pending",
+          "summary": "Turnout in Sunday's snap general election reached 68.14% at 18:00 local time, about 15 points above the same hour in July 2023, with 350 Congress seats and 209 Senate seats at stake. Polls had favored the conservatives; official counts were not yet available at the time of this update.",
+          "source": "Demócrata / Anadolu Agency",
           "date": "2026-11-29",
-          "url": "https://www.thestar.com.my/news/world/2026/11/09/spain039s-right-well-ahead-in-polls-for-november-29-election"
+          "url": "https://www.democrata.es/en/politics/participation-at-6-00-p-m-reaches-a-historic-high-of-68-1/"
         },
         {
           "title": "Netanyahu offers Eisenkot first turn as prime minister in a rotation government",
@@ -221,10 +221,10 @@
       "name": "Sports",
       "items": [
         {
-          "title": "Texans (4–6) host Ravens (4–7) today at noon CT on CBS; Danielle Hunter ruled out",
-          "summary": "Houston's final injury report rules out DE Danielle Hunter (hamstring), WR Kayshon Boutte (hip), TE Brevin Jordan (finger/foot) and C/G Keylan Rutledge (neck/shoulder); LB Jake Hummel is questionable, and Sheldon Rankins is off the report after a full Friday practice. Baltimore is without DT Nnamdi Madubuike, S Jaylinn Hawkins and G Vega Ioane. Houston then plays at Pittsburgh on Dec 6 at 7:20 pm CT.",
+          "title": "Texans (4–6) vs Ravens (4–7) under way in Houston; kickoff was noon CT on CBS",
+          "summary": "Houston hosts Baltimore this afternoon with Danielle Hunter ruled out. No final score was available at the time of this update; the result and updated AFC South standing will follow in the next refresh.",
           "source": "Houston Texans / NFL.com",
-          "date": "2026-11-27",
+          "date": "2026-11-29",
           "url": "https://www.houstontexans.com/news/week-12-injury-report-texans-vs-ravens"
         },
         {
@@ -235,11 +235,11 @@
           "url": "https://www.espn.com/nfl/story/_/id/50599095/steelers-beat-broncos-black-friday-two-defensive-touchdowns"
         },
         {
-          "title": "Davis Cup final today: Italy vs Spain in Bologna at 8 am CT",
-          "summary": "Three-time defending champion Italy (captain Filippo Volandri) meets Spain (captain David Ferrer) in Sunday's final, scheduled for 15:00 CET / 8:00 am CT. Italy beat Czechia and Spain beat Great Britain 2–0 in the semifinals; Italy is without the injured Jannik Sinner, while Spain's squad includes Carlos Alcaraz. Rubber nominations were not yet confirmed at the time of this update.",
-          "source": "VAVEL",
+          "title": "Davis Cup final in progress: Italy vs Spain in Bologna",
+          "summary": "Italy, seeking a fourth straight title without Jannik Sinner, opened against Spain with Lorenzo Musetti vs Rafael Jodar, followed by Carlos Alcaraz vs Flavio Cobolli. Italy reached the final by beating Czechia 2–1; Spain beat Great Britain 2–0 and Austria 2–0. No final result was available at the time of this update.",
+          "source": "Yahoo Sports / TennisRace",
           "date": "2026-11-29",
-          "url": "https://www.vavel.com/en/more-sport/2026/11/29/tennis/1281340-italy-vs-spain-live-score-updates-davis-cup-final-tennis-results.html"
+          "url": "https://sports.yahoo.com/tennis/articles/davis-cup-finals-2026-final-142019819.html"
         }
       ]
     }
