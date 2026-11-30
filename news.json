@@ -1,9 +1,16 @@
 {
-  "updated": "2026-11-29T12:49:39-06:00",
+  "updated": "2026-11-30T05:55:57-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
       "items": [
+        {
+          "title": "Nordic American Tankers Q3: TCE $51,400/day; Q4 about 85% booked near $102,600/day",
+          "summary": "NAT reported a Q3 2026 net result of $24.8 million, including a gain on a vessel sale, versus a $2.8 million loss a year earlier, with average TCE of $51,400 per day per ship. It says about 85% of Q4 days are booked at around $102,600 per day and raised the quarterly dividend to $0.32 (from $0.27), payable Dec 21. Off-hire was 13% in Q3, partly due to a vessel damaged by drones in the Black Sea. Figures are company-reported.",
+          "source": "Nordic American Tankers (GlobeNewswire)",
+          "date": "2026-11-30",
+          "url": "https://www.globenewswire.com/news-release/2026/11/30/3411758/0/en/nordic-american-tankers-ltd-nyse-nat-report-as-per-september-30-2026-onward-and-upward-excellent-prospects-for-nat.html"
+        },
         {
           "title": "Kpler/Baltic week: USG–UKC MR (TC14) falls 40% to $6.81/bbl; US Gulf Aframax (TD25) doubles to $17.51/bbl",
           "summary": "Kpler's weekly freight review, using Baltic Exchange assessments, has MR US Gulf–UK Continent (TC14) at $6.81/bbl, down $4.61 from $11.43 at the start of the week; TC2 UKC–USAC eased $0.27 to $3.44/bbl and TC11 Korea–Singapore fell $1.28 to $4.19/bbl. LR2 MEG–Japan (TC1) rose $0.83 to $26.58/bbl. On the dirty side, Aframax USG–UKC (TD25) roughly doubled to $17.51/bbl as US Gulf Aframax loadings hit a record 2.6 mb/d in November, while VLCC MEG–China (TD3C) held near $29.62/bbl.",
@@ -26,6 +33,13 @@
           "url": "https://cyprusshippingnews.com/2026/11/27/disruptions-still-dominate-tanker-market-outlook/"
         },
         {
+          "title": "Chemical tanker Med Emre capsizes off Ibiza with diesel cargo; one crew member dead",
+          "summary": "The Malta-flagged chemical tanker Med Emre capsized about 30 nm off Ibiza carrying up to 7,000 t of diesel. All 17 crew were recovered but one died; no pollution had been reported at the time of the gCaptain report, which was carried in InterManager's Nov 30 digest.",
+          "source": "gCaptain (via InterManager)",
+          "date": "2026-11-30",
+          "url": "https://gcaptain.com/crew-member-dies-after-diesel-tanker-capsizes-off-ibiza-no-pollution-so-far/"
+        },
+        {
           "title": "EU's 22nd Russia sanctions package, including a ban on Russian-insured tankers, held up by Bulgaria",
           "summary": "The European Commission's proposed 22nd package would bar tankers insured in Russia and repair services at Russian refineries. The Kyiv Independent reports Bulgaria is withholding its approval in an effort to secure concessions; no adoption date has been set.",
           "source": "Kyiv Independent / Cyprus Shipping News",
@@ -38,20 +52,6 @@
           "source": "Splash247",
           "date": "2026-11-27",
           "url": "https://splash247.com/us-led-consortium-strikes-10bn-deal-for-lukoil-international-assets/"
-        },
-        {
-          "title": "Hafnia defers decision on its $687m stake in Torm",
-          "summary": "Hafnia has postponed a decision on what to do with its Torm shareholding, valued at about $687m, according to Splash. Torm previously rejected Hafnia's all-share merger proposals, and Hafnia had said with its Q3 results that it planned to distribute Torm shares as an extraordinary dividend; no new timetable was given in the headline report.",
-          "source": "Splash247",
-          "date": "2026-11-26",
-          "url": "https://splash247.com/hafnia-pushes-back-decision-on-687m-torm-stake/"
-        },
-        {
-          "title": "BIMCO issues tanker clause putting STS transfer costs and risks on charterers",
-          "summary": "BIMCO has published a standard clause for tanker charter parties covering ship-to-ship transfers and special operations. It assigns the related costs and risks to charterers while preserving the master's authority over vessel safety.",
-          "source": "Hellenic Shipping News",
-          "date": "2026-11-26",
-          "url": "https://www.hellenicshippingnews.com/new-clause-available-for-tanker-ship-to-ship-transfers-and-special-operations/"
         }
       ]
     },
@@ -59,11 +59,25 @@
       "name": "Shipping, Ports & Security",
       "items": [
         {
-          "title": "Iran's IRGC Navy says two tankers struck mines in the Strait of Hormuz on Sunday",
-          "summary": "Citing Tasnim, Iran's Revolutionary Guards Navy said one tanker carrying more than 2 million barrels of crude hit a mine north of Oman's Khasab and a second hit a mine in the eastern part of the strait while exiting. The claims have not been independently verified, and vessel names were not given.",
-          "source": "Middle East Eye (Tasnim)",
-          "date": "2026-11-29",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-two-tankers-hit-naval-mines-strait-hormuz"
+          "title": "IRGC says three tankers hit mines in Hormuz on Sunday; claims not independently confirmed",
+          "summary": "Iranian state media quoted the IRGC as saying three oil tankers struck naval mines in the Strait of Hormuz on Nov 29, two in the morning (one north of Khasab, Oman, and one in the eastern strait) and a third about 2 km off Ghanam Island that was later abandoned. No vessel names or flags were given, and the reports did not include independent confirmation. Iran's navy blamed the ships for using routes it called unauthorized.",
+          "source": "Al Jazeera / ABC News",
+          "date": "2026-11-30",
+          "url": "https://aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says"
+        },
+        {
+          "title": "CENTCOM says it destroyed an Iranian drone boat trying to lay mines; US blockade of Iranian ports continues",
+          "summary": "US Central Command said it struck an Iranian unmanned surface vessel launched by the IRGC to lay sea mines, before any mines were laid. CENTCOM said it does not accept Iran's claim that the strait is closed, that shipping is moving under US protection, and that its blockade of Iranian ports in the Gulf and Gulf of Oman remains in place.",
+          "source": "ABC News",
+          "date": "2026-11-30",
+          "url": "https://www.goodmorningamerica.com/news/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands-138369648"
+        },
+        {
+          "title": "Splash: tanker strikes in Hormuz reach 17 this month",
+          "summary": "Splash247 tallies 17 tankers struck in and around the Strait of Hormuz during November, a count made before the latest IRGC mine claims of Nov 29.",
+          "source": "Splash247",
+          "date": "2026-11-27",
+          "url": "https://splash247.com/hormuz-tanker-strike-tally-hits-17-this-month/"
         },
         {
           "title": "Houthis threaten Jeddah and other Saudi Red Sea ports; coalition warns civilians to leave Ras Isa",
@@ -73,13 +87,6 @@
           "url": "https://www.rte.ie/news/middle-east/2026/1129/1601052-saudi-arabia-yemen/"
         },
         {
-          "title": "Gulf of Aden: armed group boards cargo ship 63 nm southwest of Balhaf, then lets it go",
-          "summary": "UKMTO reported on Nov 28 that armed men took control of a cargo vessel about 63 nautical miles southwest of Balhaf, Yemen, before leaving the ship, which then continued its voyage. No group has claimed responsibility and the vessel was not named.",
-          "source": "CBS News (UKMTO)",
-          "date": "2026-11-28",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
-        },
-        {
           "title": "CENTCOM: US aircraft disabled Palau-flagged Pacific Archer in Gulf of Oman on Nov 26; six ships disabled since July",
           "summary": "US Central Command said an American aircraft struck the stern of the Pacific Archer, which had left Bandar Abbas, after it ignored repeated warnings while trying to run the blockade; propulsion was disabled and the crew was unharmed. CENTCOM counts six ships disabled and 158 redirected since the blockade resumed in July. Separately, the IRGC claimed one of two tankers attempting a Hormuz transit on Friday hit a mine — this is unverified.",
           "source": "Al Jazeera (AP) / RTÉ (AFP)",
@@ -87,11 +94,11 @@
           "url": "https://www.aljazeera.com/news/2026/11/27/us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade"
         },
         {
-          "title": "Vortexa: Hormuz tanker traffic rose in November even as attacks on ships increased",
-          "summary": "Vortexa tracking data cited by gCaptain show tanker transits of the Strait of Hormuz climbed this month despite a rise in attacks on vessels; Splash247 separately counts 17 tanker strikes in the area so far in November.",
-          "source": "gCaptain / Splash247",
-          "date": "2026-11-26",
-          "url": "https://gcaptain.com/hormuz-tanker-traffic-rises-this-month-even-as-attacks-increase/"
+          "title": "Return of container lines to Suez is congesting European ports, Davies Turner says",
+          "summary": "UK forwarder Davies Turner says the return of container services to the Suez Canal route is bunching arrivals at European ports, causing congestion and delays on Asia–UK shipments.",
+          "source": "Cyprus Shipping News",
+          "date": "2026-11-27",
+          "url": "https://cyprusshippingnews.com/2026/11/27/return-of-container-shipping-to-suez-canal-is-causing-european-port-congestion-and-impacting-asia-uk-shipments-says-davies-turner/"
         },
         {
           "title": "Eight shipping associations oppose transit fees for international straits",
@@ -99,13 +106,6 @@
           "source": "Splash247",
           "date": "2026-11-27",
           "url": "https://splash247.com/shipping-industry-draws-red-line-on-strait-transit-fees/"
-        },
-        {
-          "title": "Containership sinks off Cuba; one seafarer dead, three missing",
-          "summary": "Splash247 reports a boxship sank off Cuba, leaving one crew member dead and three missing. Vessel details and cause were not available in the listing reviewed.",
-          "source": "Splash247",
-          "date": "2026-11-27",
-          "url": "https://splash247.com/one-dead-three-missing-as-boxship-sinks-off-cuba/"
         }
       ]
     },
@@ -113,18 +113,25 @@
       "name": "Markets",
       "items": [
         {
-          "title": "Close Fri Nov 27 (half day): S&P 500 7,297.49 (+1.60%), Dow 50,774.94 (+1.18%), Nasdaq 24,129.50 (+2.31%)",
+          "title": "Latest close (Fri Nov 27, half day): S&P 500 7,297.49 (+1.60%), Dow 50,774.94 (+1.18%), Nasdaq 24,129.50 (+2.31%)",
           "summary": "In the holiday-shortened session (stocks closed 1 p.m. ET) the S&P 500 rose 114.71 points, the Dow 591.99 and the Nasdaq 543.70, led by a rebound in technology and chip shares (PHLX Semiconductor index +4.69%); all 11 S&P sectors gained on thin volume. For the week the S&P 500 rose 5.6%, the Dow 5.5% and the Nasdaq 6.7%, though recaps note November remains a down month. Markets were closed for the weekend; trading resumes Monday, Nov 30.",
           "source": "Investrade / Capp Notes",
           "date": "2026-11-27",
           "url": "https://investrade.com/market-review-november-27-2026/"
         },
         {
-          "title": "Oil Friday: WTI settles $83.08 (−0.72%), Brent January $95.44 (+0.88%); US natural gas +6.8% to $3.491",
-          "summary": "Capp Notes' closing recap gives WTI at $83.08 and Brent at $95.44 for Friday, with WTI posting a fourth weekly loss; other recaps show differing figures for the thin holiday trade, so treat these as provisional. US natural gas futures rose 6.79% to $3.491/MMBtu.",
-          "source": "Capp Notes / Eurasia Business News (Reuters)",
-          "date": "2026-11-27",
-          "url": "https://cappnotes.substack.com/p/closing-look-friday-november-27-2026"
+          "title": "Monday pre-market: S&P 500 futures about +0.5%, Nasdaq-100 +0.8–1.2%, Dow +0.2%",
+          "summary": "As of early Monday, Nov 30, US index futures were higher as AI-linked shares extended Friday's rebound (Yahoo Finance ticker: S&P futures 7,344.50, +0.50%; Dow futures 50,942, +0.24%). Forbes notes the Nasdaq-100 is still down nearly 6% for November and about 14% below its Oct 6 high. Nvidia was about 1% lower pre-market ahead of CEO Jensen Huang's meetings with House committees Tuesday and a Senate Banking hearing Thursday.",
+          "source": "Yahoo Finance / Forbes",
+          "date": "2026-11-30",
+          "url": "https://www.forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony/"
+        },
+        {
+          "title": "Oil Monday: Brent Jan $96.37 (+0.97%), WTI $83.90 (+0.99%); both on course for about a 19% November drop",
+          "summary": "At 07:27 GMT on Nov 30, Brent January was up 93 cents to $96.37 and WTI up 82 cents to $83.90; Brent February traded at $91.75. Both benchmarks are headed for monthly declines of about 19%, their first since June, after topping $110 in October, as Gulf exports continued despite attacks and OPEC+ left 2027 policy unresolved. Friday settles: WTI $83.08 (−0.72%), Brent Jan $95.44 (+0.88%); US natural gas $3.491 (+6.8%).",
+          "source": "Grafa / Capp Notes",
+          "date": "2026-11-30",
+          "url": "https://grafa.com/en/news/united-states/oil-prices-rebound-19-percent-monthly-loss-november"
         },
         {
           "title": "OPEC+ ends Nov 29 meeting without agreeing 2027 output baselines",
@@ -141,11 +148,11 @@
           "url": "https://cappnotes.substack.com/p/closing-look-friday-november-27-2026"
         },
         {
-          "title": "Week ahead: November jobs report Friday, Dec 4; Fed meets Dec 8–9",
-          "summary": "The November payrolls report is due Friday, Dec 4, with forecasts of about +90,000 jobs and a 4.1% unemployment rate, after +165,000 in October. The report is the last major data point before the Dec 8–9 FOMC meeting, where a quarter-point hike is widely expected; Governor Waller has argued for a half-point move. The S&P 500 is about 8% below its Oct 6 record and the Nasdaq more than 14% below.",
-          "source": "QNC News",
-          "date": "2026-11-27",
-          "url": "https://qncnews.com/2026/11/27/wall-street-faces-jobs-data-and-a-federal-reserve-meeting-after-sliding-from-record-highs/"
+          "title": "Week ahead: Chicago PMI Monday, Huang testimony, Marvell/Salesforce earnings, jobs report Friday",
+          "summary": "Monday brings the November MNI Chicago PMI (prior 55.3) and Dallas Fed manufacturing survey (prior 13.4). Marvell, Salesforce and Okta report later in the week, and the November jobs report is due Friday, Dec 4, ahead of the Fed's Dec 8–9 meeting.",
+          "source": "Yahoo Finance",
+          "date": "2026-11-30",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html"
         },
         {
           "title": "Deals and data: Targa in talks to buy Kinetik; US October goods trade deficit widens to $149.5bn",
@@ -167,6 +174,20 @@
       "name": "World",
       "items": [
         {
+          "title": "Spain election: PP wins 132 seats; with Vox (52) the right holds a majority",
+          "summary": "With about 99% counted, the People's Party took 132 of 350 seats and Vox 52, giving the two parties 184 (186 including a joint PP list in Navarra) against a 176-seat majority; PSOE won 116. Provisional turnout was 79.5%. Pedro Sánchez conceded; the new parliament convenes Dec 23, after which the King consults parties on a prime-ministerial candidate.",
+          "source": "Spain in English",
+          "date": "2026-11-30",
+          "url": "https://www.spainenglish.com/2026/11/30/pp-wins-spains-general-election-as-vox-surge-gives-right-an-absolute-majority/"
+        },
+        {
+          "title": "Iran's Araghchi says offer to reopen Hormuz within two days stands if US meets its terms",
+          "summary": "Foreign Minister Abbas Araghchi said Iran's proposal to reopen the Strait of Hormuz within two days remains available if Washington accepts Tehran's conditions, adding there were no new developments in talks. President Pezeshkian said Iran wants to proceed through negotiation.",
+          "source": "Al Jazeera",
+          "date": "2026-11-30",
+          "url": "https://aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says"
+        },
+        {
           "title": "Pakistan to send troops to reinforce Saudi defenses as Houthi missile fire continues",
           "summary": "Pakistan's military said on Nov 29 it will deploy troops to Saudi Arabia under existing defense arrangements, without giving numbers, tasks or timing; the move follows a trilateral Pakistan–Turkey–Saudi meeting in Islamabad two days earlier. Saudi Arabia reported intercepting five ballistic missiles in 12 hours on Nov 28 and a missile aimed at Riyadh overnight.",
           "source": "CBS News",
@@ -174,18 +195,11 @@
           "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
         },
         {
-          "title": "Houthis claim strikes on Riyadh airport and Saudi energy sites; Riyadh has not confirmed",
-          "summary": "The Houthis said on Nov 28 they targeted King Khalid International Airport, the Jazan refinery, the Hawiyah gas plant and the Al-Shuqaiq and Jazan power stations; these claims are unverified. The coalition said it carried out a retaliatory operation against Houthi missile and drone assets but gave no locations or casualty figures.",
-          "source": "Daily News Egypt",
-          "date": "2026-11-28",
-          "url": "https://africa.dailynewsegypt.com/world-news-today-riyadh-airport/"
-        },
-        {
-          "title": "Iran's army chief says Hormuz stays closed until Tehran's conditions are met; rial at record low",
-          "summary": "Iran's army chief said via Mehr that the strait will remain closed until Iran's terms are accepted, and Iranian air defenses claimed to have downed a US drone over the strait, which the US has not confirmed. Reuters, citing Bonbast, put the rial at a record low of about 2.99 million per US dollar.",
-          "source": "Daily News Egypt (Mehr, Reuters)",
-          "date": "2026-11-28",
-          "url": "https://africa.dailynewsegypt.com/world-news-today-riyadh-airport/"
+          "title": "Kremlin expects another US–Ukraine–Russia round before year-end; no date set",
+          "summary": "Kremlin spokesman Dmitry Peskov said a new trilateral round is expected before the end of 2026, following the Nov 10–11 talks in Abu Dhabi, but no timing has been agreed. Kyiv and European governments are pressing for a format that includes Europe.",
+          "source": "h.ua",
+          "date": "2026-11-30",
+          "url": "https://en.h.ua/2026/11/30/kremlin-expects-new-ukraine-us-russia-talks"
         },
         {
           "title": "Ukraine strikes oil sites in Rostov and Samara; Russia launches 162 drones overnight",
@@ -193,13 +207,6 @@
           "source": "Kyiv Post (ISW)",
           "date": "2026-11-29",
           "url": "https://www.kyivpost.com/post/91508"
-        },
-        {
-          "title": "Spain's snap election: turnout 68.14% at 6 pm, results pending",
-          "summary": "Turnout in Sunday's snap general election reached 68.14% at 18:00 local time, about 15 points above the same hour in July 2023, with 350 Congress seats and 209 Senate seats at stake. Polls had favored the conservatives; official counts were not yet available at the time of this update.",
-          "source": "Demócrata / Anadolu Agency",
-          "date": "2026-11-29",
-          "url": "https://www.democrata.es/en/politics/participation-at-6-00-p-m-reaches-a-historic-high-of-68-1/"
         },
         {
           "title": "Netanyahu offers Eisenkot first turn as prime minister in a rotation government",
@@ -221,25 +228,25 @@
       "name": "Sports",
       "items": [
         {
-          "title": "Texans (4–6) vs Ravens (4–7) under way in Houston; kickoff was noon CT on CBS",
-          "summary": "Houston hosts Baltimore this afternoon with Danielle Hunter ruled out. No final score was available at the time of this update; the result and updated AFC South standing will follow in the next refresh.",
-          "source": "Houston Texans / NFL.com",
+          "title": "Texans 26, Ravens 23 (OT): Houston improves to 5–6, second in AFC South",
+          "summary": "Ka'imi Fairbairn's 57-yard field goal won it in overtime after Dominique Robinson blocked a tying-range Baltimore kick late in regulation; C.J. Stroud threw for 346 yards and two TDs. Houston (5–6) is second in the AFC South behind Jacksonville (8–3). Will Anderson Jr. left early with an eye injury. Next: at Pittsburgh (7–4), Sun Dec 6, 7:20 pm CT on NBC.",
+          "source": "ESPN / FOX Sports",
           "date": "2026-11-29",
-          "url": "https://www.houstontexans.com/news/week-12-injury-report-texans-vs-ravens"
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873085"
         },
         {
-          "title": "Steelers 27, Broncos 5: Denver falls to 8–3; next vs Dolphins Sun Dec 6, 3:05 pm CT",
-          "summary": "Pittsburgh scored two defensive touchdowns — a fumble recovery in the end zone and a Jalen Ramsey interception return — and led 24–5 at halftime. Bo Nix went 22 of 40 for 169 yards with two interceptions and a lost fumble. At 8–3, SB Nation says Denver still leads Kansas City in the AFC West on a common-opponents tiebreaker; ESPN notes Denver is two games behind Buffalo for the AFC's top seed.",
-          "source": "ESPN / Yahoo Sports (SB Nation)",
-          "date": "2026-11-27",
-          "url": "https://www.espn.com/nfl/story/_/id/50599095/steelers-beat-broncos-black-friday-two-defensive-touchdowns"
+          "title": "Broncos (8–3) share AFC West lead with Chiefs after both lose; Denver holds tiebreaker",
+          "summary": "After Friday's 27–5 loss at Pittsburgh, Denver stays first in the AFC West at 8–3, level with Kansas City, which lost 13–10 at Buffalo; the Raiders are 5–7 and Chargers 1–10. Next: vs Miami, Sun Dec 6, 3:05 pm CT.",
+          "source": "Yahoo Sports / ESPN",
+          "date": "2026-11-30",
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-updated-standings-023728813.html"
         },
         {
-          "title": "Davis Cup final in progress: Italy vs Spain in Bologna",
-          "summary": "Italy, seeking a fourth straight title without Jannik Sinner, opened against Spain with Lorenzo Musetti vs Rafael Jodar, followed by Carlos Alcaraz vs Flavio Cobolli. Italy reached the final by beating Czechia 2–1; Spain beat Great Britain 2–0 and Austria 2–0. No final result was available at the time of this update.",
-          "source": "Yahoo Sports / TennisRace",
+          "title": "Davis Cup: Italy beats Spain 2–1 in Bologna for a fourth straight title",
+          "summary": "Lorenzo Musetti beat Rafael Jodar and Carlos Alcaraz leveled against Flavio Cobolli before Musetti and Andrea Vavassori won the deciding doubles 6–2, 7–5 over Alcaraz and Marcel Granollers on Nov 29.",
+          "source": "ATP Tour",
           "date": "2026-11-29",
-          "url": "https://sports.yahoo.com/tennis/articles/davis-cup-finals-2026-final-142019819.html"
+          "url": "https://www.atptour.com/en/news/spain-italy-davis-cup-2026-final-doubles"
         }
       ]
     }
