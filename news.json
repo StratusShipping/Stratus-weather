@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T12:59:57-06:00",
+  "updated": "2026-12-01T05:56:41-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
@@ -19,25 +19,32 @@
           "url": "https://www.hellenicshippingnews.com/vlccs-gaining-momentum-once-again/"
         },
         {
-          "title": "ADNOC terminals restrict tanker access for 90 days, including chemical tankers",
-          "summary": "Abu Dhabi's Petroleum Ports Authority now bars crude, product, LPG and chemical tankers from entering or waiting in its waters at Ruwais, Jebel Dhanna, Das, Zirku and Mubarraz unless they have authorised terminal business. Documents must be filed at least 72 hours before arrival. The measure, introduced around Nov 25–26, runs for an initial 90 days; Fujairah is not covered.",
-          "source": "Marex Media",
+          "title": "Pyxis Tankers Q3: MR TCE $21,852/day; Q4 MR days fully fixed near $25,600/day",
+          "summary": "Pyxis reported unaudited Q3 2026 net revenues of $12.2m (Q3 2025: $9.7m) and net income to common shareholders of $3.7m, or $0.37 a share. Its three MRs averaged $21,852/day at 100% utilization (9M: $20,905/day). As of Nov 25 all Q4 MR days were contracted at about $25,600/day; the company also agreed to sell its oldest MR, Pyxis Karteria, without disclosing a price.",
+          "source": "Pyxis Tankers (GlobeNewswire)",
           "date": "2026-11-30",
-          "url": "https://new.marexmedia.com/2026/11/30/shipping-in-the-crossfire"
+          "url": "https://www.globenewswire.com/news-release/2026/11/30/3412447/0/en/pyxis-tankers-announces-financial-results-for-the-three-and-nine-months-ended-september-30-2026.html"
         },
         {
-          "title": "Torm joins OMX Copenhagen 25 on Dec 1; Hafnia's decision on its Torm stake pushed to Dec 9",
-          "summary": "Torm enters the Copenhagen 25 index at the open on Dec 1. A market report says Scorpio Tankers declined to buy Hafnia's roughly 19.8% Torm stake (this comes from a secondary source). Hafnia has moved its deadline on the 20.36m-share stake, valued at $686.6m, to Dec 9 from Nov 25. It cited the number of jurisdictions, settlement complexity and the US holiday.",
+          "title": "Capital Tankers commits $1.61bn for 14 newbuildings from affiliate Capital Maritime",
+          "summary": "Oslo-listed Capital Tankers agreed to acquire 14 tanker newbuildings from affiliated Capital Maritime & Trading for $1.61bn, taking its fleet to 47 ships. The summary seen does not give the ship types or delivery dates.",
+          "source": "Splash247",
+          "date": "2026-11-30",
+          "url": "https://splash247.com/capital-tankers-snaps-up-14-newbuilds-in-1-6bn-deal/"
+        },
+        {
+          "title": "NYK orders a 37,000 dwt methanol dual-fuel carrier at HD Hyundai",
+          "summary": "NYK has lined up a 37,000 dwt methanol carrier, able to burn methanol as fuel, at HD Hyundai Heavy Industries. Price and delivery date were not given in the summary seen.",
+          "source": "Splash247",
+          "date": "2026-11-30",
+          "url": "https://splash247.com/nyk-lines-up-methanol-carrier-newbuild-at-hd-hyundai/"
+        },
+        {
+          "title": "Torm enters OMX Copenhagen 25 today; Hafnia's decision on its Torm stake due Dec 9",
+          "summary": "Torm joins the Copenhagen 25 index at today's open. Hafnia has moved its deadline on its roughly 19.8% Torm stake (20.36m shares, valued at $686.6m) to Dec 9 from Nov 25. A secondary market report says Scorpio Tankers declined to buy the stake; that has not been confirmed by the companies.",
           "source": "ad-hoc-news / Wisevoter",
           "date": "2026-11-28",
           "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/torm-earns-omx-copenhagen-25-slot-as-scorpio-rules-out-hafnia-stake-purchase/70565394"
-        },
-        {
-          "title": "Sanctioned tanker Kairos runs aground near Sozopol, Bulgaria",
-          "summary": "The EU- and UK-sanctioned tanker Kairos had been anchored in Bourgas Bay since December 2025 after drone damage. It drifted in rough seas on Nov 28 and grounded at Cape Kolokita. It has bunkers on board but no cargo. Bulgaria's transport minister gave the Hong Kong-based owner 30 days to refloat it, after which the state will tow it.",
-          "source": "Sofia Globe",
-          "date": "2026-11-29",
-          "url": "https://sofiaglobe.com/2026/11/29/rough-seas-force-drifting-oil-tanker-aground-at-bulgarias-cape-kolokita-near-sozopol"
         },
         {
           "title": "Clariant agrees to buy Ashland for $74 a share; enterprise value about $4.7bn",
@@ -52,46 +59,39 @@
       "name": "Shipping, Ports & Security",
       "items": [
         {
-          "title": "IRGC now claims a third tanker hit a mine near Umm Al Ghanam; still no independent confirmation",
-          "summary": "Iran's IRGC Navy says a third tanker struck a mine in the southern part of the Strait of Hormuz and was abandoned after a fire. It named no vessel and called the Omani-side route unsafe. The only source is the IRGC. UKMTO and CENTCOM have not confirmed any of the mine strikes, and gCaptain says maritime security authorities have not verified the earlier claims.",
-          "source": "Business Insurance / TokenPost",
+          "title": "Iran claims four tankers hit mines in the Strait of Hormuz; no independent confirmation seen",
+          "summary": "Iranian sources now claim four tankers have struck mines in the strait, up from earlier claims of two and then three. No vessel names or confirmation from UKMTO or CENTCOM were available in the reports seen.",
+          "source": "Splash247",
           "date": "2026-11-30",
-          "url": "https://www.businessinsurance.com/three-tankers-strike-naval-mines/"
+          "url": "https://splash247.com/iran-claims-fresh-tanker-strikes/"
         },
         {
-          "title": "CENTCOM: main Hormuz transit routes clear of mines; 4,000+ ships escorted",
-          "summary": "After striking an Iranian boat it says was laying mines, CENTCOM said the primary transit routes remain clear of sea mines. It said more than 4,000 commercial vessels carrying about 2 billion barrels of crude have transited under US protection in recent months. Mine clearance of international routes was completed in August.",
-          "source": "gCaptain",
+          "title": "Hormuz: tanker and tug reported hit; US says it destroyed an Iranian sea drone",
+          "summary": "UKMTO reported a tanker and a tug struck by unidentified projectiles, and CENTCOM said US forces destroyed an Iranian sea drone during a mine-laying attempt. Reuters reported a Jordanian seafarer killed in an attack on Nov 30. JMIC counts 17 tankers hit in the strait in November (via Asharq Al-Awsat). These come from an AI-assisted open-source daily brief that cites the original outlets.",
+          "source": "Straits.live daily brief (citing UKMTO, CENTCOM, Reuters, JMIC)",
           "date": "2026-11-30",
-          "url": "https://gcaptain.com/u-s-strike-reveals-iran-is-still-trying-to-mine-strait-of-hormuz/"
+          "url": "https://straits.live/briefs/2026-11-30"
         },
         {
-          "title": "Hormuz traffic and incidents: UKMTO says transits rose last week but incidents rose to seven",
-          "summary": "UKMTO reported more transits over the past week, but incidents rose to seven from four the week before. JMIC says further tanker attacks in both lanes are highly likely and keeps the threat level at severe. Iran has added STS-support tugboats to its list of non-compliant vessels.",
-          "source": "Yahoo Finance (Reuters) / Iran International",
-          "date": "2026-11-30",
-          "url": "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html"
+          "title": "Houston Ship Channel: September foreign tonnage up 13%; October deep-draft transits up 12%",
+          "summary": "Port Houston's November trade report puts September foreign tonnage at 22.34m short tons (+13% y/y), with exports up 16% and imports up 2%; year-to-date tonnage is 200.2m (+15%). October deep-draft transits were 1,628 (+12%) and barge transits 19,251 (-2%). Houston handled 32% of US crude exports through September.",
+          "source": "Port Houston",
+          "date": "2026-11-24",
+          "url": "https://porthouston.com/wp-content/uploads/2026/11/November-HSC-trade-report.pdf"
         },
         {
-          "title": "Iran denies US Hormuz toll claim; CENTCOM calls it fabricated",
-          "summary": "Iran's navy commander said in state media that the US charges ships $2.5m to transit Hormuz. CENTCOM denied that any toll exists. The claim has not been verified.",
-          "source": "Marine Insight",
+          "title": "Upper Mississippi navigation season closes; locks shut until mid-March",
+          "summary": "The last commercial tow, MV Paducah, has left St. Paul, ending the 2026 season (it closed Nov 25 last year). The Corps of Engineers has closed all locks and dams from St. Paul to Trempealeau, Wisconsin, until mid-March, with maintenance at Locks and Dams 2, 3, 5 and 6. This does not affect the lower Mississippi.",
+          "source": "KROC News (US Army Corps of Engineers)",
           "date": "2026-11-30",
-          "url": "https://www.marineinsight.com/strait-of-hormuz-toll-claim-iran-centcom/"
+          "url": "https://krocnews.com/2026-mississippi-shipping-season-ends/"
         },
         {
-          "title": "Houthis say they attacked Jeddah port; Saudi-led coalition strikes Ras Isa",
-          "summary": "On Nov 29 the Houthis claimed five operations, including on Jeddah port and two Saudi gas plants. According to Reuters, Saudi authorities had not confirmed any attack. The coalition said it destroyed five Houthi capabilities at Ras Isa, the main fuel-import port for Houthi-held areas.",
-          "source": "The Defense Post",
+          "title": "IMO's environment committee meets this week on climate rules",
+          "summary": "The IMO Marine Environment Protection Committee (MEPC) is meeting at IMO headquarters in London this week for talks on shipping's climate measures. Details of the agenda were not available in the material seen.",
+          "source": "Splash247",
           "date": "2026-11-30",
-          "url": "https://thedefensepost.com/2026/11/30/houthis-claim-jeddah-port-attack/"
-        },
-        {
-          "title": "Lloyd's List data: Saudi Red Sea port calls down 74% year on year in October",
-          "summary": "Traceable foreign cargo-ship calls at 10 Saudi Red Sea ports fell 74% from a year earlier in October. Yanbu had 12 calls (down 87%), only one of them a crude tanker. Tanker calls fell from over 100 in July to single digits, and AIS gaps of more than 24 hours rose above 230 a month.",
-          "source": "Kuehne+Nagel (Lloyd's List)",
-          "date": "2026-11-30",
-          "url": "https://mykn.kuehne-nagel.com/news/article/saudi-red-sea-port-calls-plunge-as-houthi"
+          "url": "https://splash247.com/all-to-play-for-as-imo-convenes-for-crunch-climate-talks/"
         },
         {
           "title": "UNCTAD expects zero growth in seaborne trade in 2026",
@@ -106,53 +106,39 @@
       "name": "Markets",
       "items": [
         {
-          "title": "Latest close (Fri Nov 27, half day): S&P 500 7,297.49 (+1.60%), Dow 50,774.94 (+1.18%), Nasdaq 24,129.50 (+2.31%)",
-          "summary": "In Friday's shortened session the S&P 500 rose 114.71 points, the Dow 591.99 and the Nasdaq Composite 543.70, led by a rebound in AI-related shares. The S&P gained 5.6% for the week but was down 3.7% for November going into the last trading day. As of midday Monday (Nov 30), Yahoo Finance showed the S&P 500 at 7,347.67 (+0.69%), the Dow at 50,880.47 (+0.21%) and the Nasdaq at 24,444.12 (+1.30%), with chip stocks higher and software shares lower.",
-          "source": "The Company Chronicle / Yahoo Finance",
+          "title": "Latest close (Mon Nov 30): S&P 500 7,344.73 (+0.6%), Dow 50,823.73 (+0.1%), Nasdaq 24,479.21 (+1.4%)",
+          "summary": "The S&P 500 rose 47.24 points, the Dow 48.79 points and the Nasdaq 349.71 points, while the Russell 2000 was little changed at 2,751.26. Chipmakers Broadcom and Micron led the Nasdaq as AI-related shares recovered from a recent selloff. Year to date the S&P 500 is up 7.3%.",
+          "source": "AP (via WRAL)",
           "date": "2026-11-30",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html"
+          "url": "https://www.wral.com/news/ap/01d37-how-major-us-stock-indexes-fared-monday-11-30-2026/"
         },
         {
-          "title": "Oil set for about a 19–20% November drop; Brent Jan near $96, WTI near $84 on Monday",
-          "summary": "At 07:27 GMT on Monday (Nov 30), Brent January (which expires Monday) was at $96.37 (+0.97%), Brent February at $91.75 and WTI at $83.90 (+0.99%). Both benchmarks are on track for their first monthly loss since June. Prices had peaked above $110 in October. Most of the early gains had faded by midday US time. OPEC+ ended Sunday's meeting without agreeing its 2027 policy.",
-          "source": "Yahoo Finance UK",
+          "title": "Oil: WTI settles $82.40 (-0.82%), Brent Jan $95.66 (+0.23%); November down about 21% and 19%",
+          "summary": "On Nov 30 the expiring January Brent contract rose 22 cents to $95.66, while February Brent settled at $90.44, down about 40 cents. WTI fell 68 cents to $82.40. For November, WTI fell just under 21%, its largest monthly loss since March 2020, and Brent just under 19%, as Gulf exports kept moving despite attacks on tankers and Saudi facilities.",
+          "source": "Reuters (via Yahoo Finance)",
           "date": "2026-11-30",
-          "url": "https://uk.finance.yahoo.com/news/brent-wti-rise-middle-east-102838382.html"
+          "url": "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html"
         },
         {
-          "title": "US natural gas: January futures down 1.7% to $3.433/MMBtu on mild weather",
-          "summary": "NYMEX January gas futures fell $0.058 to $3.433 early Monday (06:44 GMT, Nov 30), on forecasts of mild weather.",
-          "source": "Wisevoter",
+          "title": "OPEC+ ends meeting without agreement on production baselines",
+          "summary": "The group did not agree on the capacity assessment after Iraq challenged it, leaving 2027 output levels unsettled. A report that Iraq was considering suspending its OPEC membership was denied by Baghdad.",
+          "source": "Reuters (via Yahoo Finance)",
           "date": "2026-11-30",
-          "url": "https://wisevoter.com/world/us/2026/11/30/natural-gas-futures-fall-mild-weather-outlook"
+          "url": "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html"
         },
         {
-          "title": "Rates: 10-year Treasury around 4.93%; markets fully price a 25 bp Fed hike on Dec 9",
-          "summary": "The 10-year yield was about 4.93% on Monday (Nov 30) and the 2-year about 4.73%. Futures fully price a 25 bp increase from the current 3.75–4.00% range at the Dec 8–9 FOMC meeting. Morgan Stanley says it expects fewer hikes than markets imply.",
-          "source": "WOL / Saxo",
+          "title": "US natural gas: January futures near $3.44/MMBtu on mild December forecasts",
+          "summary": "January Henry Hub settled at $3.491 on Friday Nov 27 (-16.7 cents, -4.57%), down 6.9% on the week. Early Monday trade was near $3.43–3.44 as forecasts showed no widespread cold; Monday's settlement was not in the sources seen.",
+          "source": "Premier Energy Management",
           "date": "2026-11-30",
-          "url": "https://www.wol.com/2026/11/30/us-treasurys-bonds-yields-html/"
+          "url": "https://www.premierenergymanagement.com/post/natural-gas-marketwatch-november-30-2026-january-slides-below-3-50-as-mild-december-outlook-de"
         },
         {
-          "title": "Data: Chicago PMI 57.4 beats forecasts; Dallas Fed factory index slows to 6.8",
-          "summary": "The November Chicago PMI came in at 57.4, against 55.0 expected and 55.3 in October. The Dallas Fed's Texas manufacturing activity index fell to 6.8 from 13.4, below the roughly 10.5 forecast. The November jobs report on Friday, Dec 4, has a consensus of about +90,000 payrolls and 4.1% unemployment.",
-          "source": "Helious / Business Upturn",
+          "title": "Rates: 10-year Treasury about 4.95–4.98%; a 25 bp Fed hike on Dec 9 is fully priced",
+          "summary": "Trading Economics reported the 10-year yield at 4.98% on Monday (another of its updates said about 4.95%), helped by higher oil and a rebound in AI stocks. CME FedWatch showed about a 99.6% chance of a quarter-point hike on Dec 9, and money markets price three more hikes by mid-2027. The November jobs report, JOLTS and ADP data are due this week.",
+          "source": "Trading Economics / 24/7 Wall St.",
           "date": "2026-11-30",
-          "url": "https://helious.io/news/rel-ev-80ff28d7e0ee82d2/chicago-pmi-57-4"
-        },
-        {
-          "title": "Targa agrees to buy Kinetik in a $13.3bn deal including debt",
-          "summary": "Targa Resources will acquire Permian gas gatherer Kinetik for $56 per share in cash and stock, including about $4.1bn of net debt. The price is about 6.3% below Kinetik's last close, per Reuters' calculation, and Kinetik fell about 7% premarket. Closing is expected in Q1 2027.",
-          "source": "BNN Bloomberg (Reuters)",
-          "date": "2026-11-30",
-          "url": "https://www.bnnbloomberg.ca/business/international/2026/11/30/targa-to-buy-kinetik-in-us133-billion-deal-to-expand-permian-gas-footprint/"
-        },
-        {
-          "title": "Asia gains Monday: Nikkei +2.3% to 60,070.75, Kospi +6.2%; dollar index near 104.1",
-          "summary": "The Shanghai Composite closed up 1.9% at 3,674.49 and the Hang Seng rose 0.8%. In Europe the Stoxx 600 was up about 0.3%, and German November CPI came in at 2.6% y/y against 2.7% expected. The dollar index was near 104.1, close to a 20-month high, and USD/JPY was around 159.7.",
-          "source": "Click2Houston (AP) / Saxo",
-          "date": "2026-11-30",
-          "url": "https://www.click2houston.com/business/2026/11/30/asian-markets-advance-following-last-weeks-recovery-on-wall-street/"
+          "url": "https://tradingeconomics.com/united-states/government-bond-yield/news/605548"
         }
       ]
     },
@@ -160,46 +146,53 @@
       "name": "World",
       "items": [
         {
-          "title": "Israel: Netanyahu–Eisenkot unity talks end without a deal; Eisenkot's deadline is Dec 4",
-          "summary": "A two-hour meeting failed to agree a national unity government, with Netanyahu seeking to serve first in a rotation. Since the Oct 27 election neither bloc has 61 of the 120 Knesset seats. Eisenkot will try to form a government without Likud by Friday, with a possible extension to Dec 20.",
-          "source": "PBS NewsHour (AP)",
-          "date": "2026-11-29",
-          "url": "https://www.pbs.org/newshour/world/israels-netanyahu-and-eisenkot-met-to-discuss-forming-national-unity-government"
+          "title": "Trump asks Israel to hold off new strikes on Iran until a government is formed",
+          "summary": "President Trump said he does not support a fresh Israeli strike on Iran while Netanyahu leads a caretaker government. Gadi Eisenkot played down a unity government after two hours of talks with Netanyahu; reports put his deadline to form a government at Dec 6, with a possible 14-day extension.",
+          "source": "10 Things Global News (citing Times of Israel)",
+          "date": "2026-12-01",
+          "url": "https://www.10things.news/p/10-things-global-news-1st-december-21e"
         },
         {
-          "title": "Israel approves initial deployment of international stabilization force in Gaza",
-          "summary": "Israel's security cabinet approved a pilot deployment of the International Stabilization Force, which operates under the US-led Board of Peace. A source says the initial contingent of several hundred troops from Morocco and Uganda is likely to start in January. Board of Peace leaders are due to brief President Trump on Monday.",
-          "source": "Times of Israel",
-          "date": "2026-11-29",
-          "url": "https://www.timesofisrael.com/israel-approves-initial-deployment-of-international-force-in-gaza-after-us-pressure/"
-        },
-        {
-          "title": "Iran says no new development in indirect US talks; Trump says Israel should hold off on new strikes",
-          "summary": "Foreign Minister Araghchi said there was nothing new in the indirect talks with Washington; Iran's offer to reopen Hormuz remains open with no date set. President Trump told Axios that Israel should not launch new strikes on Iran until it has a stable government.",
-          "source": "TheBrief / Just Security",
+          "title": "Russia strikes energy sites in six Ukrainian regions; outages in nine",
+          "summary": "Ukrainian officials said overnight strikes on Nov 30 hit energy facilities in six regions and caused power cuts in nine. Energy and fuel infrastructure was targeted 79 times in the past week, they said.",
+          "source": "10 Things Global News (citing AP, Reuters)",
           "date": "2026-11-30",
-          "url": "https://www.thebrief.news/en/standard/article/48437/iran-says-no-new-development-in-us-talks-as-mine-claims-continue"
+          "url": "https://www.10things.news/p/10-things-global-news-1st-december-21e"
         },
         {
-          "title": "Russia–Ukraine: second night of 1,000+ drones; Ukrainian civilian deaths reported",
-          "summary": "Russia said it downed 1,246 Ukrainian drones overnight into Nov 28, including 123 near Moscow. Russian drone attacks killed at least 10 civilians in Ukraine, including seven in Nizhyn. Separately, the EU has not yet agreed a $49bn loan for Ukraine's 2027 needs.",
-          "source": "CBS News (AP)",
-          "date": "2026-11-28",
-          "url": "https://www.cbsnews.com/news/russia-ukraine-war-deaths-drones-near-record/"
-        },
-        {
-          "title": "Spain: Sánchez steps down as Socialist leader after election defeat",
-          "summary": "Pedro Sánchez resigned as PSOE leader after Sunday's election, which left the PP on 132 seats and the PSOE on 116 with about 90% of the vote counted. Vox rose to 53 seats. PP leader Feijóo is expected to open coalition talks with Vox; 176 seats are needed for a majority.",
-          "source": "Irish Times / Forbes Middle East",
+          "title": "Estonia closes its road border with Russia for at least six months",
+          "summary": "Estonia shut all road and pedestrian crossings after an attempted arson at an Estonian drone factory, which it blames on Moscow; Russia denies involvement. Rail freight is exempt. About 760,000 crossings were recorded this year.",
+          "source": "10 Things Global News (citing Reuters, NBC News)",
           "date": "2026-11-30",
-          "url": "https://forbesmiddleeast.com/featured/politics-security/spains-sanchez-quits-as-socialist-leader-after-election-defeat"
+          "url": "https://www.10things.news/p/10-things-global-news-1st-december-21e"
         },
         {
-          "title": "Congress returns facing a Dec 11 government funding deadline",
-          "summary": "One report says congressional leaders are drafting a stopgap bill to fund the government through March 31; this single source has not been independently confirmed. Senate Democrats hold a leadership vote on Tuesday, Dec 1.",
-          "source": "PoliAlert",
-          "date": "2026-11-29",
-          "url": "https://www.polialert.com/political-news/shutdown-deadline-congress-returns-week-ahead/"
+          "title": "Spain: PP and Vox win a combined majority; Sánchez steps down as Socialist leader",
+          "summary": "The conservative PP won 132 seats and Vox 52 in Sunday's election, above the 176 needed for a majority. PP leader Alberto Núñez Feijóo is to begin coalition talks with Vox. Pedro Sánchez resigned as party leader on Monday.",
+          "source": "10 Things Global News (citing NBC News, DW)",
+          "date": "2026-12-01",
+          "url": "https://www.10things.news/p/10-things-global-news-1st-december-21e"
+        },
+        {
+          "title": "Iran's rial hits a record low of 3 million per dollar",
+          "summary": "The currency reached the new low on Sunday. Unemployment is above 9% (23% among young people), and Tehran has scheduled two-hour power cuts three times a week. US Treasury Secretary Bessent warned of further closures and seizures involving Bank Sepah's UK subsidiary.",
+          "source": "10 Things Global News (citing AP)",
+          "date": "2026-11-30",
+          "url": "https://www.10things.news/p/10-things-global-news-1st-december-21e"
+        },
+        {
+          "title": "Kim Jong Un makes his first formal state visit to China",
+          "summary": "The North Korean leader left Monday evening at Xi Jinping's invitation. Xi and Trump are due to meet again at the G20 summit in Miami on Dec 14–15.",
+          "source": "10 Things Global News (citing WSJ) / The Standard",
+          "date": "2026-12-01",
+          "url": "https://www.10things.news/p/10-things-global-news-1st-december-21e"
+        },
+        {
+          "title": "Magnitude 6.8 earthquake in Chiapas shakes southern Mexico",
+          "summary": "Mexico's federal government reported a preliminary magnitude 6.8 quake centred in Chiapas on Nov 30, felt in parts of Mexico City. Damage reports were not available in the sources seen.",
+          "source": "The Standard (Hong Kong)",
+          "date": "2026-11-30",
+          "url": "https://www.thestandard.com.hk/world/article/350054/Magnitude-68-earthquake-shakes-southern-Mexico"
         }
       ]
     },
@@ -226,20 +219,6 @@
           "source": "NFL.com / Yahoo Sports",
           "date": "2026-11-28",
           "url": "https://www.nfl.com/news/bo-nix-broncos-continue-to-flop-in-tough-road-matchups-we-got-punched-in-the-mouth"
-        },
-        {
-          "title": "Davis Cup: Final 8 stays in Bologna in 2027; qualifiers draw made",
-          "summary": "The 2027 finals stay in Bologna, the last year of Italy's hosting deal; the format after that is under ITF–ATP discussion. The qualifiers draw includes Croatia v Germany, Brazil v Netherlands and France v Chile.",
-          "source": "Tennis Majors",
-          "date": "2026-11-29",
-          "url": "https://www.tennismajors.com/others-news/davis-cup-news/davis-cup-final-8-stays-in-bologna-in-2027-future-undecided-beyond-867980.html"
-        },
-        {
-          "title": "Leon Smith steps down after 16 years as Great Britain Davis Cup captain",
-          "summary": "His final tie was a 2–0 semi-final loss to Spain in Bologna, in which Jódar beat Norrie and Alcaraz beat Fery.",
-          "source": "Tennis Majors",
-          "date": "2026-11-28",
-          "url": "https://www.tennismajors.com/others-news/davis-cup-news/leon-smith-ends-16-years-as-great-britain-captain-i-had-floods-of-tears-867942.html"
         }
       ]
     }
