@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T05:56:41-06:00",
+  "updated": "2026-12-01T12:55:09-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
@@ -19,6 +19,13 @@
           "url": "https://www.hellenicshippingnews.com/vlccs-gaining-momentum-once-again/"
         },
         {
+          "title": "Weekly freight in $/bbl: USG–UKC MR falls 40% to $6.81; MEG–Japan LR2 up to $26.58",
+          "summary": "In the week to Nov 28, clean USG–UKC MR rates dropped about 40% to $6.81/bbl, UKC–USAC MR eased $0.27 to $3.44 and Korea–Singapore MR fell $1.28 to $4.19, while MEG–Japan LR2 rose $0.83 to $26.58/bbl. On the dirty side, USG–UKC Aframax roughly doubled to $17.51/bbl and MEG–China VLCC was $29.62/bbl. These $/bbl figures predate the Baltic week-48 US Gulf MR rebound.",
+          "source": "IndexBox (citing Hellenic Shipping News)",
+          "date": "2026-11-28",
+          "url": "https://www.indexbox.io/blog/dirty-tanker-rates-rebound-as-midsize-segments-lead-gains/"
+        },
+        {
           "title": "Pyxis Tankers Q3: MR TCE $21,852/day; Q4 MR days fully fixed near $25,600/day",
           "summary": "Pyxis reported unaudited Q3 2026 net revenues of $12.2m (Q3 2025: $9.7m) and net income to common shareholders of $3.7m, or $0.37 a share. Its three MRs averaged $21,852/day at 100% utilization (9M: $20,905/day). As of Nov 25 all Q4 MR days were contracted at about $25,600/day; the company also agreed to sell its oldest MR, Pyxis Karteria, without disclosing a price.",
           "source": "Pyxis Tankers (GlobeNewswire)",
@@ -33,25 +40,18 @@
           "url": "https://splash247.com/capital-tankers-snaps-up-14-newbuilds-in-1-6bn-deal/"
         },
         {
-          "title": "NYK orders a 37,000 dwt methanol dual-fuel carrier at HD Hyundai",
-          "summary": "NYK has lined up a 37,000 dwt methanol carrier, able to burn methanol as fuel, at HD Hyundai Heavy Industries. Price and delivery date were not given in the summary seen.",
-          "source": "Splash247",
-          "date": "2026-11-30",
-          "url": "https://splash247.com/nyk-lines-up-methanol-carrier-newbuild-at-hd-hyundai/"
-        },
-        {
-          "title": "Torm enters OMX Copenhagen 25 today; Hafnia's decision on its Torm stake due Dec 9",
-          "summary": "Torm joins the Copenhagen 25 index at today's open. Hafnia has moved its deadline on its roughly 19.8% Torm stake (20.36m shares, valued at $686.6m) to Dec 9 from Nov 25. A secondary market report says Scorpio Tankers declined to buy the stake; that has not been confirmed by the companies.",
-          "source": "ad-hoc-news / Wisevoter",
-          "date": "2026-11-28",
-          "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/torm-earns-omx-copenhagen-25-slot-as-scorpio-rules-out-hafnia-stake-purchase/70565394"
-        },
-        {
           "title": "Clariant agrees to buy Ashland for $74 a share; enterprise value about $4.7bn",
           "summary": "Swiss specialty chemicals group Clariant agreed to acquire US-based Ashland for $74 per share in cash. That is about a 29% premium to Ashland's unaffected price of $57.46 on June 8. Completion is expected in late 2027.",
           "source": "SEC filing (press release exhibit)",
           "date": "2026-11-30",
           "url": "https://www.sec.gov/Archives/edgar/data/0001674862/000119312526481015/d181196dex991.htm"
+        },
+        {
+          "title": "Asia's seaborne crude imports reach a record 28.40m b/d in November",
+          "summary": "Kpler data cited by Reuters put Asia's seaborne crude imports at a record 28.40 million b/d in November. Separately, Iraq denied a report that it plans to leave OPEC.",
+          "source": "Cornerstone Futures (citing Reuters, Kpler)",
+          "date": "2026-12-01",
+          "url": "https://www.cornerstonefuturesllc.com/post/morning-highlights-brent-up-over-1-as-iran-bans-26-hormuz-service-vessels-and-claims-two-more-mine"
         }
       ]
     },
@@ -59,18 +59,32 @@
       "name": "Shipping, Ports & Security",
       "items": [
         {
-          "title": "Iran claims four tankers hit mines in the Strait of Hormuz; no independent confirmation seen",
-          "summary": "Iranian sources now claim four tankers have struck mines in the strait, up from earlier claims of two and then three. No vessel names or confirmation from UKMTO or CENTCOM were available in the reports seen.",
-          "source": "Splash247",
-          "date": "2026-11-30",
-          "url": "https://splash247.com/iran-claims-fresh-tanker-strikes/"
+          "title": "Hormuz: Iran claims more mine hits on tankers and bars 26 service vessels",
+          "summary": "The IRGC navy said two tankers hit mines east of Musandam and north of Khasab while leaving by a southern route under US air cover; Iran has since raised its claimed count to three or four, without naming ships. These claims are not independently confirmed. The WSJ reported Iran's strait authority added 26 service vessels, mostly tugs, to its barred list. On Nov 29 CENTCOM said it struck an Iranian unmanned vessel trying to lay mines; UKMTO reported a tanker near Limah and a tug near Dibba hit by projectiles.",
+          "source": "Cornerstone Futures / ABC News (citing IRGC, CENTCOM, UKMTO, WSJ)",
+          "date": "2026-12-01",
+          "url": "https://www.cornerstonefuturesllc.com/post/morning-highlights-brent-up-over-1-as-iran-bans-26-hormuz-service-vessels-and-claims-two-more-mine"
         },
         {
-          "title": "Hormuz: tanker and tug reported hit; US says it destroyed an Iranian sea drone",
-          "summary": "UKMTO reported a tanker and a tug struck by unidentified projectiles, and CENTCOM said US forces destroyed an Iranian sea drone during a mine-laying attempt. Reuters reported a Jordanian seafarer killed in an attack on Nov 30. JMIC counts 17 tankers hit in the strait in November (via Asharq Al-Awsat). These come from an AI-assisted open-source daily brief that cites the original outlets.",
-          "source": "Straits.live daily brief (citing UKMTO, CENTCOM, Reuters, JMIC)",
+          "title": "Hormuz traffic: 7 AIS-visible crossings on Nov 30; 7-day average 5.4/day vs ~85 pre-crisis",
+          "summary": "The tracker counted 7 commercial ships (3 in, 4 out) crossing on Nov 30 and 5 on Nov 29, a 7-day average of 5.4/day, about 6% of the pre-crisis baseline of 84.8/day, with 198 crossings in 30 days. IMF PortWatch data show 118 transits for October. AIS-only counts can miss dark ships; US-escorted transits are counted differently.",
+          "source": "hormuz.now (citing IMF PortWatch, AIS)",
           "date": "2026-11-30",
-          "url": "https://straits.live/briefs/2026-11-30"
+          "url": "https://hormuz.now/traffic"
+        },
+        {
+          "title": "UKMTO data: ship attacks near Hormuz at war highs — 35+ in October, 22+ in November",
+          "summary": "Citing UKMTO, ABC reports more than 35 incidents in October, the highest monthly count since the war began, and at least 22 in November. CENTCOM says more than 4,000 commercial vessels have transited under US protection.",
+          "source": "ABC News (Australia)",
+          "date": "2026-12-01",
+          "url": "https://www.abc.net.au/news/2026-12-01/middle-east-strait-of-hormuz-shipping-attacks-record-levels/107441886"
+        },
+        {
+          "title": "Red Sea: Houthis threaten Saudi ports; coalition reports intercepting missiles aimed at Riyadh",
+          "summary": "The Saudi-led coalition said it intercepted two Houthi cruise missiles headed for Riyadh and six drones over the Eastern Province; on Monday a Houthi drone caused a limited fire at a gas facility in Khamis Mushait, per Saudi authorities. Reuters reported over the weekend that the Houthis threatened Saudi Red Sea ports.",
+          "source": "Cornerstone Futures (citing Saudi authorities) / gCaptain (Reuters)",
+          "date": "2026-12-01",
+          "url": "https://www.cornerstonefuturesllc.com/post/morning-highlights-brent-up-over-1-as-iran-bans-26-hormuz-service-vessels-and-claims-two-more-mine"
         },
         {
           "title": "Houston Ship Channel: September foreign tonnage up 13%; October deep-draft transits up 12%",
@@ -92,13 +106,6 @@
           "source": "Splash247",
           "date": "2026-11-30",
           "url": "https://splash247.com/all-to-play-for-as-imo-convenes-for-crunch-climate-talks/"
-        },
-        {
-          "title": "UNCTAD expects zero growth in seaborne trade in 2026",
-          "summary": "UNCTAD puts 2025 seaborne trade at 12.3 billion tonnes (+1.9%). It forecasts 0% volume growth in 2026 and 3.2% in 2027, with ton-miles up 1.5% in 2026. It says Cape diversions have lengthened Asia–Europe voyages by about 30%.",
-          "source": "gCaptain",
-          "date": "2026-11-30",
-          "url": "https://gcaptain.com/unctad-forecasts-zero-growth-in-global-maritime-trade-in-2026/"
         }
       ]
     },
@@ -106,18 +113,39 @@
       "name": "Markets",
       "items": [
         {
-          "title": "Latest close (Mon Nov 30): S&P 500 7,344.73 (+0.6%), Dow 50,823.73 (+0.1%), Nasdaq 24,479.21 (+1.4%)",
-          "summary": "The S&P 500 rose 47.24 points, the Dow 48.79 points and the Nasdaq 349.71 points, while the Russell 2000 was little changed at 2,751.26. Chipmakers Broadcom and Micron led the Nasdaq as AI-related shares recovered from a recent selloff. Year to date the S&P 500 is up 7.3%.",
-          "source": "AP (via WRAL)",
-          "date": "2026-11-30",
-          "url": "https://www.wral.com/news/ap/01d37-how-major-us-stock-indexes-fared-monday-11-30-2026/"
+          "title": "Latest close (Mon Nov 30): S&P 500 7,344.73 (+0.65%), Dow 50,823.73 (+0.10%), Nasdaq 24,479.21 (+1.45%)",
+          "summary": "The S&P 500 gained 47.24 points, the Dow 48.79 and the Nasdaq 349.71 as AI-related shares rebounded (Alphabet +7.35%); the VIX fell to 21.51. Tuesday's session was still open at publication: at 11:32 am ET the S&P 500 was up 0.76% at 7,401, the Nasdaq up 1.06% and the Dow up 0.38%, led by Nvidia-linked names after Cerebras announced a partnership with Nvidia.",
+          "source": "HDFC Sky / The Motley Fool",
+          "date": "2026-12-01",
+          "url": "https://hdfcsky.com/news/nasdaq-rises-1-45percent-as-ai-rebound-drives-us-markets-higher-at-close-december-1-2026"
         },
         {
-          "title": "Oil: WTI settles $82.40 (-0.82%), Brent Jan $95.66 (+0.23%); November down about 21% and 19%",
-          "summary": "On Nov 30 the expiring January Brent contract rose 22 cents to $95.66, while February Brent settled at $90.44, down about 40 cents. WTI fell 68 cents to $82.40. For November, WTI fell just under 21%, its largest monthly loss since March 2020, and Brent just under 19%, as Gulf exports kept moving despite attacks on tankers and Saudi facilities.",
-          "source": "Reuters (via Yahoo Finance)",
+          "title": "Oil: Brent Feb $91.60 (+1.3%), WTI Jan $83.30 (+1.1%) Tuesday morning on Hormuz disruptions",
+          "summary": "Prices at 6:31 am ET Tuesday, Dec 1 (intraday, not settlements). Monday's settles: WTI Jan $82.40 (-0.8%), Brent Feb $90.44 (-0.4%) after the January Brent contract expired at $95.66. In November WTI fell about 21% and January Brent about 18.7%.",
+          "source": "Cornerstone Futures / The Library (citing Reuters)",
+          "date": "2026-12-01",
+          "url": "https://www.cornerstonefuturesllc.com/post/morning-highlights-brent-up-over-1-as-iran-bans-26-hormuz-service-vessels-and-claims-two-more-mine"
+        },
+        {
+          "title": "US natural gas: January Henry Hub settled $3.383/MMBtu on Monday (-3.1%)",
+          "summary": "NYMEX January gas settled at $3.383/MMBtu on Nov 30 and traded near $3.44 early Tuesday. Monday settles for December contracts: RBOB $2.4342/gal, heating oil $3.6458/gal.",
+          "source": "The Library (market data)",
           "date": "2026-11-30",
-          "url": "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html"
+          "url": "https://thelibraryestate.com/global-commodities-market-opening-oil-gains-more-than-1-as-hormuz-disruptions-counter-supply-glut-concern-dec-1-2026/"
+        },
+        {
+          "title": "Rates: 10-year yield back above 5% (5.04%) after strong ISM and JOLTS; Dec 9 Fed hike ~94% priced",
+          "summary": "The 10-year Treasury yield rose about 8 bp to 5.04% on Dec 1. The ISM manufacturing PMI for November came in at 55.4, above forecasts, and October job openings (JOLTS) were 7.739 million versus 7.43 million expected. Futures price roughly a 94% chance of a 25 bp hike at next week's Fed meeting. The November jobs report is due Friday, Dec 4.",
+          "source": "Trading Economics / The Motley Fool",
+          "date": "2026-12-01",
+          "url": "https://tradingeconomics.com/united-states/government-bond-yield/news/596893"
+        },
+        {
+          "title": "Dollar index up 0.4% to 104.47 on Monday; yen at 159.57 per dollar",
+          "summary": "On Nov 30 the dollar index rose 0.4% to 104.47; EUR/USD fell 0.49% to 1.088 and GBP/USD 0.6% to 1.3017, while USD/JPY stood at 159.57. Monday data: Chicago PMI 57.4 (Oct 55.3); Dallas Fed manufacturing index 6.8 (Oct 13.4).",
+          "source": "HDFC Sky",
+          "date": "2026-11-30",
+          "url": "https://hdfcsky.com/news/nasdaq-rises-1-45percent-as-ai-rebound-drives-us-markets-higher-at-close-december-1-2026"
         },
         {
           "title": "OPEC+ ends meeting without agreement on production baselines",
@@ -125,20 +153,6 @@
           "source": "Reuters (via Yahoo Finance)",
           "date": "2026-11-30",
           "url": "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html"
-        },
-        {
-          "title": "US natural gas: January futures near $3.44/MMBtu on mild December forecasts",
-          "summary": "January Henry Hub settled at $3.491 on Friday Nov 27 (-16.7 cents, -4.57%), down 6.9% on the week. Early Monday trade was near $3.43–3.44 as forecasts showed no widespread cold; Monday's settlement was not in the sources seen.",
-          "source": "Premier Energy Management",
-          "date": "2026-11-30",
-          "url": "https://www.premierenergymanagement.com/post/natural-gas-marketwatch-november-30-2026-january-slides-below-3-50-as-mild-december-outlook-de"
-        },
-        {
-          "title": "Rates: 10-year Treasury about 4.95–4.98%; a 25 bp Fed hike on Dec 9 is fully priced",
-          "summary": "Trading Economics reported the 10-year yield at 4.98% on Monday (another of its updates said about 4.95%), helped by higher oil and a rebound in AI stocks. CME FedWatch showed about a 99.6% chance of a quarter-point hike on Dec 9, and money markets price three more hikes by mid-2027. The November jobs report, JOLTS and ADP data are due this week.",
-          "source": "Trading Economics / 24/7 Wall St.",
-          "date": "2026-11-30",
-          "url": "https://tradingeconomics.com/united-states/government-bond-yield/news/605548"
         }
       ]
     },
@@ -146,18 +160,18 @@
       "name": "World",
       "items": [
         {
-          "title": "Trump asks Israel to hold off new strikes on Iran until a government is formed",
-          "summary": "President Trump said he does not support a fresh Israeli strike on Iran while Netanyahu leads a caretaker government. Gadi Eisenkot played down a unity government after two hours of talks with Netanyahu; reports put his deadline to form a government at Dec 6, with a possible 14-day extension.",
-          "source": "10 Things Global News (citing Times of Israel)",
+          "title": "US discourages Israel from striking Iran; Tehran warns of economic retaliation",
+          "summary": "AP reported that the Trump administration discouraged Prime Minister Netanyahu from new strikes on Iran. Iranian official Mohsen Rezaei said Iran would retaliate economically if the US resumes the war (CNN). Iran denied responsibility for a drone attack in Kuwait that killed two Italian contractors.",
+          "source": "Just Security (citing AP, CNN) / ABC News",
           "date": "2026-12-01",
-          "url": "https://www.10things.news/p/10-things-global-news-1st-december-21e"
+          "url": "https://www.justsecurity.org/166351/early-edition-december-1-2026/"
         },
         {
-          "title": "Russia strikes energy sites in six Ukrainian regions; outages in nine",
-          "summary": "Ukrainian officials said overnight strikes on Nov 30 hit energy facilities in six regions and caused power cuts in nine. Energy and fuel infrastructure was targeted 79 times in the past week, they said.",
-          "source": "10 Things Global News (citing AP, Reuters)",
-          "date": "2026-11-30",
-          "url": "https://www.10things.news/p/10-things-global-news-1st-december-21e"
+          "title": "Russia hits Kyiv in rare daytime attacks; Zaporizhzhia plant loses power again",
+          "summary": "AP reported Russian strikes killed five and wounded more than 20 on Dec 1; Democracy Now reported four killed in daytime attacks on Kyiv. The IAEA said the Zaporizhzhia nuclear plant lost off-site power for at least the 28th time. US envoys Witkoff and Kushner briefed the Senate Foreign Relations Committee (Reuters).",
+          "source": "Just Security (citing AP, Reuters) / Havana Times (Democracy Now)",
+          "date": "2026-12-01",
+          "url": "https://www.justsecurity.org/166351/early-edition-december-1-2026/"
         },
         {
           "title": "Estonia closes its road border with Russia for at least six months",
@@ -174,13 +188,6 @@
           "url": "https://www.10things.news/p/10-things-global-news-1st-december-21e"
         },
         {
-          "title": "Iran's rial hits a record low of 3 million per dollar",
-          "summary": "The currency reached the new low on Sunday. Unemployment is above 9% (23% among young people), and Tehran has scheduled two-hour power cuts three times a week. US Treasury Secretary Bessent warned of further closures and seizures involving Bank Sepah's UK subsidiary.",
-          "source": "10 Things Global News (citing AP)",
-          "date": "2026-11-30",
-          "url": "https://www.10things.news/p/10-things-global-news-1st-december-21e"
-        },
-        {
           "title": "Kim Jong Un makes his first formal state visit to China",
           "summary": "The North Korean leader left Monday evening at Xi Jinping's invitation. Xi and Trump are due to meet again at the G20 summit in Miami on Dec 14–15.",
           "source": "10 Things Global News (citing WSJ) / The Standard",
@@ -188,11 +195,18 @@
           "url": "https://www.10things.news/p/10-things-global-news-1st-december-21e"
         },
         {
-          "title": "Magnitude 6.8 earthquake in Chiapas shakes southern Mexico",
-          "summary": "Mexico's federal government reported a preliminary magnitude 6.8 quake centred in Chiapas on Nov 30, felt in parts of Mexico City. Damage reports were not available in the sources seen.",
-          "source": "The Standard (Hong Kong)",
-          "date": "2026-11-30",
-          "url": "https://www.thestandard.com.hk/world/article/350054/Magnitude-68-earthquake-shakes-southern-Mexico"
+          "title": "UN rights office: 'reasonable grounds' Israel committed war crimes in Lebanon since March",
+          "summary": "The UN human rights office said there are reasonable grounds to believe Israel committed war crimes in Lebanon since March 2026 (AP). In Gaza, Board of Peace chief Nickolay Mladenov said both Hamas and Israel share blame for delays in the ceasefire plan.",
+          "source": "Just Security (citing AP)",
+          "date": "2026-12-01",
+          "url": "https://www.justsecurity.org/166351/early-edition-december-1-2026/"
+        },
+        {
+          "title": "Pentagon says US strike on a boat in the Caribbean killed six",
+          "summary": "The Pentagon reported a strike on a vessel in the Caribbean that killed six people (NYT). Democracy Now said no evidence of drugs was presented. Separately, Greece's foreign and justice ministries were hit by a cyberattack that officials said may be linked to Chinese hackers (Reuters); attribution is unconfirmed.",
+          "source": "Just Security (citing NYT, Reuters) / Havana Times",
+          "date": "2026-12-01",
+          "url": "https://www.justsecurity.org/166351/early-edition-december-1-2026/"
         }
       ]
     },
@@ -219,6 +233,13 @@
           "source": "NFL.com / Yahoo Sports",
           "date": "2026-11-28",
           "url": "https://www.nfl.com/news/bo-nix-broncos-continue-to-flop-in-tough-road-matchups-we-got-punched-in-the-mouth"
+        },
+        {
+          "title": "Broncos next: vs Miami Dolphins, Sunday Dec 6, 3:05 pm CT (FOX)",
+          "summary": "Denver (8–3, first in the AFC West) hosts Miami at Empower Field at Mile High in Week 13. Kickoff is 2:05 pm MT / 3:05 pm CT.",
+          "source": "Yahoo Sports / StatChasers",
+          "date": "2026-11-30",
+          "url": "https://statchasers.com/nfl/teams/denver-broncos/schedule/"
         }
       ]
     }
