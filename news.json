@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T05:57:07-06:00",
+  "updated": "2026-12-02T12:50:49-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
@@ -12,25 +12,25 @@
           "url": "https://globenewswire.com/news-release/2026/12/02/3413766/0/en/scorpio-tankers-inc-announces-updates-on-fourth-quarter-2026-tce-rates.html"
         },
         {
+          "title": "VLCC Arabian Gulf–China earnings near $1.1 million/day, per Breakwave",
+          "summary": "Breakwave's Dec 1 bi-weekly report puts AG–China VLCC earnings near $1.1 million/day at the end of last week, more than three times Gulf of Oman and about four times US Gulf earnings. It links the firmness to late-November AG and Red Sea cargo demand, attacks on Saudi energy sites and a reported SOMO deferral of about 30 million barrels of Basra crude into early December. It also cites a record orderbook as a longer-term headwind.",
+          "source": "Breakwave Advisors",
+          "date": "2026-12-01",
+          "url": "https://www.breakwaveadvisors.com/insights/1212026wetreportjki5470o"
+        },
+        {
+          "title": "Clean routes ease: MR USGC–UKC down 40% to $6.81/bbl; LR2 MEG–Japan up to $26.58/bbl",
+          "summary": "In the week to Nov 27, MR US Gulf–UK Continent fell 40% to $6.81/bbl, MR UK Continent–USAC fell $0.27 to $3.44/bbl and MR Korea–Singapore fell $1.28 to $4.19/bbl. LR2 MEG–Japan rose $0.83 to $26.58/bbl. On the dirty side, Aframax USG–UKC doubled to $17.51/bbl and VLCC USG–China rose $0.35 to $17.43/bbl.",
+          "source": "IndexBox (Hellenic Shipping News data)",
+          "date": "2026-11-28",
+          "url": "https://www.indexbox.io/blog/dirty-tanker-rates-rebound-as-midsize-segments-lead-gains/"
+        },
+        {
           "title": "IMO extends MEPC 85 to Dec 4; no vote on Net-Zero Framework this week",
           "summary": "Member states chose to extend the environment committee through Friday, Dec 4 rather than reconvene the extraordinary session to adopt the Net-Zero Framework. A closed working group reports on Friday, after which the committee decides when, or whether, to resume; trade press expects adoption to slip into 2027. The IMO Secretary-General has said substantive text changes would need six months of recirculation.",
           "source": "Riviera",
           "date": "2026-12-01",
           "url": "https://www.rivieramm.com/news-content-hub/imo-session-to-adopt-net-zero-climate-framework-postponed-negotiations-continue-90752"
-        },
-        {
-          "title": "Sanctions: 'zombie' tankers using scrapped ships' identities passed Port State inspections",
-          "summary": "An NRK and TankerTrackers investigation found at least 28 Port State inspections over three years (20 in China, 8 in Malaysia) in which tankers sailing under scrapped ships' identities were not detained. One example used the name of Odfjell's former chemical tanker Bow Clipper, scrapped in India in early 2025, and transited Hormuz from April. Malaysia has opened an internal review; China did not respond.",
-          "source": "The Maritime Executive",
-          "date": "2026-12-01",
-          "url": "https://maritime-executive.com/article/report-zombie-tankers-are-avoiding-detection-in-port-state-inspections"
-        },
-        {
-          "title": "TORM joins OMX Copenhagen 25; Scorpio declines to buy Hafnia's TORM stake",
-          "summary": "TORM entered the Copenhagen C25 index from Dec 1. Scorpio president Robert Bugbee said buying Hafnia's roughly 19.8% holding (about 20.4m shares) did not fit its strategy; Hafnia intends to exit the stake, preferably by distributing the shares to its own shareholders. TORM's board had rejected Hafnia's stock-only merger proposals.",
-          "source": "ad-hoc-news.de",
-          "date": "2026-11-28",
-          "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/torm-earns-omx-copenhagen-25-slot-as-scorpio-rules-out-hafnia-stake-purchase/70565394"
         },
         {
           "title": "Russian diesel cargo off the US East Coast heads elsewhere after three weeks",
@@ -40,11 +40,11 @@
           "url": "https://gcaptain.com/russian-diesel-tanker-turns-away-from-u-s-after-three-week-standoff/"
         },
         {
-          "title": "Daehan Shipbuilding wins order for two 157,000 dwt suezmax tankers",
-          "summary": "The Korean yard booked two 157,000 dwt crude tankers for 250.8bn won (about $171m) from an unnamed Oceania-based owner. Delivery dates were not given.",
-          "source": "Seoul Economic Daily",
+          "title": "Sanctions: 'zombie' tankers using scrapped ships' identities passed Port State inspections",
+          "summary": "An NRK and TankerTrackers investigation found at least 28 Port State inspections over three years (20 in China, 8 in Malaysia) in which tankers sailing under scrapped ships' identities were not detained. One example used the name of Odfjell's former chemical tanker Bow Clipper, scrapped in India in early 2025, and transited Hormuz from April. Malaysia has opened an internal review; China did not respond.",
+          "source": "The Maritime Executive",
           "date": "2026-12-01",
-          "url": "https://en.sedaily.com/market/2026/12/01/daehan-shipbuilding-wins-2508-billion-won-tanker-order"
+          "url": "https://maritime-executive.com/article/report-zombie-tankers-are-avoiding-detection-in-port-state-inspections"
         }
       ]
     },
@@ -52,11 +52,18 @@
       "name": "Shipping, Ports & Security",
       "items": [
         {
-          "title": "Hormuz: Iran's IRGC says three tankers hit mines leaving the strait",
-          "summary": "Iran's Revolutionary Guards navy said three oil tankers struck mines on Tuesday while exiting Hormuz on a route Iran calls unauthorized; the third caught fire north of Oman's Musandam peninsula. The vessels, flags and any casualties were not identified, and Reuters notes maritime security agencies often report fewer incidents than the IRGC. Bloomberg reports empty tanker capacity heading to the Gulf is down 40% since late August.",
-          "source": "Insurance Journal (Reuters)",
-          "date": "2026-12-01",
-          "url": "https://www.insurancejournal.com/news/international/2026/12/01/894064.htm"
+          "title": "Hormuz: Iran says two more tankers caught fire after mine strikes; counts unverified",
+          "summary": "Iran's navy said a tanker caught fire early Wednesday, Dec 2, after striking a mine in the eastern Strait of Hormuz, and that another was hit Tuesday afternoon; the IRGC separately says five tankers struck mines on Tuesday. Reuters notes maritime security agencies have reported fewer incidents, often as unidentified projectiles, and no vessel names or damage details were given.",
+          "source": "gCaptain (Reuters)",
+          "date": "2026-12-02",
+          "url": "https://gcaptain.com/iran-says-tanker-catches-fire-after-hitting-sea-mine-in-strait-of-hormuz/"
+        },
+        {
+          "title": "Dardanelles briefly closed after sanctioned tanker Senator hits Çanakkale Bridge pier",
+          "summary": "The Russian-flagged suezmax Senator (160,000 dwt, built 2003, in ballast Egypt–Georgia) struck a pier of the 1915 Çanakkale Bridge near Lapseki on Tuesday and grounded, halting traffic both ways. Turkish coastal safety authority KEGM says five tugs refloated it early Wednesday and it was towed to Şevketiye anchorage; traffic has resumed. Cause and extent of bridge damage are not yet confirmed; the ship is under US, EU and UK sanctions.",
+          "source": "gCaptain",
+          "date": "2026-12-02",
+          "url": "https://gcaptain.com/russian-shadow-fleet-tanker-strikes-bridge-temporarily-shutting-dardanelles-to-shipping/"
         },
         {
           "title": "EU navy makes first boarding of a suspected shadow-fleet tanker in the Arabian Sea",
@@ -73,18 +80,25 @@
           "url": "https://gcaptain.com/capsized-tanker-carrying-7000-tonnes-of-diesel-nears-spanish-port-under-tow/"
         },
         {
+          "title": "Vitol expects a lasting LNG risk premium from the Iran conflict",
+          "summary": "Vitol's head of Asian LNG trading said buyers saw about 20% of world LNG supply disrupted by the conflict and expects a risk premium to persist, affecting contract terms and hedging. Asian and European gas prices are below wartime highs but still more than double pre-conflict levels.",
+          "source": "gCaptain (Bloomberg)",
+          "date": "2026-12-02",
+          "url": "https://gcaptain.com/iran-war-to-create-lasting-risk-premium-for-lng-flow-vitol-says/"
+        },
+        {
+          "title": "EU paid an estimated €10.3 billion for Yamal LNG in Jan–Nov ahead of import ban",
+          "summary": "NGO Urgewald estimates EU payments for Russian LNG since February 2022 at about €48 billion, with November deliveries worth about €1.56 billion and EU ports taking 72% of Yamal shipments. Yamal volumes are expected at 15 million tonnes in 2026; Novatek says Europe will be supplied until Dec 31 and Turkey from January 2027.",
+          "source": "gCaptain",
+          "date": "2026-12-02",
+          "url": "https://gcaptain.com/eu-payments-for-russian-lng-near-e50-billion-as-import-ban-approaches/"
+        },
+        {
           "title": "New Orleans: Mississippi safety zone at mile 95.5–96.5 remains through Dec 11",
           "summary": "The Coast Guard zone around the capsized American Heritage salvage, extending 500 ft from the east bank, runs through Dec 11 unless lifted earlier. Per the last city update, the alternate channel is closed, limited two-way traffic passes under the Crescent City Connection, and deep-draft ships and tows of 10+ barges move one way.",
           "source": "gCaptain",
           "date": "2026-11-18",
           "url": "https://gcaptain.com/coast-guard-restricts-mississippi-river-traffic-for-monthlong-cruise-ship-salvage/"
-        },
-        {
-          "title": "Red Sea: Houthi threats to Saudi ports follow coalition strikes on Hodeidah",
-          "summary": "After at least six coalition airstrikes on Hodeidah on Nov 25, the Houthis named Jeddah, Jazan, Yanbu and King Fahd Industrial Port as targets and told shipowners to withdraw vessels. As of Seatrade's report, no attacks on those ports had been reported. Lloyd's List reports Saudi Red Sea port calls have fallen as ships turn off AIS.",
-          "source": "Seatrade Maritime",
-          "date": "2026-11-25",
-          "url": "https://www.seatrade-maritime.com/security/houthis-threaten-saudi-ports-as-four-ships-attacked-near-hormuz"
         }
       ]
     },
@@ -92,11 +106,18 @@
       "name": "Markets",
       "items": [
         {
-          "title": "Latest close (Tue Dec 1): S&P 500 7,404.20 (+0.81%), Dow 50,935.33 (+0.22%), Nasdaq 24,800.05 (+1.31%)",
-          "summary": "Stocks rebounded after a weak November, led by AI-infrastructure and chip shares; communication services led and materials lagged. Dell rose about 7.5% and Bloom Energy about 18%, while Cardinal Health fell 5.5%. Index points: S&P +59.47, Dow +111.60, Nasdaq +320.84.",
+          "title": "Latest close (Tue Dec 1): S&P 500 7,404.20 (+0.8%), Dow 50,935.33 (+111.60, +0.2%), Nasdaq 24,800.05 (+1.3%)",
+          "summary": "Stocks rose Tuesday as investors weighed economic data and Middle East tensions; the VIX fell 12.3% to 19.26. Data showed ISM manufacturing at 55.4 for November (55.5 in October), October job openings at 7.7 million and construction spending up 1.7%. Wednesday's session was still open at the time of this update.",
+          "source": "Yahoo Finance (Zacks)",
+          "date": "2026-12-02",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-2-101500264.html"
+        },
+        {
+          "title": "Wednesday midday: Dow +0.83% at 51,356, S&P 500 flat at 7,405, Nasdaq −0.71% at 24,624",
+          "summary": "As of 11:31 a.m. ET, money rotated from technology into utilities and healthcare as the 10-year yield held near 5.06%. Nvidia was down 3.1% amid scrutiny of chip exports to China, MongoDB fell 16% despite an earnings beat, Macy's fell 13% on its outlook and Eli Lilly rose 3% after raising guidance. Intraday figures, not closing levels.",
           "source": "The Motley Fool",
-          "date": "2026-12-01",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+          "date": "2026-12-02",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/"
         },
         {
           "title": "Oil: Brent Feb settles $94.79 (+4.8%), WTI Jan $86.41 (+4.9%) on Tuesday",
@@ -106,11 +127,18 @@
           "url": "https://www.business-standard.com/amp/markets/commodities/oil-rises-nearly-5-as-demand-rebounds-middle-east-supply-disrupted-126120200045_1.html"
         },
         {
-          "title": "Rates: 10-year yield at 5.06% Wednesday; markets price a Dec 9 Fed hike",
-          "summary": "The 10-year Treasury yield closed Tuesday at 4.93% and rose to about 5.06% in Asian trading Wednesday. November ISM manufacturing came in at 55.4 and October job openings at about 7.74m, the most since May 2024. Futures price a quarter-point increase on Dec 9; Reuters puts the odds of a 50bp move at 11.6%, up from 4.7%. Friday's jobs report is next.",
-          "source": "AP via KSAT",
+          "title": "10-year Treasury closed Tuesday at 5.056%; Dec 9 Fed hike over 90% priced",
+          "summary": "The 10-year yield rose about 13 bp Tuesday to 5.056%, its first close above 5% since Nov 20, and was 5.046% Wednesday morning; the 2-year was 4.843%. With the policy range at 3.75–4.00%, futures price more than a 90% chance of a 25 bp hike at the Dec 9 meeting and about 9% for 50 bp.",
+          "source": "ROIC News",
           "date": "2026-12-02",
-          "url": "https://www.ksat.com/business/2026/12/02/asian-stocks-are-mixed-after-a-tech-led-rebound-on-wall-street/"
+          "url": "https://www.roic.ai/news/treasury-yields-diverge-as-traders-await-jobs-data-and-fed-decision-12-02-2026"
+        },
+        {
+          "title": "ADP: private payrolls +76,000 in November vs 80,000 expected",
+          "summary": "Services added 73,000 jobs (education and health +40,000) while manufacturing and professional services each lost 5,000. October was revised down to +67,000 from +86,000. Median pay for job-stayers rose 3.3% year over year. The official jobs report follows Friday.",
+          "source": "FinScans",
+          "date": "2026-12-02",
+          "url": "https://finscans.com/news/2026/12/02/us-adp-employment-adds-76k-in-november-missing-expectations"
         },
         {
           "title": "Dollar index at 104.74, strongest since March 2025; yen past 161",
@@ -118,13 +146,6 @@
           "source": "Reuters via WIFC",
           "date": "2026-12-02",
           "url": "https://wifc.com/2026/12/01/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk/"
-        },
-        {
-          "title": "Asia/Europe Wednesday: Nikkei 60,632.73 (+0.5%), Kospi +1.2%, Hang Seng -0.6%",
-          "summary": "Shanghai rose 0.4% and the ASX 200 0.8%, while Taiwan fell 0.7% and India's Sensex 1.2%. In early European trade the DAX was up 0.2%, CAC 40 0.8% and FTSE 100 0.3%. Eurozone November inflation eased to 3.7% from 4.0%. US S&P futures were down 0.3%.",
-          "source": "AP via KSAT",
-          "date": "2026-12-02",
-          "url": "https://www.ksat.com/business/2026/12/02/asian-stocks-are-mixed-after-a-tech-led-rebound-on-wall-street/"
         },
         {
           "title": "Warren Buffett dies at 96; Berkshire led by CEO Greg Abel and chairman Howard Buffett",
@@ -138,6 +159,27 @@
     {
       "name": "World",
       "items": [
+        {
+          "title": "Ukraine: large Russian strike hits Cherkasy bridge; Kharkiv bus station attack kills at least six",
+          "summary": "Zelenskyy said Russia used four ballistic missiles, 36 cruise missiles and up to 100 drones in a daytime attack that hit a key bridge in Cherkasy. In Kharkiv, the mayor said a strike on a bus station killed at least six and injured 12; Ukraine's air force reported 77 drones launched overnight, 57 downed.",
+          "source": "AP",
+          "date": "2026-12-02",
+          "url": "https://apnews.com/article/russia-ukraine-war-kharkiv-attack-5f9fcd99992f6305a0a738c6a37637cc"
+        },
+        {
+          "title": "NATO ministers meet in Brussels; Rubio warns of war spillover",
+          "summary": "At the NATO foreign ministers' meeting, Secretary of State Rubio said the Russia–Ukraine war risks spreading and that any country facing a threat in its airspace may shoot it down. Poland asked allies to consider intercepting Russian missiles and drones before they reach EU territory.",
+          "source": "Reuters",
+          "date": "2026-12-02",
+          "url": "https://www.reuters.com/world/europe/rubio-warns-russia-ukraine-war-spillover-with-unimaginable-dangers-2026-12-02/"
+        },
+        {
+          "title": "US Treasury says measures to isolate Iran's economy are working",
+          "summary": "Treasury Secretary Bessent said the campaign has halted Iran's oil trade, pushed its currency to a record low and cut access to payment networks. The US naval blockade of Iranian ports remains in place.",
+          "source": "Reuters",
+          "date": "2026-12-02",
+          "url": "https://www.reuters.com/business/finance/us-treasury-says-its-moves-isolate-irans-economy-are-working-2026-12-02/"
+        },
         {
           "title": "Ukraine talks: Kushner and Witkoff brief US senators; Kushner cites progress on security",
           "summary": "The envoys held a closed-door briefing with the Senate Foreign Relations Committee. Kushner said US and Ukrainian negotiators were moving toward a shared view of postwar security, without giving details. Zelensky said on Nov 30 there were more specifics on security guarantees after meeting NATO's top commander in Kyiv.",
@@ -153,25 +195,18 @@
           "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-2-2026/4144775"
         },
         {
-          "title": "Saudi Arabia and Qatar sign a defense cooperation agreement",
-          "summary": "The two Gulf states signed the pact; its terms were not disclosed. Trump also said Türkiye will receive F-35s and that Ankara agreed to give up its S-400 systems; Ankara's confirmation was not reported.",
-          "source": "Anadolu Agency",
-          "date": "2026-12-02",
-          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-2-2026/4144775"
+          "title": "House passes permitting overhaul 249–176",
+          "summary": "The bill aims to speed federal reviews of large energy and infrastructure projects and limit lawsuits against them; environmental groups opposed it. It now goes to the Senate.",
+          "source": "The New York Times",
+          "date": "2026-12-01",
+          "url": "https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html"
         },
         {
-          "title": "Over 100 dead after migrant boat capsizes off Mauritania",
-          "summary": "More than 100 people died when a migrant boat overturned off the Mauritanian coast, Anadolu reports. In eastern DR Congo, thousands fled toward Uvira as an armed coalition advanced.",
-          "source": "Anadolu Agency",
+          "title": "UAE leaves the four-nation group seeking to end Sudan's war",
+          "summary": "The UAE withdrew from the Quad with Egypt, Saudi Arabia and the US, with adviser Anwar Gargash citing differing views on priorities.",
+          "source": "Reuters",
           "date": "2026-12-02",
-          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-2-2026/4144775"
-        },
-        {
-          "title": "Schumer re-elected Senate Democratic leader; Poland's Tusk backs shooting down airspace violators",
-          "summary": "Senate Democrats re-elected Chuck Schumer as leader. Polish PM Donald Tusk said Poland should not hesitate to shoot down aircraft or drones violating its airspace, and Germany's President Steinmeier urged more European military support for Ukraine.",
-          "source": "Anadolu Agency",
-          "date": "2026-12-02",
-          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-2-2026/4144775"
+          "url": "https://www.reuters.com/world/middle-east/uae-withdraws-quad-grouping-set-up-end-war-sudan-2026-12-02/"
         }
       ]
     },
