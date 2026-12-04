@@ -1,57 +1,50 @@
 {
-  "updated": "2026-12-03T13:00:18-06:00",
+  "updated": "2026-12-04T06:01:43-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
       "items": [
         {
-          "title": "Baltic week 48: MR US Gulf–UKC up 101 points to WS336, about $44,800/day",
-          "summary": "In the Baltic Exchange report for the week to Nov 27, TC14 (38kt USG–UKC) rose to WS336, a TCE near $44,800/day (+$21,100), and TC21 USG–Caribbean rose to a $1.11 million lumpsum (about $41,200/day). The MR Atlantic triangulation basket moved to $52,300/day from $36,400. Going the other way, TC2 ARA–US Atlantic Coast fell 25 points to WS153, about $6,600/day.",
-          "source": "Baltic Exchange",
-          "date": "2026-11-27",
-          "url": "https://www.balticexchange.com/en/data-services/WeeklyRoundup/tanker/news/2026/tanker-report-week-48.html"
+          "title": "Paris shadow-fleet meeting weighs sanctions on ships carrying fuel to Russia",
+          "summary": "France and Britain are hosting about 40 countries in Paris on Dec 4 to advance a 'reverse maritime services ban' that would sanction ships delivering gasoline and diesel to Russia. The measure is under discussion for the EU's 22nd sanctions package, some member states still oppose it, and it may be phased in because it could affect South Korea and Turkey. More than a dozen suspected shadow-fleet tankers have been seized in Europe so far in 2026.",
+          "source": "Baird Maritime (Reuters)",
+          "date": "2026-12-04",
+          "url": "https://www.bairdmaritime.com/shipping/tankers/new-sanctions-push-takes-aim-at-ships-supplying-fuel-to-russia"
         },
         {
-          "title": "Scorpio Tankers Q4 to date: LR2 about $176,000/day, MR $58,000/day",
-          "summary": "Scorpio's quarter-to-date update puts LR2 pool and spot earnings at about $176,000/day on 71% of expected Q4 days, MR at $58,000/day on 80%, and Handymax at $51,000/day on 71%. The company says the figures may change as the quarter goes on.",
-          "source": "GlobeNewswire (Scorpio Tankers)",
-          "date": "2026-12-02",
-          "url": "https://globenewswire.com/news-release/2026/12/02/3413766/0/en/scorpio-tankers-inc-announces-updates-on-fourth-quarter-2026-tce-rates.html"
+          "title": "GMS unit seeks US licence to buy up to 26 sanctioned VLCCs",
+          "summary": "Dubai-based Lila Global, a subsidiary of ship recycler GMS, is negotiating to buy sanctioned tankers and has approached the US Treasury for approval; its founder said it could take about 26 VLCCs averaging around 17 years old. Two sources said Trafigura and Mercuria are also exploring purchases (both declined comment). EU and other sanctions could still complicate any deal.",
+          "source": "Baird Maritime (Reuters)",
+          "date": "2026-12-03",
+          "url": "https://www.bairdmaritime.com/shipping/tankers/shipping-firm-negotiates-to-buy-ageing-tankers-hit-by-western-sanctions"
         },
         {
-          "title": "IMO MEPC: Net-Zero Framework start likely moves to 2029",
-          "summary": "Observers at the IMO environment committee say the emerging outcome pushes the expected entry into force of the Net-Zero Framework from 2027 to 2029, with talks continuing in 2027 on a revised text that reopens the fuel-intensity targets and the two-tier compliance setup. The outcome still depends on approval of the committee report on Friday, Dec 4.",
+          "title": "IMO: 587 ships now listed as flying false flags, up from 529 in April",
+          "summary": "The IMO's ship information system lists 587 vessels using fraudulent flags, about 11% more than in April, and nearly 40 member states have reported unauthorised use of their flags. The figure comes as Western governments step up checks on shadow-fleet tankers.",
           "source": "gCaptain",
+          "date": "2026-12-02",
+          "url": "https://gcaptain.com/imo-identifies-nearly-600-ships-flying-false-flags-as-maritime-fraud-expands/"
+        },
+        {
+          "title": "IMO climate talks: Pacific states consider court action as committee wraps up",
+          "summary": "Tuvalu's transport minister said Tuvalu and others are considering cases at the International Court of Justice and the Law of the Sea tribunal over delays to the Net-Zero Framework, and that Tuvalu would resubmit its levy proposal of at least $150 per tonne of CO2e if efforts to dismantle the framework continue. The environment committee's final report was due Dec 4; its outcome was not yet available at this update.",
+          "source": "Riviera",
           "date": "2026-12-03",
-          "url": "https://gcaptain.com/imo-net-zero-framework-faces-major-overhaul-as-climate-talks-stall-again/"
+          "url": "https://www.rivieramm.com/news-content-hub/pacific-islands-states-say-oil-profiteers-are-taking-over-talks-on-imo-climate-framework-90773"
         },
         {
-          "title": "Russian diesel-to-US deal stalls; MR Agioi Fanendes turns away from US coast",
-          "summary": "The Malta-flag 49,996 dwt product tanker, the only non-sanctioned ship in the group carrying cargo under a late-October deal for 300,000 tons of Russian diesel, circled off the US coast for weeks and was heading southeast on Dec 1. Other cargoes went to Brazil and the Mediterranean; a Kpler analyst described the deal as effectively dead, and Kpler suggests Brazil as the likely destination.",
-          "source": "Maritime Executive",
-          "date": "2026-12-02",
-          "url": "https://maritime-executive.com/article/last-tanker-carrying-russian-diesel-heads-away-from-us-coast"
+          "title": "Gibson (Nov 27): MR US Gulf–Brazil up 98 points to WS394, about $52,750/day",
+          "summary": "Latest available Gibson clean report: TC18 USG–Brazil rose to WS394 (+98), about $52,750/day (+$17,500), while TC7 Singapore–East Coast Australia fell 66 points to WS326, about $36,000/day. In the MEG, TC1 LR2 to Japan was WS1,053 (about $326,000/day) and TC5 LR1 WS994 (about $221,000/day). Gibson described UK Continent owners as firm heading into Christmas after a pre-Thanksgiving clear-out.",
+          "source": "Gibson Shipbrokers",
+          "date": "2026-11-27",
+          "url": "https://www.gibsons.co.uk/report/long-haul-by-default/"
         },
         {
-          "title": "Jones Act waiver extended 90 days to Feb 14, 2027; 356 shipments to date",
-          "summary": "The waiver, in place since March 17, has been extended again through Feb 14. Since August requests are reviewed case by case and shipments have slowed from 1.9 to 0.6 per day; 356 voyages have moved about 94.1 million bbl of crude and products, roughly three-quarters loading in the US Gulf. Figures are from the American Energy Alliance, a group that favors repeal; a Honolulu report cites MARAD at 358 waiver shipments.",
-          "source": "American Energy Alliance",
-          "date": "2026-12-03",
-          "url": "https://www.americanenergyalliance.org/2026/12/latest-trump-extension-of-jones-act-waiver-highlights-need-for-full-repeal/"
-        },
-        {
-          "title": "Norwegian owners ask IMO to act on reuse of scrapped ships' identities",
-          "summary": "Norway's NRK found at least 10 ships scrapped by Norwegian owners whose names and IMO numbers have been reused, including ex-Odfjell product tanker Bow Clipper (scrapped 2025), whose identity appeared in Hormuz transits in April–June 2026. Seventeen vessels using such numbers passed 28 port state inspections (20 in China, 8 in Malaysia) without detention; Malaysia has opened an internal review.",
-          "source": "Maritime Executive",
-          "date": "2026-12-02",
-          "url": "https://maritime-executive.com/article/norwegian-shipowners-call-on-imo-to-address-id-theft-of-scrapped-vessels"
-        },
-        {
-          "title": "S&P: 17,900 dwt chemical tanker Bagshot sold for $37.25m, above valuation",
-          "summary": "VesselsValue reports Union Maritime sold the 2023 Hyundai Mipo-built chemical tanker Bagshot for $37.25 million against a VV value of $30.71 million. The same weekly report notes older MR2 values moving higher, while crude tanker values are broadly stable.",
-          "source": "Hellenic Shipping News / VesselsValue",
-          "date": "2026-12-02",
-          "url": "https://www.hellenicshippingnews.com/weekly-vessel-valuations-report-december-1-2026/"
+          "title": "Capital Tankers buys 14 crude newbuilds from Capital Maritime for $1.61bn",
+          "summary": "The Oslo-listed company is acquiring 11 VLCCs (306,000 dwt, Hengli) and two Suezmaxes (157,000 dwt, HD Hyundai Samho) for $1.5025bn, plus the Suezmax resale Athos II for $107.2m. Brokers valued the ships at $2.19bn; deliveries run from July 2027 to Q3 2028, taking the fleet from 33 to 47 ships.",
+          "source": "Baird Maritime",
+          "date": "2026-12-01",
+          "url": "https://www.bairdmaritime.com/shipping/tankers/capital-tankers-buys-14-newbuilds"
         }
       ]
     },
@@ -59,53 +52,39 @@
       "name": "Shipping, Ports & Security",
       "items": [
         {
-          "title": "IMO register: 151 confirmed ship incidents around Hormuz since Feb 28; 26 seafarers dead",
-          "summary": "The IMO count, updated Dec 3, shows incidents by month of 15 in September, 34 in October and 24 in November. JMIC keeps the threat level at SEVERE in the Strait; transits were 339 in the week to Nov 25, up from 263 the week before but about 65% below pre-war levels.",
+          "title": "Hormuz: IRGC says three tankers hit mines; not independently verified",
+          "summary": "Iran's Revolutionary Guards said three tankers struck mines since Thursday night (Dec 3), two north of Khasab and one off Musandam, and that two accompanying tankers turned back into the Gulf. The ships were not named and Reuters said it could not independently verify the claim.",
+          "source": "gCaptain (Reuters)",
+          "date": "2026-12-04",
+          "url": "https://gcaptain.com/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/"
+        },
+        {
+          "title": "LNG carrier Glasgow struck by projectile while leaving Hormuz; crew safe",
+          "summary": "The Liberia-flag, 174,000 cbm Glasgow (built 2016) was hit by an unidentified projectile on Dec 2 while exiting the strait (UKMTO Warning 229-26). Crew are reported safe; the extent of damage and whether the ship was laden are not known. Dutch TTF gas rose 4.53% on Wednesday and eased 3.73% Thursday morning.",
+          "source": "Baird Maritime",
+          "date": "2026-12-04",
+          "url": "https://bairdmaritime.com/security/incidents/glasgow-lng-carrier-hormuz-strike"
+        },
+        {
+          "title": "Iran's 'non-compliant' ship list grows to 239; about 30% of its route used by non-Iran-linked ships",
+          "summary": "Lloyd's List Intelligence says roughly 30% of monthly transits on the Iranian-controlled northern Hormuz route are by ships not linked to Iran, many Chinese-linked. Ambrey says Iran's list of 'non-compliant' vessels rose from 126 to 239, about half of them crude tankers. JMIC counted 203 security incidents in the region from the start of the war to Nov 29.",
           "source": "gCaptain",
           "date": "2026-12-03",
-          "url": "https://gcaptain.com/imo-confirms-more-than-150-ship-incidents-as-attacks-surge-around-strait-of-hormuz/"
+          "url": "https://gcaptain.com/people-are-willing-to-accept-the-iranian-traffic-system-lloyds-list-intelligence/"
         },
         {
-          "title": "Iran adds 26 tugs and salvage vessels to its Hormuz target list",
-          "summary": "Iran's Persian Gulf Strait Authority listed 26 tugs and salvage craft as targets; several tugs have been hit since March. Iran claims two or more tankers strike mines daily, which is unverified; CENTCOM says the strait is open and that it struck a drone boat it said was preparing to lay mines.",
-          "source": "Maritime Executive",
+          "title": "US Treasury: Iran has loaded no oil onto ships since Aug 25",
+          "summary": "Marking 100 days of its sanctions campaign, the Treasury said Iran has loaded no crude since Aug 25 and has none at sea outside the US blockade; more than 280 targets including 30 ships were sanctioned in that period. Secretary of State Rubio said the US sees no need for military action against Iran for now.",
+          "source": "Iran International",
           "date": "2026-12-02",
-          "url": "https://maritime-executive.com/article/iran-seeks-to-expand-scope-of-its-strait-of-hormuz-attacks"
+          "url": "https://www.iranintl.com/en/202612026707"
         },
         {
-          "title": "Turkish Straits: 39 ships waiting in storm after second grounding",
-          "summary": "After the sanctioned 160,000 dwt tanker Senator lost power at the Çanakkale Bridge on Dec 1 and was refloated to anchorage, the 2,059 dwt grain ship Alya Beren dragged anchor and grounded north of Istanbul on Dec 2. With the storm ongoing, 7 ships were waiting northbound and 32 southbound.",
-          "source": "Maritime Executive",
-          "date": "2026-12-02",
-          "url": "https://maritime-executive.com/article/turkey-responds-as-russian-tanker-and-ukrainian-grain-ship-ground"
-        },
-        {
-          "title": "Hapag-Lloyd plans full return to Suez routing in Q1 2027",
-          "summary": "CEO Rolf Habben Jansen said services will be phased back through the Red Sea from December, starting with an eastbound SE1 sailing from Algeciras on Dec 5. Maersk has also resumed more than five additional services via the corridor.",
-          "source": "Middle East Observer",
-          "date": "2026-12-02",
-          "url": "https://meobserver.news/maritime/2026/12/02/hapag-lloyd-targets-full-return-to-suez-canal-in-q1-2027/"
-        },
-        {
-          "title": "Red Sea: Houthis claim strikes on Jeddah port; coalition orders Ras Isa evacuated",
-          "summary": "The Houthis claimed five operations including Jeddah port and Saudi gas plants and urged shipping companies to remove vessels from Saudi Red Sea ports; Saudi authorities had not confirmed the claims. The coalition said it destroyed five Houthi capabilities at Ras Isa. No actual shipping disruption was reported.",
-          "source": "The Defense Post",
-          "date": "2026-11-30",
-          "url": "https://thedefensepost.com/2026/11/30/houthis-claim-jeddah-port-attack/"
-        },
-        {
-          "title": "Capsized diesel tanker Med Emre under tow toward Cartagena",
-          "summary": "The Malta-flag tanker, which capsized off Ibiza on Nov 25 with about 7,000 tonnes of diesel, was being towed toward Escombreras/Cartagena with arrival possible from Dec 3. No pollution has been reported and a 1 nm exclusion zone is in place; Murcia's regional government opposes the plan.",
+          "title": "Dardanelles reopens after sanctioned Suezmax Senator hits Çanakkale Bridge pier",
+          "summary": "The Russian-flag, roughly 160,000 dwt Senator (built 2003, in ballast Egypt–Georgia) lost power, drifted into a pier of the 1915 Çanakkale Bridge and grounded, suspending two-way traffic. Five tugs refloated it early Dec 2 and towed it to Çevikiye anchorage, after which traffic resumed; reports differ on whether the bridge was damaged.",
           "source": "gCaptain",
-          "date": "2026-12-01",
-          "url": "https://gcaptain.com/capsized-tanker-carrying-7000-tonnes-of-diesel-nears-spanish-port-under-tow/"
-        },
-        {
-          "title": "Port update: Antwerp and Bremerhaven yards near or over capacity; Houston rail dwell 7 days",
-          "summary": "Kuehne+Nagel's weekly update (Nov 25–Dec 1) lists vessel waits of about 8 days at Durban, 2.3 at Le Havre, 2.1 at Antwerp and 1.8 at Rotterdam, with Bremerhaven yard occupancy at 105%. In the US Gulf, rail dwell was 7 days at Houston, 4 at New Orleans and 3 at Mobile.",
-          "source": "Kuehne+Nagel",
-          "date": "2026-12-01",
-          "url": "https://mykn.kuehne-nagel.com/news/article/port-operational-updates-from-01-12-2026"
+          "date": "2026-12-02",
+          "url": "https://gcaptain.com/russian-shadow-fleet-tanker-strikes-bridge-temporarily-shutting-dardanelles-to-shipping/"
         }
       ]
     },
@@ -113,53 +92,53 @@
       "name": "Markets",
       "items": [
         {
-          "title": "Wed Dec 2 close: Dow 51,257.32 (+321.99, +0.63%), S&P 500 7,401.26 (−2.94, −0.04%), Nasdaq 24,689.01 (−0.45%)",
-          "summary": "Latest completed session (Thursday's is still in progress). Investors weighed November ADP payrolls of +76,000 (October revised to 67,000) against expectations of a 25 bp Fed hike next week; health care led (+1.7%) while technology (−0.9%) and communication services (−1.5%) lagged.",
+          "title": "Stocks: Wed Dec 2 is the latest confirmed close — Dow 51,257.32 (+0.63%), S&P 500 7,401.26 (−0.04%), Nasdaq 24,689.01 (−0.45%)",
+          "summary": "Closing figures for Thursday Dec 3 were not available from our sources at this update. On Dec 2, health care led and technology lagged as investors weighed weak ADP payrolls against an expected 25 bp Fed hike. Ahead of Thursday's session, Salesforce was down more than 10% after hours on weaker guidance, and Snowflake rose after raising its outlook.",
           "source": "Yahoo Finance / Zacks",
           "date": "2026-12-03",
           "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-3-081400488.html"
         },
         {
-          "title": "Oil: Brent settled $95.33 (+0.57%) and WTI $86.99 (+0.67%) on Dec 2; lower on Dec 3",
-          "summary": "On Thursday Brent traded about 1.6–2% lower near $93.4 after a two-day rise of about 5.4%, as a fourth straight US crude build (+3.3 million bbl to 422.2 million, EIA) offset concern over attacks on tankers near Hormuz.",
-          "source": "Investrade / Trading Economics",
+          "title": "Brent near $90.6 early Friday, down more than 2%, after easing to about $93 Thursday",
+          "summary": "Brent was still up about 3% for the week on Dec 4. Gulf crude loadings recovered to over 80% of pre-war levels in November, while attacks on Hormuz tankers and Saudi infrastructure continued to support prices. Exact Dec 3 settlements were not available at this update.",
+          "source": "Trading Economics",
+          "date": "2026-12-04",
+          "url": "https://tradingeconomics.com/commodity/brent-crude-oil/news/571308"
+        },
+        {
+          "title": "EIA: US crude stocks up 3.29 million bbl to 422.2 million; WTI below $86",
+          "summary": "For the week to Nov 27, US commercial crude inventories rose 3.288 million barrels against an expected 0.4 million draw, the fourth straight weekly build, while output hit a record for a sixth week. WTI fell about 1.5% on Dec 3 to below $86 after a two-day rally of about 5.6%.",
+          "source": "Trading Economics",
           "date": "2026-12-03",
-          "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+          "url": "https://tradingeconomics.com/commodity/crude-oil/news/506822"
         },
         {
-          "title": "Natural gas: Henry Hub near $3.61/mmBtu Dec 3; storage draw of 24 Bcf",
-          "summary": "Front-month gas rose for a third session to about $3.61, below the Nov 20 nine-month high of $3.75. EIA reported a 24 Bcf withdrawal for the week to Nov 27, leaving 3,834 Bcf in storage, 2.6% above the five-year average and 2.3% below a year ago.",
-          "source": "IndexBox / Trading Economics",
+          "title": "Natural gas below $3.50/MMBtu; US LNG exports hit record 12.06 Mt in November",
+          "summary": "Henry Hub futures slipped under $3.50 on Dec 3 after two days of gains. Preliminary LSEG data put November US LNG exports at a record 12.06 million tonnes, above March's 11.4 million.",
+          "source": "Trading Economics",
           "date": "2026-12-03",
-          "url": "https://www.indexbox.io/blog/eia-lower-48-natural-gas-storage-fell-24-bcf-in-week-ending-nov-27/"
+          "url": "https://tradingeconomics.com/commodity/natural-gas/news/510449"
         },
         {
-          "title": "Fed: 25 bp hike at the Dec 8–9 meeting largely priced in; 10-year at 5.08%",
-          "summary": "Futures on Dec 2 showed a 25 bp hike as the base case, with the odds of 50 bp rising to 8.8% from 4.7%. The 10-year Treasury yield rose to 5.076%, a two-week high, and eased to about 5.06% on Dec 3 as oil fell.",
-          "source": "Reuters via Kitco",
-          "date": "2026-12-02",
-          "url": "https://www.kitco.com/news/off-the-wire/2026-12-02/dollar-firm-fed-hike-bets-yen-161-puts-japan-intervention-focus"
-        },
-        {
-          "title": "Dollar index at 104.7, strongest since March 2025; yen at 161.47 before US–Japan talks",
-          "summary": "The yen weakened to 161.47 per dollar on Dec 2 and the euro touched $1.0852. Japan's finance minister said Tokyo is ready for decisive action, and she held online talks with Treasury Secretary Bessent late on Dec 3 Japan time, agreeing to cooperate closely on currencies. USD/JPY was near 160.9 on Dec 3.",
-          "source": "Reuters via Kitco",
-          "date": "2026-12-02",
-          "url": "https://www.kitco.com/news/off-the-wire/2026-12-02/dollar-firm-fed-hike-bets-yen-161-puts-japan-intervention-focus"
-        },
-        {
-          "title": "Data Dec 3: ISM services 55.8; initial jobless claims 181,000",
-          "summary": "The ISM services index rose to 55.8 in November from 54.5, with new orders at 61.9, employment at 48.9 and prices paid easing to 68.5 from 73.0. Initial claims fell to 181,000 for the week ended Nov 28 versus about 192,000 expected; holiday seasonal effects were noted. November payrolls are due Friday, Dec 4.",
-          "source": "Kitco",
+          "title": "10-year Treasury yield eases to 5.06%; 25 bp Fed hike fully priced for next week",
+          "summary": "The 10-year yield fell for a third session on Dec 3 to 5.06%, still near a two-week high, as lower oil eased inflation concerns. Markets fully price a 25 bp increase at the Dec 8–9 FOMC meeting. The November jobs report is due today, Dec 4, at 7:30 am CT.",
+          "source": "Trading Economics",
           "date": "2026-12-03",
-          "url": "https://www.kitco.com/news/article/2026-12-03/gold-rises-3765oz-after-ism-services-pmi-improves-558-november"
+          "url": "https://tradingeconomics.com/united-states/government-bond-yield/news/599355"
         },
         {
-          "title": "AEQUITA completes purchase of SABIC's European petrochemicals business",
-          "summary": "The business, with more than €5 billion in revenue and about 1,900 staff at sites in the Netherlands, Germany, Belgium and the UK, joins AEQUITA's Velogy, which will also be SABIC's exclusive European distributor. Including the LyondellBasell assets bought in May, Velogy has about €8 billion in revenue.",
-          "source": "Reuters (RNS) via TradingView",
-          "date": "2026-12-02",
-          "url": "https://www.tradingview.com/news/reuters.com,2026-12-02:newsml_RSB5773Fa:0-rcs-aequita-se-co-kgaa-aequita-acquires-sabic-s-european-petchem-business/"
+          "title": "Dollar index at 105, highest since March 2025; on course for sixth weekly gain",
+          "summary": "The dollar index rose for a fifth session on Dec 3 to about 105 and held there on Dec 4. Traders are watching for possible Japanese yen-buying intervention following a call between Japan's finance minister and US Treasury Secretary Bessent.",
+          "source": "Trading Economics",
+          "date": "2026-12-04",
+          "url": "https://tradingeconomics.com/united-states/currency/news/507238"
+        },
+        {
+          "title": "Nikkei falls about 2.7% to near 59,900 on Friday, ending six-day gain streak",
+          "summary": "Tokyo shares fell on Dec 4 in a technology-led selloff, with SoftBank down 7% and Advantest, Kioxia, Ibiden and Lasertec down 5–7%; the Kospi lost more than 2%. The Nikkei remains up about 2.1% for the week. On Dec 3 in Europe, the STOXX 600 was little changed at 656 as bank shares fell.",
+          "source": "Trading Economics",
+          "date": "2026-12-04",
+          "url": "https://tradingeconomics.com/japan/stock-market/news/601004"
         }
       ]
     },
@@ -167,46 +146,46 @@
       "name": "World",
       "items": [
         {
-          "title": "Kyiv: Russian strike on shopping center kills at least 4, damages German embassy",
-          "summary": "Mayor Vitali Klitschko reported at least four dead in the Obolon district; Germany summoned Russia's ambassador, and Defense Minister Boris Pistorius said the incident has potential for escalation. Ukrainian officials said 25 people were killed across the country the previous day.",
-          "source": "Reuters",
+          "title": "Jensen Huang testifies to Senate Banking Committee on chip smuggling",
+          "summary": "In his first public testimony since the Nvidia export scandal broke, Huang told senators on Dec 3 he believes computers containing Nvidia chips are being smuggled overseas, and said the company's chief security officer will now report directly to him. Ranking member Elizabeth Warren called it a national security scandal; Rep. Gregory Meeks said Huang had told lawmakers the White House requested Nvidia's $25 million ballroom donation (Meeks's account).",
+          "source": "Euronews",
           "date": "2026-12-03",
-          "url": "https://www.reuters.com/world/europe/kyiv-drone-incident-has-potential-escalation-german-defence-minister-says-2026-12-03/"
+          "url": "https://www.euronews.com/2026/12/03/nvidia-ceo-admits-chip-smuggling-overseas-during-us-senate-hearing"
         },
         {
-          "title": "Israel: Eisenkot's coalition bid back on track after Bennett split",
-          "summary": "Naftali Bennett said he would not join a minority government relying on Arab parties, but all six of his faction partners broke with him to negotiate directly with Gadi Eisenkot, who has until Dec 6 to form a government that would replace Netanyahu.",
-          "source": "Reuters",
+          "title": "Trump signs bipartisan permitting reform into law",
+          "summary": "The White House lists the signing on Dec 3 of the American Affordability and Jobs Act, which sets enforceable deadlines for NEPA environmental reviews and speeds transmission projects. Ceremony details were not confirmed in the listing.",
+          "source": "White House",
           "date": "2026-12-03",
-          "url": "https://www.reuters.com/world/middle-east/israels-eisenkot-back-track-bid-oust-netanyahu-after-brief-coalition-snag-2026-12-03/"
+          "url": "https://www.whitehouse.gov/news/page/1"
         },
         {
-          "title": "Energy permitting overhaul heads to Trump's desk",
-          "summary": "The House passed the bill 249–176 after Senate approval. It shortens agency review deadlines, exempts some projects from NEPA review, generally requires legal challenges within 150 days and requires data centers to pay for their energy use. A White House official said Trump will sign it Thursday; signing not yet confirmed.",
-          "source": "AP via OPB",
-          "date": "2026-12-01",
-          "url": "https://www.opb.org/article/2026/12/01/house-passes-bill-to-speed-up-permitting-reviews-for-energy-and-infrastructure-projects/"
-        },
-        {
-          "title": "Nvidia–China inquiry: Commerce Secretary Lutnick to testify publicly Dec 17",
-          "summary": "Lutnick agreed to a public Senate Banking hearing after earlier offering only a closed-door interview. Rep. John Moolenaar says Nvidia's general counsel gave testimony that contradicts CEO Jensen Huang's; the House Intelligence chair has asked Huang to appear on Dec 9. These are lawmakers' claims.",
-          "source": "Politico",
+          "title": "Witkoff and Kushner give senators first classified Ukraine briefing",
+          "summary": "The two envoys briefed the Senate Foreign Relations Committee for nearly two hours on Dec 1; Kushner said there was progress on post-war security arrangements. Ranking Democrat Jeanne Shaheen said there would be no progress until the US presses Putin. No date or venue is set for the next round of talks.",
+          "source": "Reuters via Devdiscourse",
           "date": "2026-12-02",
-          "url": "https://www.politico.com/live-updates/2026/12/02/congress/lutnick-gop-nvidia-banking-hearing-senate-scott-01190585"
+          "url": "https://www.devdiscourse.com/article/international/4014900-trump-envoy-says-progress-made-in-ukraine-talks-democrats-skeptical"
         },
         {
-          "title": "Denmark and France to sign nuclear deterrence cooperation declaration",
-          "summary": "Prime Minister Mette Frederiksen met President Emmanuel Macron on Dec 3 to sign a declaration of intent on nuclear deterrence cooperation, citing what she described as increased Russian sabotage and cyberattacks in Europe.",
-          "source": "Reuters",
-          "date": "2026-12-03",
-          "url": "https://www.reuters.com/world/europe/denmark-says-it-will-sign-nuclear-deterrence-plan-with-france-2026-12-03/"
+          "title": "Supreme Court hears challenge to state AR-15 bans",
+          "summary": "The court heard arguments on Dec 2 in cases from Cook County, Illinois, and Connecticut on whether bans on AR-15-style rifles violate the Second Amendment. SCOTUSblog's recap described the justices as appearing divided; 11 states have such bans.",
+          "source": "SCOTUSblog",
+          "date": "2026-12-02",
+          "url": "https://www.scotusblog.com/2026/11/the-december-oral-argument-session-begins/"
         },
         {
-          "title": "WMO: record El Niño expected to last until at least March 2027",
-          "summary": "The World Meteorological Organization says the current El Niño is the strongest since records began in the 1950s and is likely to persist through at least March 2027.",
-          "source": "WMO",
-          "date": "2026-12-03",
-          "url": "https://wmo.int/news/media-centre/record-breaking-el-nino-set-continue-until-least-march-2027"
+          "title": "Lebanon refers Hezbollah explosives case to top security court",
+          "summary": "The cabinet referred the case of 780 kg of seized explosives to the Supreme Council of Justice, whose rulings cannot be appealed; Hezbollah's ministers walked out. Supporters blocked at least six points in Beirut and a soldier died after being hit by a car; roads reopened Dec 2.",
+          "source": "Al Jazeera",
+          "date": "2026-12-02",
+          "url": "https://www.aljazeera.com/news/2026/12/1/protests-erupt-as-lebanon-refers-hezbollah-case-to-judicial-council"
+        },
+        {
+          "title": "Nine EU states request €12.1bn more in SAFE defence loans",
+          "summary": "The requests include €3.2bn for defence cooperation with Ukraine and bring about €141bn of the €150bn programme into use, leaving roughly €9bn.",
+          "source": "Euronews",
+          "date": "2026-12-02",
+          "url": "https://www.euronews.com/2026/12/02/nine-countries-want-another-slice-of-the-eus-150bn-defence-loan-programme"
         }
       ]
     },
@@ -214,46 +193,39 @@
       "name": "Sports",
       "items": [
         {
-          "title": "Texans (5–6, 2nd AFC South) beat Ravens 26–23 in OT; at Steelers Sun Dec 6, 7:20 pm CT",
-          "summary": "Houston won on Nov 29 after a late blocked kick and sits three games behind Jacksonville (8–3). Next: at Pittsburgh on Sunday Night Football, Dec 6, 7:20 pm CT on NBC.",
-          "source": "Houston Texans / Yahoo Sports",
+          "title": "Texans (5–6, 2nd AFC South) at Steelers (7–4) Sun Dec 6, 7:20 pm CT on NBC",
+          "summary": "Houston plays Sunday Night Football at Acrisure Stadium after last week's 26–23 overtime win over Baltimore. Jacksonville leads the AFC South at 8–3. The following game is at Washington on Sun Dec 13.",
+          "source": "NBC Sports",
+          "date": "2026-11-30",
+          "url": "https://www.nbcsportsbayarea.com/nfl/texans-steelers-sunday-night-football-week-13-how-to-watch-nbc-peacock/1984315/"
+        },
+        {
+          "title": "Will Anderson Jr. full in practice Thursday; Danielle Hunter missed both days",
+          "summary": "On the official Week 13 report, Anderson (eye) was limited Wednesday and full Thursday, and C.J. Stroud (ankle) was full both days. Danielle Hunter (hamstring) did not practice Wednesday or Thursday; game statuses come with Friday's report.",
+          "source": "Steelers.com (official injury report)",
           "date": "2026-12-03",
-          "url": "https://www.houstontexans.com/gameday/2026/week-13-texans-at-steelers/"
+          "url": "https://www.steelers.com/team/injury-report/week/2"
         },
         {
-          "title": "Will Anderson Jr. practices, expected to play Sunday after eye injury",
-          "summary": "Anderson, poked in the eye against Baltimore, was limited Wednesday and said he has no lingering effects. Danielle Hunter (hamstring) and Kayshon Boutte (hip) did not practice; C.J. Stroud (ankle) was a full participant.",
-          "source": "ESPN",
-          "date": "2026-12-02",
-          "url": "https://www.espn.com/nfl/story/_/id/50667512/texans-anderson-jr-back-vs-steelers-eye-injury"
-        },
-        {
-          "title": "Broncos (8–3, tied with Chiefs atop AFC West) host Dolphins Sun Dec 6, 3:05 pm CT",
-          "summary": "Denver lost 27–5 at Pittsburgh on Nov 27. It hosts Miami (1–10) on Sunday at 3:05 pm CT on FOX; RB RJ Harvey (knee) is eligible to return from injured reserve.",
-          "source": "Field Level Media / FOX",
+          "title": "Chiefs beat Rams 17–10 Thursday, move half a game ahead of Broncos in AFC West",
+          "summary": "Kansas City improved to 9–3 with the win in Los Angeles; Patrick Mahomes threw for 315 yards with two interceptions. Denver is 8–3 ahead of its Sunday game.",
+          "source": "Fox Sports",
           "date": "2026-12-03",
-          "url": "https://www.newstribune.com/news/2026/dec/03/broncos-to-release-running-back-dobbins/"
+          "url": "https://www.foxsports.com/nfl/week-13-kansas-city-chiefs-vs-los-angeles-rams-dec-03-2026-game-boxscore-11297"
         },
         {
-          "title": "Broncos to release RB J.K. Dobbins",
-          "summary": "CBS Colorado reports Dobbins has been released and is expected to go on waivers after a suspension last week; other reports say the two sides agreed to a release but still need to settle under $1.5 million of remaining guarantees. No team release seen yet.",
-          "source": "CBS Colorado",
-          "date": "2026-12-02",
-          "url": "https://www.cbsnews.com/colorado/news/denver-broncos-part-ways-running-back-j-k-dobbins/"
+          "title": "Broncos (8–3) host Dolphins (1–10) Sun Dec 6, 3:05 pm CT on FOX",
+          "summary": "Denver returns home after its six-game win streak ended with a 27–5 loss at Pittsburgh on Nov 27. The Broncos are at the Jets on Sun Dec 13.",
+          "source": "Sports Illustrated",
+          "date": "2026-12-01",
+          "url": "https://www.si.com/betting/dolphins-vs-broncos-prediction-odds-spread-injuries-trends-for-nfl-week-13-01m8sc6xtaw9"
         },
         {
-          "title": "ATP Awards nominees named; winners announced from Dec 14",
-          "summary": "Breakthrough nominees are Rafael Jodar, Arthur Fery, Alexander Blockx and Ignacio Buse; Sportsmanship nominees are Carlos Alcaraz, Gaël Monfils, Casper Ruud and Stan Wawrinka. Coach of the Year candidates include Samuel Lopez (Alcaraz) and Goran Ivanisevic.",
-          "source": "Tennis Majors",
-          "date": "2026-12-02",
-          "url": "https://www.tennismajors.com/atp/2026-atp-awards-jodar-and-fery-up-for-breakthrough-monfils-and-wawrinka-for-sportsmanship-three-fathers-among-coach-of-the-year-nominees-868091.html"
-        },
-        {
-          "title": "Next Gen ATP Finals Dec 9–13 in Reggio Calabria",
-          "summary": "The 20-and-under event moves from Jeddah to Italy, indoor hard, with eight players led by Martin Landaluce and Moise Kouame in two round-robin groups; the draw is Dec 7.",
-          "source": "ATP Tour",
-          "date": "2026-12-02",
-          "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-history-draw-schedule"
+          "title": "Next Gen ATP Finals field set: Landaluce top seed in Reggio Calabria, Dec 9–13",
+          "summary": "The eight-player field is Martin Landaluce, Moise Kouame, Rei Sakamoto, Federico Cina, Darwin Blanch, Jan Kumstat, Joel Schwaerzler and wild card Pierluigi Basile. Rafael Jodar is with Spain's Davis Cup team and Joao Fonseca ended his season injured.",
+          "source": "Tennisnerd",
+          "date": "2026-11-26",
+          "url": "https://www.tennisnerd.net/?p=70858"
         }
       ]
     }
