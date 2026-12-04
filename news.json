@@ -1,15 +1,29 @@
 {
-  "updated": "2026-12-04T06:01:43-06:00",
+  "updated": "2026-12-04T12:56:38-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
       "items": [
+        {
+          "title": "IMO carbon-price talks end without agreement; any levy now 2029 at the earliest",
+          "summary": "The IMO's London session closed on Dec 4 without a deal on a global carbon price for shipping, which Reuters says pushes any such regime to 2029 at the earliest. The impasse dates from last year's postponement of the decision under US pressure.",
+          "source": "Reuters",
+          "date": "2026-12-04",
+          "url": "https://www.reuters.com/sustainability/boards-policy-regulation/un-shipping-agency-talks-end-without-carbon-price-deal-2026-12-04/"
+        },
         {
           "title": "Paris shadow-fleet meeting weighs sanctions on ships carrying fuel to Russia",
           "summary": "France and Britain are hosting about 40 countries in Paris on Dec 4 to advance a 'reverse maritime services ban' that would sanction ships delivering gasoline and diesel to Russia. The measure is under discussion for the EU's 22nd sanctions package, some member states still oppose it, and it may be phased in because it could affect South Korea and Turkey. More than a dozen suspected shadow-fleet tankers have been seized in Europe so far in 2026.",
           "source": "Baird Maritime (Reuters)",
           "date": "2026-12-04",
           "url": "https://www.bairdmaritime.com/shipping/tankers/new-sanctions-push-takes-aim-at-ships-supplying-fuel-to-russia"
+        },
+        {
+          "title": "Last Russian diesel cargo under US arrangement sails away; none delivered",
+          "summary": "The Malta-flagged MR Agioi Fanendes, carrying about 300,000 bbl (roughly 40,000 t) of Russian ULSD, left its waiting position off New York and is now listed 'for orders'; all four cargoes sent under the arrangement went elsewhere (Brazil, Egypt or undisclosed). Vortexa shows no Russian fuel due to discharge in the US; US diesel cracks are about $71/bbl, down from over $118 in September.",
+          "source": "gCaptain (Bloomberg)",
+          "date": "2026-12-02",
+          "url": "https://gcaptain.com/trumps-russian-diesel-deal-falters-as-tanker-sails-away-from-u-s/"
         },
         {
           "title": "GMS unit seeks US licence to buy up to 26 sanctioned VLCCs",
@@ -19,18 +33,18 @@
           "url": "https://www.bairdmaritime.com/shipping/tankers/shipping-firm-negotiates-to-buy-ageing-tankers-hit-by-western-sanctions"
         },
         {
-          "title": "IMO: 587 ships now listed as flying false flags, up from 529 in April",
-          "summary": "The IMO's ship information system lists 587 vessels using fraudulent flags, about 11% more than in April, and nearly 40 member states have reported unauthorised use of their flags. The figure comes as Western governments step up checks on shadow-fleet tankers.",
-          "source": "gCaptain",
-          "date": "2026-12-02",
-          "url": "https://gcaptain.com/imo-identifies-nearly-600-ships-flying-false-flags-as-maritime-fraud-expands/"
+          "title": "Platts VLCC index at $852,965/day on Nov 25, 27.8% below October record",
+          "summary": "The Platts global VLCC earnings index peaked at $1,181,046/day on Oct 9 and stood at $852,965/day on Nov 25, versus $34,228/day at the start of 2026. BIMCO puts the crude tanker orderbook at 28% of the fleet, and CMB.Tech cites VLCC fleet growth of 4% this year rising to 7% next year.",
+          "source": "Cyprus Shipping News (S&P Global)",
+          "date": "2026-12-03",
+          "url": "https://cyprusshippingnews.com/2026/12/03/strong-crude-tanker-rates-meet-a-growing-shipyard-orderbook"
         },
         {
-          "title": "IMO climate talks: Pacific states consider court action as committee wraps up",
-          "summary": "Tuvalu's transport minister said Tuvalu and others are considering cases at the International Court of Justice and the Law of the Sea tribunal over delays to the Net-Zero Framework, and that Tuvalu would resubmit its levy proposal of at least $150 per tonne of CO2e if efforts to dismantle the framework continue. The environment committee's final report was due Dec 4; its outcome was not yet available at this update.",
-          "source": "Riviera",
-          "date": "2026-12-03",
-          "url": "https://www.rivieramm.com/news-content-hub/pacific-islands-states-say-oil-profiteers-are-taking-over-talks-on-imo-climate-framework-90773"
+          "title": "BCTI 2,493 on Nov 30; 2023-built IMO II chemical tanker Bagshot reported sold at $37.25m",
+          "summary": "A broker valuation report lists the Baltic Clean Tanker Index at 2,493 on Nov 30 (up 15) and the dirty index at 5,040 (down 69). It reports the 17,933 dwt IMO II chemical/product tanker Bagshot (2023, Hyundai Mipo) sold to Indonesian buyers for $37.25m; sale details are as reported by the broker and not independently confirmed.",
+          "source": "ShipsTrading",
+          "date": "2026-12-01",
+          "url": "https://shipstrading.com/maritime-insights/december-2026-ship-sp-arbitrage-valuation-report/"
         },
         {
           "title": "Gibson (Nov 27): MR US Gulf–Brazil up 98 points to WS394, about $52,750/day",
@@ -38,19 +52,19 @@
           "source": "Gibson Shipbrokers",
           "date": "2026-11-27",
           "url": "https://www.gibsons.co.uk/report/long-haul-by-default/"
-        },
-        {
-          "title": "Capital Tankers buys 14 crude newbuilds from Capital Maritime for $1.61bn",
-          "summary": "The Oslo-listed company is acquiring 11 VLCCs (306,000 dwt, Hengli) and two Suezmaxes (157,000 dwt, HD Hyundai Samho) for $1.5025bn, plus the Suezmax resale Athos II for $107.2m. Brokers valued the ships at $2.19bn; deliveries run from July 2027 to Q3 2028, taking the fleet from 33 to 47 ships.",
-          "source": "Baird Maritime",
-          "date": "2026-12-01",
-          "url": "https://www.bairdmaritime.com/shipping/tankers/capital-tankers-buys-14-newbuilds"
         }
       ]
     },
     {
       "name": "Shipping, Ports & Security",
       "items": [
+        {
+          "title": "IMO confirms 151 ship incidents around Hormuz since Feb 28; 26 seafarers killed",
+          "summary": "The IMO register counts 151 vessel incidents since the war began, including 24 in November and 34 in October, with 26 confirmed seafarer deaths. JMIC says 17 tankers were struck in the Strait in November; transits were 339 in the week to Nov 25, about 65% below pre-war levels.",
+          "source": "gCaptain",
+          "date": "2026-12-03",
+          "url": "https://gcaptain.com/imo-confirms-more-than-150-ship-incidents-as-attacks-surge-around-strait-of-hormuz/"
+        },
         {
           "title": "Hormuz: IRGC says three tankers hit mines; not independently verified",
           "summary": "Iran's Revolutionary Guards said three tankers struck mines since Thursday night (Dec 3), two north of Khasab and one off Musandam, and that two accompanying tankers turned back into the Gulf. The ships were not named and Reuters said it could not independently verify the claim.",
@@ -59,11 +73,18 @@
           "url": "https://gcaptain.com/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/"
         },
         {
-          "title": "LNG carrier Glasgow struck by projectile while leaving Hormuz; crew safe",
-          "summary": "The Liberia-flag, 174,000 cbm Glasgow (built 2016) was hit by an unidentified projectile on Dec 2 while exiting the strait (UKMTO Warning 229-26). Crew are reported safe; the extent of damage and whether the ship was laden are not known. Dutch TTF gas rose 4.53% on Wednesday and eased 3.73% Thursday morning.",
-          "source": "Baird Maritime",
-          "date": "2026-12-04",
-          "url": "https://bairdmaritime.com/security/incidents/glasgow-lng-carrier-hormuz-strike"
+          "title": "Gulf oil loadings averaged 18.4m bpd in Nov 1–25, about 83% of pre-war",
+          "summary": "Vortexa data show Gulf crude, condensate and product loadings (ex-LPG) at 18.4 million bpd in the first 25 days of November, down from 19.4 million in October. Fuel exports were about 4 million bpd, roughly a third below pre-war, and at least 18 crude tankers were attacked in November.",
+          "source": "gCaptain (Reuters)",
+          "date": "2026-12-03",
+          "url": "https://gcaptain.com/gulf-oil-exports-edge-down-in-november-as-ship-attacks-stay-near-record-high/"
+        },
+        {
+          "title": "Panama Canal cuts Neopanamax draft to 49 ft from Dec 27 after record-low rainfall",
+          "summary": "ACP Advisory 44-26 lowers the maximum Neopanamax draft from 50 ft to 49 ft (14.94 m) effective Dec 27, after the driest November on record. Daily capacity stays at 34 transits, though ships without reservations may see delays.",
+          "source": "gCaptain",
+          "date": "2026-12-03",
+          "url": "https://gcaptain.com/panama-canal-cuts-draft-limit-after-record-low-november-rainfall/"
         },
         {
           "title": "Iran's 'non-compliant' ship list grows to 239; about 30% of its route used by non-Iran-linked ships",
@@ -71,13 +92,6 @@
           "source": "gCaptain",
           "date": "2026-12-03",
           "url": "https://gcaptain.com/people-are-willing-to-accept-the-iranian-traffic-system-lloyds-list-intelligence/"
-        },
-        {
-          "title": "US Treasury: Iran has loaded no oil onto ships since Aug 25",
-          "summary": "Marking 100 days of its sanctions campaign, the Treasury said Iran has loaded no crude since Aug 25 and has none at sea outside the US blockade; more than 280 targets including 30 ships were sanctioned in that period. Secretary of State Rubio said the US sees no need for military action against Iran for now.",
-          "source": "Iran International",
-          "date": "2026-12-02",
-          "url": "https://www.iranintl.com/en/202612026707"
         },
         {
           "title": "Dardanelles reopens after sanctioned Suezmax Senator hits Çanakkale Bridge pier",
@@ -92,39 +106,39 @@
       "name": "Markets",
       "items": [
         {
-          "title": "Stocks: Wed Dec 2 is the latest confirmed close — Dow 51,257.32 (+0.63%), S&P 500 7,401.26 (−0.04%), Nasdaq 24,689.01 (−0.45%)",
-          "summary": "Closing figures for Thursday Dec 3 were not available from our sources at this update. On Dec 2, health care led and technology lagged as investors weighed weak ADP payrolls against an expected 25 bp Fed hike. Ahead of Thursday's session, Salesforce was down more than 10% after hours on weaker guidance, and Snowflake rose after raising its outlook.",
-          "source": "Yahoo Finance / Zacks",
+          "title": "Stocks (Thu Dec 3 close): S&P 500 7,406 (+0.07%), Dow 51,157 (−0.20%), Nasdaq 24,773 (+0.34%)",
+          "summary": "The S&P 500 added about 4.7 points and the Nasdaq about 84 points, while the Dow lost about 100 points, ending its longest winning run since May 2025. Cybersecurity shares led after federal warnings on encryption vulnerabilities (Palo Alto +14.2%); C3.ai fell 34.5% after withdrawing guidance. Friday's session was still in progress at this update.",
+          "source": "Motley Fool",
           "date": "2026-12-03",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-3-081400488.html"
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
         },
         {
-          "title": "Brent near $90.6 early Friday, down more than 2%, after easing to about $93 Thursday",
-          "summary": "Brent was still up about 3% for the week on Dec 4. Gulf crude loadings recovered to over 80% of pre-war levels in November, while attacks on Hormuz tankers and Saudi infrastructure continued to support prices. Exact Dec 3 settlements were not available at this update.",
+          "title": "Friday midday: tech shares lower after OpenAI revenue report and Nvidia filing delay",
+          "summary": "Indicative CFD prices on Dec 4 showed the S&P 500 near 7,299 (about −1.4%) and the Nasdaq 100 about 2.5% lower, after reports that OpenAI's revenue trailed internal Q4 targets and Nvidia delayed its 10-Q (shares about −7%). These are intraday, not closing, levels.",
           "source": "Trading Economics",
           "date": "2026-12-04",
-          "url": "https://tradingeconomics.com/commodity/brent-crude-oil/news/571308"
+          "url": "https://tradingeconomics.com/united-states/stock-market"
         },
         {
-          "title": "EIA: US crude stocks up 3.29 million bbl to 422.2 million; WTI below $86",
-          "summary": "For the week to Nov 27, US commercial crude inventories rose 3.288 million barrels against an expected 0.4 million draw, the fourth straight weekly build, while output hit a record for a sixth week. WTI fell about 1.5% on Dec 3 to below $86 after a two-day rally of about 5.6%.",
-          "source": "Trading Economics",
-          "date": "2026-12-03",
-          "url": "https://tradingeconomics.com/commodity/crude-oil/news/506822"
+          "title": "November payrolls fall by 6,000 vs 80,000 forecast; unemployment 4.0%",
+          "summary": "The Labor Department's November report showed nonfarm payrolls down 6,000 against expectations for a gain of about 80,000, with the jobless rate at 4.0%. Treasury yields eased after the release.",
+          "source": "Unusual Whales",
+          "date": "2026-12-04",
+          "url": "https://unusualwhales.com/news/jobs-report-live-updates-november-2026"
         },
         {
-          "title": "Natural gas below $3.50/MMBtu; US LNG exports hit record 12.06 Mt in November",
-          "summary": "Henry Hub futures slipped under $3.50 on Dec 3 after two days of gains. Preliminary LSEG data put November US LNG exports at a record 12.06 million tonnes, above March's 11.4 million.",
-          "source": "Trading Economics",
+          "title": "Oil (Thu Dec 3 settle): WTI $84.36 (−3.0%), Brent $92.94 (−2.5%)",
+          "summary": "WTI fell $2.63 and Brent 2.5% on profit-taking in thin trading after EIA reported a fourth straight crude build, offsetting Hormuz supply risk. Indicative prices midday Friday were about $83.1 WTI and $91.6 Brent, with US natural gas near $3.58 (each about 1.5–2.2% lower).",
+          "source": "Rigzone (Bloomberg)",
           "date": "2026-12-03",
-          "url": "https://tradingeconomics.com/commodity/natural-gas/news/510449"
+          "url": "https://www.rigzone.com/news/wire/oil_falls_as_traders_take_profits-03-dec-2026-185235-article/"
         },
         {
-          "title": "10-year Treasury yield eases to 5.06%; 25 bp Fed hike fully priced for next week",
-          "summary": "The 10-year yield fell for a third session on Dec 3 to 5.06%, still near a two-week high, as lower oil eased inflation concerns. Markets fully price a 25 bp increase at the Dec 8–9 FOMC meeting. The November jobs report is due today, Dec 4, at 7:30 am CT.",
-          "source": "Trading Economics",
+          "title": "10-year Treasury near 5.07% Thursday; Fed hike widely expected Dec 9",
+          "summary": "The 10-year yield held near 5.07% on Dec 3 ahead of the Fed decision, where another rate increase is anticipated on Dec 9. Gold rose 2.36% to $3,766.20 the same day.",
+          "source": "Motley Fool",
           "date": "2026-12-03",
-          "url": "https://tradingeconomics.com/united-states/government-bond-yield/news/599355"
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
         },
         {
           "title": "Dollar index at 105, highest since March 2025; on course for sixth weekly gain",
@@ -146,46 +160,53 @@
       "name": "World",
       "items": [
         {
-          "title": "Jensen Huang testifies to Senate Banking Committee on chip smuggling",
-          "summary": "In his first public testimony since the Nvidia export scandal broke, Huang told senators on Dec 3 he believes computers containing Nvidia chips are being smuggled overseas, and said the company's chief security officer will now report directly to him. Ranking member Elizabeth Warren called it a national security scandal; Rep. Gregory Meeks said Huang had told lawmakers the White House requested Nvidia's $25 million ballroom donation (Meeks's account).",
-          "source": "Euronews",
+          "title": "Houthi strike on Saudi base kills Syria's navy commander and three officers",
+          "summary": "Officials cited by AP said a Houthi attack on a Saudi military base killed Syria's navy chief and three other Syrian officers. A Houthi spokesman later claimed heavy Saudi casualties at two camps; that claim is unverified.",
+          "source": "AP",
           "date": "2026-12-03",
-          "url": "https://www.euronews.com/2026/12/03/nvidia-ceo-admits-chip-smuggling-overseas-during-us-senate-hearing"
+          "url": "https://apnews.com/article/saudi-arabia-syrians-killed-houthi-f7861e3c2e78eb3b8a1dabe79d6b2937"
         },
         {
-          "title": "Trump signs bipartisan permitting reform into law",
-          "summary": "The White House lists the signing on Dec 3 of the American Affordability and Jobs Act, which sets enforceable deadlines for NEPA environmental reviews and speeds transmission projects. Ceremony details were not confirmed in the listing.",
-          "source": "White House",
+          "title": "Three Russian cruise missiles entered Poland; Polish military chief asks NATO for air defence",
+          "summary": "Gen. Wieslaw Kukula wrote to NATO counterparts that the alliance lacks sufficient air defences after three Russian cruise missiles crossed into Poland. Separately, officials said Secretary of State Rubio told NATO diplomats Russia is not serious about a Ukraine peace deal.",
+          "source": "Reuters",
           "date": "2026-12-03",
-          "url": "https://www.whitehouse.gov/news/page/1"
+          "url": "https://www.reuters.com/business/aerospace-defense/polish-defence-chief-warns-nato-lacks-air-defence-handle-russia-threats-letter-2026-12-03/"
         },
         {
-          "title": "Witkoff and Kushner give senators first classified Ukraine briefing",
-          "summary": "The two envoys briefed the Senate Foreign Relations Committee for nearly two hours on Dec 1; Kushner said there was progress on post-war security arrangements. Ranking Democrat Jeanne Shaheen said there would be no progress until the US presses Putin. No date or venue is set for the next round of talks.",
-          "source": "Reuters via Devdiscourse",
-          "date": "2026-12-02",
-          "url": "https://www.devdiscourse.com/article/international/4014900-trump-envoy-says-progress-made-in-ukraine-talks-democrats-skeptical"
+          "title": "Fire at Russia's Sarov nuclear research centre kills five",
+          "summary": "Russian officials said five staff died in a fire during a 'serious incident' at the Federal Nuclear Center on Dec 3, and that radiation levels are normal. The institute said it was not linked to a drone attack; neither statement has been independently verified.",
+          "source": "Reuters",
+          "date": "2026-12-04",
+          "url": "https://www.reuters.com/world/russian-nuclear-research-centre-reports-serious-incident-says-there-is-no-risk-2026-12-04/"
         },
         {
-          "title": "Supreme Court hears challenge to state AR-15 bans",
-          "summary": "The court heard arguments on Dec 2 in cases from Cook County, Illinois, and Connecticut on whether bans on AR-15-style rifles violate the Second Amendment. SCOTUSblog's recap described the justices as appearing divided; 11 states have such bans.",
-          "source": "SCOTUSblog",
-          "date": "2026-12-02",
-          "url": "https://www.scotusblog.com/2026/11/the-december-oral-argument-session-begins/"
+          "title": "Bessent defends Iran sanctions campaign as Tehran hosts Eurasian neighbours",
+          "summary": "Treasury Secretary Scott Bessent said US sanctions have cut Iranian state salaries by 30% and caused rolling blackouts in Tehran; those figures are his and unverified. Iran hosted a summit of Eurasian neighbours the same day.",
+          "source": "AP",
+          "date": "2026-12-03",
+          "url": "https://apnews.com/article/iran-war-us-trade-sanctions-borders-72c4a0233025b1b9a42630ab5baee5fa"
         },
         {
-          "title": "Lebanon refers Hezbollah explosives case to top security court",
-          "summary": "The cabinet referred the case of 780 kg of seized explosives to the Supreme Council of Justice, whose rulings cannot be appealed; Hezbollah's ministers walked out. Supporters blocked at least six points in Beirut and a soldier died after being hit by a car; roads reopened Dec 2.",
-          "source": "Al Jazeera",
-          "date": "2026-12-02",
-          "url": "https://www.aljazeera.com/news/2026/12/1/protests-erupt-as-lebanon-refers-hezbollah-case-to-judicial-council"
+          "title": "Salvadoran troops and Haitian forces secure gang-held sites in Carrefour",
+          "summary": "Forces took control of a power facility and a coast guard base near Port-au-Prince that gangs had held for more than two years, in an operation launched by sea on Wednesday.",
+          "source": "Reuters",
+          "date": "2026-12-03",
+          "url": "https://www.reuters.com/world/americas/salvadoran-troops-haiti-secure-strategic-facilities-gangs-2026-12-03/"
         },
         {
-          "title": "Nine EU states request €12.1bn more in SAFE defence loans",
-          "summary": "The requests include €3.2bn for defence cooperation with Ukraine and bring about €141bn of the €150bn programme into use, leaving roughly €9bn.",
-          "source": "Euronews",
-          "date": "2026-12-02",
-          "url": "https://www.euronews.com/2026/12/02/nine-countries-want-another-slice-of-the-eus-150bn-defence-loan-programme"
+          "title": "Iran-linked hackers claim theft of US inmate data and jail bomb threats",
+          "summary": "The Handala group says it stole inmate data from several states and used jail tablets to send bomb threats. Reuters reports jail officials and a review of the data corroborate parts of the claim.",
+          "source": "Reuters",
+          "date": "2026-12-04",
+          "url": "https://www.reuters.com/world/us/iran-linked-hackers-steal-us-inmate-data-send-bomb-threats-jails-2026-12-04/"
+        },
+        {
+          "title": "Democrats win Minnesota's 1st District after recount, reaching 260 House seats",
+          "summary": "AP called the race for Democrat Jake Johnson over incumbent Republican Brad Finstad, giving Democrats 260 seats in the incoming House. President Trump and Speaker-elect Hakeem Jeffries held their first post-election call.",
+          "source": "AP",
+          "date": "2026-12-03",
+          "url": "https://apnews.com/article/minnesota-house-recount-finstad-johnson-82cf2d0c9ab5acfe11a800e54cb0e369"
         }
       ]
     },
@@ -200,11 +221,11 @@
           "url": "https://www.nbcsportsbayarea.com/nfl/texans-steelers-sunday-night-football-week-13-how-to-watch-nbc-peacock/1984315/"
         },
         {
-          "title": "Will Anderson Jr. full in practice Thursday; Danielle Hunter missed both days",
-          "summary": "On the official Week 13 report, Anderson (eye) was limited Wednesday and full Thursday, and C.J. Stroud (ankle) was full both days. Danielle Hunter (hamstring) did not practice Wednesday or Thursday; game statuses come with Friday's report.",
-          "source": "Steelers.com (official injury report)",
+          "title": "Texans injuries: Hunter, Boutte and Harrison Jr. did not practice Thursday",
+          "summary": "Danielle Hunter (hamstring), Kayshon Boutte (hip) and Marvin Harrison Jr. (hamstring) missed Thursday's practice; C.J. Stroud (ankle) and Will Anderson Jr. (eye) were full participants. Game-status designations are due with Friday's report.",
+          "source": "Houston Texans (official injury report)",
           "date": "2026-12-03",
-          "url": "https://www.steelers.com/team/injury-report/week/2"
+          "url": "https://www.houstontexans.com/news/week-13-injury-report-texans-at-steelers"
         },
         {
           "title": "Chiefs beat Rams 17–10 Thursday, move half a game ahead of Broncos in AFC West",
@@ -221,11 +242,11 @@
           "url": "https://www.si.com/betting/dolphins-vs-broncos-prediction-odds-spread-injuries-trends-for-nfl-week-13-01m8sc6xtaw9"
         },
         {
-          "title": "Next Gen ATP Finals field set: Landaluce top seed in Reggio Calabria, Dec 9–13",
-          "summary": "The eight-player field is Martin Landaluce, Moise Kouame, Rei Sakamoto, Federico Cina, Darwin Blanch, Jan Kumstat, Joel Schwaerzler and wild card Pierluigi Basile. Rafael Jodar is with Spain's Davis Cup team and Joao Fonseca ended his season injured.",
-          "source": "Tennisnerd",
-          "date": "2026-11-26",
-          "url": "https://www.tennisnerd.net/?p=70858"
+          "title": "Next Gen ATP Finals Dec 9–13 in Reggio Calabria; Jodar and Fonseca withdraw",
+          "summary": "Martin Landaluce (No. 71) is top seed, followed by Moise Kouame, Rei Sakamoto, Federico Cina, Darwin Blanch, Jan Kumstat, Joel Schwaerzler and wild card Pierluigi Basile. Rafael Jodar and Joao Fonseca were eligible but withdrew.",
+          "source": "Tennishead via Yahoo Sports",
+          "date": "2026-12-03",
+          "url": "https://sports.yahoo.com/tennis/articles/next-gen-atp-finals-preview-223000864.html"
         }
       ]
     }
