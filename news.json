@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T06:01:04-06:00",
+  "updated": "2026-12-06T12:54:25-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
@@ -10,6 +10,13 @@
           "source": "The Edge Malaysia (Reuters Baltic Exchange recap)",
           "date": "2026-12-04",
           "url": "https://theedgemalaysia.com/node/828559"
+        },
+        {
+          "title": "Scorpio Tankers guides Q4 spot earnings: LR2 $176,000/day, MR $58,000/day",
+          "summary": "In a Dec 2 SEC filing, Scorpio put Q4-to-date pool/spot TCE at about $176,000/day for LR2s (Q3: $72,283), $58,000/day for MRs (Q3: $31,183) and $51,000/day for Handymaxes (Q3: $24,253), with 71%, 80% and 71% of days booked respectively. Its time-chartered-out vessels earn $32,150 (LR2), $25,900 (MR) and $23,000/day (Handymax).",
+          "source": "ShipUniverse (Scorpio Tankers SEC filing)",
+          "date": "2026-12-03",
+          "url": "https://www.shipuniverse.com/news/scorpio-tankers-reveals-lr2-earnings-of-176000-a-day-as-spot-rates-dwarf-existing-charters/"
         },
         {
           "title": "Intermodal week 48: one-year MR time charter eases to $38,000/day; MR newbuild steady at $52.5m",
@@ -207,18 +214,18 @@
       "name": "Sports",
       "items": [
         {
-          "title": "Texans (5–6, 2nd AFC South) at Steelers (7–4) tonight, 7:20 pm CT on NBC",
-          "summary": "Houston's final injury report rules out DE Danielle Hunter, WR Kayshon Boutte, LB Jake Hansen and WR Nikko Remigio; LB Jake Hummel was placed on IR on Dec 5. WRs Marvin Harrison Jr. and Tank Dell are questionable. Jacksonville leads the AFC South at 8–3.",
-          "source": "Steelers Depot",
-          "date": "2026-12-05",
-          "url": "https://steelersdepot.com/2026/12/steelers-vs-texans-2026-week-thirteen-game-time-line-weather-injuries-tv-radio-schedule/"
+          "title": "Texans (5–6) at Steelers (7–4) tonight, 7:20 pm CT on NBC/Peacock",
+          "summary": "Houston plays at Pittsburgh's Acrisure Stadium on Sunday Night Football after a Week 12 overtime win over Baltimore. On the final injury report DE Danielle Hunter (hamstring) and WR Kayshon Boutte (hip) are out, while WRs Marvin Harrison Jr. (hamstring) and Tank Dell (shoulder) are questionable.",
+          "source": "Steelers.com / NBC Sports",
+          "date": "2026-12-06",
+          "url": "https://www.steelers.com/news/week-13-injury-report-texans"
         },
         {
-          "title": "Broncos (8–3, 2nd AFC West) host Dolphins (1–10) today, 3:05 pm CT on FOX",
-          "summary": "Denver's final report lists only TE Caleb Lohner out; RB RJ Harvey is questionable after full practices, and Zach Allen and Courtland Sutton were full participants Friday. Kansas City leads the division at 9–3.",
-          "source": "Yahoo Sports",
-          "date": "2026-12-04",
-          "url": "https://sports.yahoo.com/nfl/articles/broncos-vs-dolphins-practice-participation-225424828.html"
+          "title": "Broncos (8–3) host Dolphins (1–10) today, 3:05 pm CT on FOX",
+          "summary": "Denver returns from its 27–5 loss at Pittsburgh and plays wearing patches honoring defensive line coach Jamar Cain, who died this week at 46. RB RJ Harvey (knee) is questionable and would need to be activated to the 53-man roster; snow is in the forecast.",
+          "source": "AP via CBS Sports",
+          "date": "2026-12-06",
+          "url": "https://www.cbssports.com/nfl/news/grieving-broncos-look-to-rebound-against-dolphins/"
         },
         {
           "title": "Zverev finishes 2026 as ATP No. 1",
