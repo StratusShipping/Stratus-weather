@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T05:57:19-06:00",
+  "updated": "2026-12-07T12:56:49-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
@@ -26,11 +26,25 @@
           "url": "https://etint.substack.com/p/eti-tmwo-week-48-2026-delayed-report"
         },
         {
-          "title": "ADNOC reported buying two VLCCs from Sinokor at about $210m each",
-          "summary": "Two Chinese-built VLCCs, Bangladesh Prosperity (2016) and Congo Prosperity (2017), were reported sold by Sinokor to ADNOC at about $210m each; the price is indicative. The 2009-built Suezmax Zenith Spirit was reported sold for $96m.",
-          "source": "Black Tide Research – Weekly Shipping Roundup #49",
-          "date": "2026-12-06",
-          "url": "https://blacktideresearch.substack.com/p/weekly-shipping-roundup-49-210m-vlccs"
+          "title": "Middle East crude exports fell 16% in November to 15.94m b/d, Kpler data show",
+          "summary": "Kpler figures put November Middle East crude exports at 15.94m b/d against 19.05m b/d in October. Bypass pipelines in Saudi Arabia and the UAE can carry at most 8.8m b/d around Hormuz. Iranian claims of further mine strikes on tankers are not independently verified.",
+          "source": "Petroleum Economist",
+          "date": "2026-12-07",
+          "url": "https://www.petroleum-economist.com/magazine/2026/december-2026january-2027/digital-exclusives/the-stories-that-matter-7-december-2026/"
+        },
+        {
+          "title": "US crude output at record 14.09m b/d; refinery runs 97.8%",
+          "summary": "US production reached 14.09m b/d for a sixth straight weekly record. Commercial crude stocks rose 3.3m bbl to 422.2m bbl in the week to Nov 27, refinery utilisation was 97.8%, and the SPR fell 3m bbl to 270.5m bbl.",
+          "source": "Petroleum Economist (EIA data)",
+          "date": "2026-12-07",
+          "url": "https://www.petroleum-economist.com/magazine/2026/december-2026january-2027/digital-exclusives/the-stories-that-matter-7-december-2026/"
+        },
+        {
+          "title": "IMO MEPC 85 adopts MARPOL Annex I and ballast-water amendments",
+          "summary": "A regulatory digest reports that MEPC 85 (Dec 4) adopted MARPOL Annex I changes on oily bilge-water tanks and Oil Record Book entries, revised Ballast Water Convention annexes (expected in force May 1, 2029), and agreed in principle to a PSSA off Oman's Arabian Sea coast. Further GHG measures are due at MEPC 86 on April 8, 2027.",
+          "source": "IHMM Global DG Transport Regulatory Update",
+          "date": "2026-12-07",
+          "url": "https://ihmm.org/ihmm-global-dg-transport-regulatory-update-december-1-8-2026/"
         },
         {
           "title": "More than 20 nations agree to step up shadow-fleet boardings and target Russian product imports",
@@ -38,13 +52,6 @@
           "source": "gCaptain",
           "date": "2026-12-04",
           "url": "https://gcaptain.com/more-than-20-nations-agree-to-step-up-boardings-of-russias-shadow-fleet/"
-        },
-        {
-          "title": "Capsized product tanker Med Emre towed into Cartagena with 7,000 t of diesel aboard",
-          "summary": "The Malta-flagged Med Emre, which capsized off Ibiza on Nov 25–26 with the loss of one of its 17 crew, reached Cartagena on Dec 4 after a roughly 165 nm tow. Spanish authorities report the hull intact with no leak; SMIT Salvage and Ardentia aim to remove about 7,000 t of diesel and 160 t of bunkers before Christmas.",
-          "source": "gCaptain",
-          "date": "2026-12-04",
-          "url": "https://gcaptain.com/capsized-tanker-med-emre-enters-spanish-port/"
         }
       ]
     },
@@ -52,18 +59,18 @@
       "name": "Shipping, Ports & Security",
       "items": [
         {
+          "title": "Iran says tankers struck mines in and near Hormuz; claims unverified",
+          "summary": "Iran's army and Revolutionary Guards said in separate statements on Sunday that two tankers hit naval mines and caught fire, one in the western Gulf of Oman and one in the southern part of the strait. No vessel names or casualties were given and the claims have not been independently confirmed; the US military says it has cleared mines from the main routes.",
+          "source": "GMA News (AFP)",
+          "date": "2026-12-07",
+          "url": "https://www.gmanetwork.com/news/topstories/world/1011856/iran-says-two-tankers-on-fire-after-hitting-mines-in-hormuz/story/"
+        },
+        {
           "title": "Tanker attacks off Fujairah: Marisks counts six possible incidents in about 48 hours",
           "summary": "The Indian-flagged crude tanker Desh Viraat was hit by an unidentified projectile at Fujairah anchorage on Dec 5, and UKMTO reported three tankers struck at UAE ports on Dec 5–6. Risk consultancy Marisks recorded six possible attacks in roughly 48 hours; attribution has not been established.",
           "source": "Trading & Investment News (Reuters, UKMTO)",
           "date": "2026-12-07",
           "url": "https://www.tradingandinvestmentnews.co.uk/oil-tanker-attacks-brent-93/"
-        },
-        {
-          "title": "UKMTO: projectile hits tanker 18 nm east of Fujairah; fire put out, crew accounted for",
-          "summary": "UKMTO reported that a tanker 18 nm east of Fujairah was struck by an unidentified projectile; the resulting fire was extinguished and all crew were accounted for. A separate incident involved a tanker at anchor 10 nm east of Fujairah, whose condition was not known at the time of the report.",
-          "source": "gCaptain (Reuters)",
-          "date": "2026-12-05",
-          "url": "https://gcaptain.com/tanker-struck-by-unidentified-projectile-off-uae/"
         },
         {
           "title": "US military says it disabled an LPG tanker in the Gulf of Oman",
@@ -73,25 +80,25 @@
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-military-attacks-lpg-tanker-in-gulf-of-oman"
         },
         {
+          "title": "Houthis hit Riyadh tower and Saudi Red Sea power plant",
+          "summary": "Officials said a Houthi projectile struck Riyadh's Al Faisaliah Tower after Saudi defences intercepted several drones, and a power plant on Farasan Island in the Red Sea was also hit. The Houthis said Saudi strikes killed nine people in Yemen.",
+          "source": "Gulf News",
+          "date": "2026-12-07",
+          "url": "https://gulfnews.com/uae/middle-east-conflict-iran-supreme-leader-yet-to-approve-nuclear-talks-as-two-tankers-report-incidents-in-strait-of-hormuz-1.500773622"
+        },
+        {
+          "title": "Lower Mississippi at New Orleans: salvage safety zone stays in place through Dec 11",
+          "summary": "The Coast Guard zone at miles 95.5–96.5 near the Crescent City Connection, set after the Nov 13 collision between tanker Atlantic Asphalt and cruise ship American Heritage, keeps the alternate channel closed. Deep-draft ships and tows of 10+ barges move one-way through the main span; the zone may be lifted earlier.",
+          "source": "gCaptain",
+          "date": "2026-11-18",
+          "url": "https://gcaptain.com/coast-guard-restricts-mississippi-river-traffic-for-monthlong-cruise-ship-salvage/"
+        },
+        {
           "title": "Qatar: Hormuz disruption delays parts of North Field LNG expansion",
           "summary": "QatarEnergy CEO Saad al-Kaabi said construction of the North Field South and West projects is delayed because long-lead equipment cannot pass through Hormuz; North Field East is still expected to start in the first half of 2027. Repairs to the two Ras Laffan LNG trains damaged in March are expected to take three years.",
           "source": "gCaptain (Reuters)",
           "date": "2026-12-05",
           "url": "https://gcaptain.com/hormuz-disruption-to-delay-qatars-north-field-expansion/"
-        },
-        {
-          "title": "MSC buys the former 'Newnew Polar Bear'",
-          "summary": "MSC has acquired the vessel formerly named Newnew Polar Bear, a ship with a record of incidents in the Arctic and the Baltic Sea.",
-          "source": "gCaptain",
-          "date": "2026-12-07",
-          "url": "https://gcaptain.com/msc-buys-former-newnew-polar-bear-vessel-with-arctic-and-baltic-sea-incident-history/"
-        },
-        {
-          "title": "China fires water cannon at Philippine vessel in South China Sea",
-          "summary": "A Chinese vessel used a water cannon against a Philippine vessel in the South China Sea, the latest in a series of encounters in the disputed waters.",
-          "source": "gCaptain (Bloomberg)",
-          "date": "2026-12-05",
-          "url": "https://gcaptain.com/china-fires-water-cannon-at-philippine-vessel-in-south-china-sea/"
         }
       ]
     },
@@ -99,32 +106,46 @@
       "name": "Markets",
       "items": [
         {
-          "title": "Stocks (Fri Dec 4 close): S&P 500 7,297.07 (−1.47%), Dow 50,760.79 (−0.77%), Nasdaq 24,186.78 (−2.37%)",
-          "summary": "Friday's losses were led by chipmakers: Nvidia fell nearly 8% and semiconductor ETFs more than 6%. Before Monday's open (05:25 ET), Dow futures were up 0.24%, S&P 500 futures flat (+0.02%) and Nasdaq 100 futures down 0.33%.",
-          "source": "Trading & Investment News; Reuters",
+          "title": "Stocks (Fri Dec 4 close): S&P 500 7,297.07 (−108.91, −1.5%), Dow 50,760.79 (−396.08, −0.8%), Nasdaq 24,186.78 (−586.24, −2.4%)",
+          "summary": "Technology led the decline on AI profitability concerns, a weak November jobs report and an expected Fed hike; AMD fell 8% and Broadcom 7.8%, and the VIX rose 17.4% to 21.67. As of 11:31 am ET Monday, the S&P 500 was down 1.07% at 7,219, the Nasdaq down 1.58% at 23,804 and the Dow down 0.55% at 50,480.",
+          "source": "Zacks via Yahoo Finance; Motley Fool",
           "date": "2026-12-07",
-          "url": "https://www.tradingandinvestmentnews.co.uk/fed-decision-cpi-futures-slide/"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-7-132100787.html"
         },
         {
-          "title": "Oil (Mon Dec 7, early trade): Brent $93.05 (+1.55%), WTI $84.42 (+1.53%)",
-          "summary": "At 05:13 GMT Monday Brent was up $1.42 and WTI up $1.27, recovering part of Friday's 1.4% drop after tanker attacks off the eastern UAE. Offsetting factors cited include the IEA's expectation of a return to surplus and Saudi Aramco's cut to January prices for Asian buyers.",
-          "source": "Trading & Investment News (Reuters)",
+          "title": "Oil: Brent $93.73 (+1.2%), WTI $83.94 (+1.0%) Monday morning on Gulf tanker attacks",
+          "summary": "At 10:15 GMT Monday Brent was up $1.10 and WTI up 79 cents, after both fell 1.4% Friday; Brent February settled Friday at $91.63. Marisks counted up to six possible attacks on tankers off the UAE in about 48 hours.",
+          "source": "Tradingpedia; Petroleum Economist",
           "date": "2026-12-07",
-          "url": "https://www.tradingandinvestmentnews.co.uk/oil-tanker-attacks-brent-93/"
+          "url": "https://tradingpedia.com/2026/12/07/crude-climbs-as-tanker-strikes-renew-supply-fears"
         },
         {
-          "title": "Fed decides Wed Dec 9: futures price a 94.6% chance of a 25 bp hike to 4.00–4.25%",
-          "summary": "CME FedWatch shows a 94.6% probability of a quarter-point increase at the Fed's last meeting of the year under Chair Kevin Warsh, and 5.4% for 50 bp. Treasury yields were higher across maturities early Monday; US November CPI is due Thursday Dec 10 at 7:30 am CT.",
-          "source": "Trading & Investment News; TokenPost",
-          "date": "2026-12-07",
-          "url": "https://www.tradingandinvestmentnews.co.uk/fed-decision-cpi-futures-slide/"
+          "title": "November payrolls fell by 6,000; unemployment 4.0%",
+          "summary": "The BLS report released Friday showed a 6,000 job loss against expectations of an 84,000 gain, with October revised down to 144,000. Average hourly earnings rose 0.2% and Treasury yields eased after the release.",
+          "source": "Zacks via Yahoo Finance",
+          "date": "2026-12-04",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-7-132100787.html"
         },
         {
-          "title": "Nvidia delays 10-Q filing; shares down 3.5% premarket after Friday's 7.8% fall",
-          "summary": "Nvidia postponed its quarterly report and disclosed issues with internal controls after senior management departures. Broadcom and Adobe report results this week.",
-          "source": "Reuters (via 93.3 The Drive)",
+          "title": "Fed decides Wednesday Dec 9; quarter-point hike about 93% priced; 10-year at 5.01%",
+          "summary": "CME FedWatch showed roughly a 93% probability of a 25 bp increase at Wednesday's decision. The 10-year Treasury yield was 5.01% in late Monday morning trade.",
+          "source": "Zacks via Yahoo Finance; Motley Fool",
           "date": "2026-12-07",
-          "url": "https://www.933thedrive.com/2026/12/07/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet/"
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/"
+        },
+        {
+          "title": "Nvidia down about 5.8% after delayed SEC filing; Tesla down about 10% as SpaceX merger talks end",
+          "summary": "Nvidia fell on its delayed quarterly filing and newly disclosed reporting concerns. Tesla dropped after reports that merger talks with SpaceX broke down over valuation and terms, while Modexus rose 37% on reports Samsung is nearing a $15bn acquisition.",
+          "source": "Motley Fool",
+          "date": "2026-12-07",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/"
+        },
+        {
+          "title": "US natural gas: January Henry Hub settled $3.49/MMBtu Nov 27; storage 3,834 Bcf",
+          "summary": "EIA reported a 24 Bcf withdrawal for the week to Nov 27, leaving inventories 2.6% above the five-year average. LNG feedgas hit a record 20.7 Bcf/d on Nov 27.",
+          "source": "American Gas Association",
+          "date": "2026-12-03",
+          "url": "https://www.aga.org/research-policy/resource-library/natural-gas-market-indicators-december-3-2026/"
         },
         {
           "title": "Cheniere to join the S&P 500 on Dec 21; Samsung reported in talks for $15bn Modexus deal",
@@ -132,20 +153,6 @@
           "source": "Reuters (via 93.3 The Drive)",
           "date": "2026-12-07",
           "url": "https://www.933thedrive.com/2026/12/07/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet/"
-        },
-        {
-          "title": "US exchanges begin 23-hour, five-day trading",
-          "summary": "Nasdaq, NYSE Arca, Cboe EDGX, MEMX and 24X National Exchange started 23-hours-a-day trading at 8 pm CT on Sunday Dec 6. Overnight sessions had accounted for about 0.9% of average daily volume before the launch.",
-          "source": "Trading & Investment News (Reuters)",
-          "date": "2026-12-07",
-          "url": "https://www.tradingandinvestmentnews.co.uk/fed-decision-cpi-futures-slide/"
-        },
-        {
-          "title": "Japan's largest 2026 IPO suspended after data breach",
-          "summary": "WHI Holdings halted its planned Dec 15 Tokyo listing, which aimed to raise ¥105bn ($654m), after an unauthorised party downloaded 2,222 files through a subsidiary's cloud storage. Bain Capital and GIC are the main shareholders.",
-          "source": "Al Jazeera",
-          "date": "2026-12-07",
-          "url": "https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack"
         }
       ]
     },
@@ -153,18 +160,25 @@
       "name": "World",
       "items": [
         {
+          "title": "Iran: talks on Hormuz reopening tied to sanctions relief; nuclear talks not yet authorised",
+          "summary": "Iran's nuclear chief said the Supreme Leader has not approved nuclear negotiations, while the foreign ministry said Tehran's Hormuz proposal stands if the US lifts oil sanctions, unfreezes assets and ends its naval blockade. CENTCOM's preliminary finding is that the F-16 lost on Dec 4 was hit by another US aircraft; the pilot was rescued.",
+          "source": "Gulf News",
+          "date": "2026-12-07",
+          "url": "https://gulfnews.com/uae/middle-east-conflict-iran-supreme-leader-yet-to-approve-nuclear-talks-as-two-tankers-report-incidents-in-strait-of-hormuz-1.500773622"
+        },
+        {
+          "title": "US government funding expires Friday; Iran war limits and Ukraine aid in talks",
+          "summary": "Congress must pass a spending bill by 11:59 pm Friday Dec 11. Senate Democrats seek to bar funds for offensive Iran operations, including the port blockade, without authorisation, and negotiators are discussing new Russia sanctions and Ukraine aid.",
+          "source": "Conservative Daily News (citing AP, Politico)",
+          "date": "2026-12-06",
+          "url": "https://www.hotsr.com/news/2026/dec/06/democrats-see-new-leverage-to-restrict-war-in/"
+        },
+        {
           "title": "Israel: Eisenkot announces emergency government backed by 46 lawmakers",
           "summary": "Prime minister-designate Gadi Eisenkot said just before Sunday's midnight deadline that he had formed a government; 61 of 120 Knesset votes are needed, and the confidence vote is due by next Sunday. Netanyahu remains caretaker prime minister until a new government is approved.",
           "source": "Al Jazeera",
           "date": "2026-12-07",
           "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
-        },
-        {
-          "title": "US says F-16 lost near Hormuz was hit by another US aircraft",
-          "summary": "CENTCOM's preliminary assessment found the jet, downed on Dec 4, was subject to incorrect targeting by another US aircraft; the pilot was recovered by an autonomous boat after about an hour and is in good condition. A full investigation is under way.",
-          "source": "Al Jazeera",
-          "date": "2026-12-06",
-          "url": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran"
         },
         {
           "title": "Ukraine: overnight Russian attacks kill four, injure dozens",
@@ -174,32 +188,25 @@
           "url": "https://www.aa.com.tr/en/eurasia/ukraine-says-4-killed-dozens-injured-in-russian-overnight-attacks/4150390"
         },
         {
-          "title": "Pakistan says large car bomb used in mine attack, blames India",
-          "summary": "Pakistani officials said a large car bomb was used in last week's attack on a mining project and accused India of involvement. The accusation had not been independently verified in the report.",
-          "source": "Al Jazeera",
+          "title": "Israel says it killed Hamas military chief in Gaza City strike",
+          "summary": "The IDF said an overnight strike killed Nafez Sabih, head of Hamas's armed wing; Gaza's health ministry said six people died. The Board of Peace director-general said an international stabilisation force should enter Gaza within 30–60 days.",
+          "source": "BBC; AP (via Just Security)",
           "date": "2026-12-07",
-          "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india"
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo"
         },
         {
-          "title": "Thailand's parliament opens no-confidence debate against PM Anutin",
-          "summary": "The debate on Anutin Charnvirakul and 17 ministers runs through Thursday, with votes on Friday. The coalition holds 293 of 499 House seats and is expected to survive.",
-          "source": "Al Jazeera",
+          "title": "Tornado damages more than 200 buildings in northwest Arkansas",
+          "summary": "A tornado struck northwest Arkansas, damaging over 200 buildings and injuring at least 25 people.",
+          "source": "Yahoo News",
           "date": "2026-12-07",
-          "url": "https://www.aljazeera.com/news/2026/12/7/thailand-pm-anutin-charnvirakul-faces-no-confidence-debate-in-parliament"
+          "url": "https://www.yahoo.com/news/weather-news/article/powerful-tornado-rips-through-northwest-arkansas-damaging-more-than-200-buildings-and-injuring-at-least-25-people-150044031.html"
         },
         {
-          "title": "Nigeria: death toll from Plateau state village attacks rises to 98",
-          "summary": "Authorities in central Nigeria raised the toll from attacks on villages in Plateau state to 98.",
-          "source": "Al Jazeera",
-          "date": "2026-12-07",
-          "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98"
-        },
-        {
-          "title": "Brazil's Supreme Court upholds law that could shorten Bolsonaro's sentence",
-          "summary": "The court backed the so-called Dosimetry Law, which could reduce former president Jair Bolsonaro's prison term; President Lula's government had opposed it.",
-          "source": "Al Jazeera",
+          "title": "Gambia's President Barrow wins third term",
+          "summary": "Adama Barrow took about 39% of the vote to about 34% for Ousainou Darboe, on turnout near 69%.",
+          "source": "AP (via Just Security)",
           "date": "2026-12-06",
-          "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence"
+          "url": "https://apnews.com/article/gambia-election-bb0f65c7554772af2c37189d6b6f079f"
         }
       ]
     },
