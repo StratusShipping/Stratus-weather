@@ -1,57 +1,50 @@
 {
-  "updated": "2026-12-06T12:54:25-06:00",
+  "updated": "2026-12-07T05:57:19-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
       "items": [
         {
-          "title": "Baltic Dec 4 close: USG–UKC MR at WS408 ($59,158/day); MEG LR2 to Japan WS1,063",
-          "summary": "On the Baltic's Dec 4 assessments, MR US Gulf–UK Continent (TC14) stood at WS408 (TCE $59,158/day), US Gulf–Caribbean (TC21) at a $1.82m lump sum ($82,337/day) and the MR Atlantic triangulation basket at $68,483/day, while ARA–US Atlantic Coast (TC2) lagged at WS179 ($11,668/day). East of Suez, LR2 MEG–Japan (TC1) was WS1,063 ($312,188/day), LR1 MEG–Japan (TC5) WS1,008 ($209,825/day) and MR MEG–East Africa (TC17) WS907 ($116,432/day).",
-          "source": "The Edge Malaysia (Reuters Baltic Exchange recap)",
-          "date": "2026-12-04",
-          "url": "https://theedgemalaysia.com/node/828559"
+          "title": "Pacific MR earnings near $46,000/day at end-November, down 43% from October",
+          "summary": "Gibson's Pacific MR basket stood at about $46,000/day at the end of November, against an October average of $81,000/day. A Korea–Singapore product cargo fell to about $825,000 this week from $2.11m in the third week of October, while TD3C (MEG–China VLCC) closed at WS987.81 on Dec 4.",
+          "source": "Black Tide Research – Weekly Shipping Roundup #49",
+          "date": "2026-12-06",
+          "url": "https://blacktideresearch.substack.com/p/weekly-shipping-roundup-49-210m-vlccs"
         },
         {
-          "title": "Scorpio Tankers guides Q4 spot earnings: LR2 $176,000/day, MR $58,000/day",
-          "summary": "In a Dec 2 SEC filing, Scorpio put Q4-to-date pool/spot TCE at about $176,000/day for LR2s (Q3: $72,283), $58,000/day for MRs (Q3: $31,183) and $51,000/day for Handymaxes (Q3: $24,253), with 71%, 80% and 71% of days booked respectively. Its time-chartered-out vessels earn $32,150 (LR2), $25,900 (MR) and $23,000/day (Handymax).",
-          "source": "ShipUniverse (Scorpio Tankers SEC filing)",
+          "title": "ETI week 48: LR2 WCI–Japan WS375 ($102,800/day), MR WCI–S.Korea WS386 ($41,900/day)",
+          "summary": "Energy Transit Intelligence's week-48 report had LR2 West Coast India–Japan down 45 points to WS375 (TCE $102,800/day), LR1 down 25 to WS430 ($88,200/day) and MR West Coast India–South Korea down 64 to WS386 ($41,900/day). The Jamnagar/Kandla–East Coast India MR lump sum fell $465,000 to $1.535m ($42,900/day).",
+          "source": "Energy Transit Intelligence (ETI)",
           "date": "2026-12-03",
-          "url": "https://www.shipuniverse.com/news/scorpio-tankers-reveals-lr2-earnings-of-176000-a-day-as-spot-rates-dwarf-existing-charters/"
+          "url": "https://etint.substack.com/p/eti-tmwo-week-48-2026-delayed-report"
         },
         {
-          "title": "Intermodal week 48: one-year MR time charter eases to $38,000/day; MR newbuild steady at $52.5m",
-          "summary": "Intermodal's assessments as of Nov 27 put one-year TC for a 52k MR at $38,000/day (from $39,500) and a 36k Handy at $32,000/day (from $32,500); three-year MR held at $27,250/day. Spot UKC–USAC 37k was WS174, about $10,694/day TCE. VOSCO ordered two LNG/methanol-ready 50k-dwt MRs at K Shipbuilding for 2029 delivery.",
-          "source": "Intermodal Report Week 48 (Hellenic Shipping News)",
-          "date": "2026-12-01",
-          "url": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/12/Intermodal-Report-Week-48-2026.pdf"
-        },
-        {
-          "title": "Gulf product exports about one-third below pre-war levels in November",
-          "summary": "Vortexa data for Nov 1–25 show Gulf oil loadings averaging 18.4m b/d (down from 19.4m b/d in October), with crude and condensate at 14.4m b/d and refined products about 4m b/d. Kpler puts Middle East crude and condensate at 16.12m b/d, roughly 3% lower month on month. At least 18 crude tankers were attacked in November versus 19 in October.",
-          "source": "gCaptain (Reuters)",
+          "title": "Chemical freight: Houston–Ulsan $135/mt; one-year MR charter $43,750/day",
+          "summary": "In the same ETI report, Houston–Ulsan chemical freight rose 3.85% to $135/mt; AG–Rotterdam was $86/mt, AG–Med $98/mt and Singapore–Rotterdam $185/mt. One-year time charters were assessed at $89,000/day for LR2, $56,250 for LR1 and $43,750 for MR; MR newbuild prices were put at $51m and LR2 at $77m.",
+          "source": "Energy Transit Intelligence (ETI)",
           "date": "2026-12-03",
-          "url": "https://gcaptain.com/gulf-oil-exports-edge-down-in-november-as-ship-attacks-stay-near-record-high/"
+          "url": "https://etint.substack.com/p/eti-tmwo-week-48-2026-delayed-report"
         },
         {
-          "title": "Stena Bulk names Philip Eriksson CEO; Iichiro Nozawa takes over GSB Tankers",
-          "summary": "Philip Eriksson became President and CEO of Stena Bulk on Dec 1, succeeding Erik Hånell after 14 years; Stena Bulk controls about 60 vessels. Eriksson previously led GSB Tankers (J19 Pool and ACTA intermediate tankers up to 25,000 dwt), where Iichiro Nozawa, formerly of Mitsubishi Chemical Logistics and TORM, is now managing director.",
-          "source": "Xinde Marine News",
-          "date": "2026-12-04",
-          "url": "https://xindemarinenews.com/news/2128747996595392514"
+          "title": "ADNOC reported buying two VLCCs from Sinokor at about $210m each",
+          "summary": "Two Chinese-built VLCCs, Bangladesh Prosperity (2016) and Congo Prosperity (2017), were reported sold by Sinokor to ADNOC at about $210m each; the price is indicative. The 2009-built Suezmax Zenith Spirit was reported sold for $96m.",
+          "source": "Black Tide Research – Weekly Shipping Roundup #49",
+          "date": "2026-12-06",
+          "url": "https://blacktideresearch.substack.com/p/weekly-shipping-roundup-49-210m-vlccs"
         },
         {
-          "title": "Russia eases ship registration to grow its tanker fleet",
-          "summary": "A decree signed by President Putin simplifies Russian-flag registration for vessels under 25 years old and over 6,000 gt, including applications from foreign companies, through a single Transport Ministry service; owners may ask to restrict public access to registry data. The stated aim is more capacity for crude, product and LNG exports to Asia. Russia has about 3,000 vessels under its flag.",
-          "source": "gCaptain (Reuters)",
-          "date": "2026-12-03",
-          "url": "https://gcaptain.com/russias-putin-fast-tracks-ship-registrations-to-expand-fleet/"
-        },
-        {
-          "title": "Shadow-fleet enforcement: UK-held Smyrtos still laden; EU boards flagless Soufia 1",
-          "summary": "The sanctioned tanker Smyrtos, boarded by the UK in June, remains at anchor in Weymouth Bay with 113,404.5 t of Russian Export Blend crude aboard. Separately, the EU's Operation Atalanta boarded the EU-listed tanker Soufia 1 in the Arabian Sea on Dec 1 and confirmed it was sailing without a flag; it was in ballast with 24 crew. CREA estimates sanctioned tankers carried 69% of Russia's seaborne crude in October.",
+          "title": "More than 20 nations agree to step up shadow-fleet boardings and target Russian product imports",
+          "summary": "At a Paris ministerial attended by about 40 countries, France, the UK and over 20 partners agreed to increase boardings, inspections and sanctions enforcement against Russia's shadow fleet, and to target third-country purchases of Russian petroleum products. Some countries plan insurance-reporting mechanisms; the US was not among the supporting nations.",
           "source": "gCaptain",
-          "date": "2026-12-03",
-          "url": "https://gcaptain.com/uk-seized-shadow-fleet-tanker-still-laden-with-russian-oil-five-months-after-boarding/"
+          "date": "2026-12-04",
+          "url": "https://gcaptain.com/more-than-20-nations-agree-to-step-up-boardings-of-russias-shadow-fleet/"
+        },
+        {
+          "title": "Capsized product tanker Med Emre towed into Cartagena with 7,000 t of diesel aboard",
+          "summary": "The Malta-flagged Med Emre, which capsized off Ibiza on Nov 25–26 with the loss of one of its 17 crew, reached Cartagena on Dec 4 after a roughly 165 nm tow. Spanish authorities report the hull intact with no leak; SMIT Salvage and Ardentia aim to remove about 7,000 t of diesel and 160 t of bunkers before Christmas.",
+          "source": "gCaptain",
+          "date": "2026-12-04",
+          "url": "https://gcaptain.com/capsized-tanker-med-emre-enters-spanish-port/"
         }
       ]
     },
@@ -59,46 +52,46 @@
       "name": "Shipping, Ports & Security",
       "items": [
         {
-          "title": "IRGC claims five tankers caught fire during STS transfers in eastern Hormuz (unverified)",
-          "summary": "On Dec 5 Iran's Revolutionary Guards said five tankers it described as violating its rules were hit by explosions while transferring cargo to supertankers in the eastern strait, after transiting a southern route with AIS off. No vessel names or cause were given, and AFP could not independently verify the claim or the state TV footage.",
-          "source": "Times of Israel (AFP)",
-          "date": "2026-12-06",
-          "url": "https://www.timesofisrael.com/iran-claims-5-oil-tankers-exploded-trying-to-cross-hormuz-as-araghchi-meets-saudi-fm"
+          "title": "Tanker attacks off Fujairah: Marisks counts six possible incidents in about 48 hours",
+          "summary": "The Indian-flagged crude tanker Desh Viraat was hit by an unidentified projectile at Fujairah anchorage on Dec 5, and UKMTO reported three tankers struck at UAE ports on Dec 5–6. Risk consultancy Marisks recorded six possible attacks in roughly 48 hours; attribution has not been established.",
+          "source": "Trading & Investment News (Reuters, UKMTO)",
+          "date": "2026-12-07",
+          "url": "https://www.tradingandinvestmentnews.co.uk/oil-tanker-attacks-brent-93/"
         },
         {
-          "title": "LNG carrier Glasgow struck by projectile leaving Hormuz; crew safe",
-          "summary": "The Liberia-flag, 174,000 m³ LNG carrier Glasgow (built 2016, ex-GasLog Glasgow) was hit on Dec 2 while exiting the strait. The IMO lists it as damaged, with the extent not yet known; India says all crew, including two Indian seafarers, are safe.",
-          "source": "Baird Maritime",
-          "date": "2026-12-04",
-          "url": "https://www.bairdmaritime.com/security/incidents/glasgow-lng-carrier-hormuz-strike"
-        },
-        {
-          "title": "Hormuz traffic: 113 non-Iranian-linked transits in week to Nov 22; 273 ships on Iran's list",
-          "summary": "Lloyd's List Intelligence counted 113 non-Iranian-linked transits for Nov 16–22 (up from 100), 75 of them tankers and gas carriers. Iran's non-compliance list holds 273 ships, 148 rated high-risk. UKMTO had logged 184 events through Nov 25, and CENTCOM says 158 vessels have been redirected under the US blockade.",
-          "source": "Lloyd's List Intelligence",
-          "date": "2026-12-03",
-          "url": "https://www.lloydslistintelligence.com/resources/blog/strait-of-hormuz-brief-03-december-2026"
-        },
-        {
-          "title": "Bab al-Mandeb transits reach 1,380 in November, highest since December 2023",
-          "summary": "Lloyd's List figures show November transits rose for a third month (September 1,215; October 1,363), despite the Houthi–Saudi hostilities. Container sailings are about two-thirds of pre-crisis levels and other ship types about half. The EU's Operation Aspides mandate runs to end-February 2027.",
-          "source": "Al Jazeera",
+          "title": "UKMTO: projectile hits tanker 18 nm east of Fujairah; fire put out, crew accounted for",
+          "summary": "UKMTO reported that a tanker 18 nm east of Fujairah was struck by an unidentified projectile; the resulting fire was extinguished and all crew were accounted for. A separate incident involved a tanker at anchor 10 nm east of Fujairah, whose condition was not known at the time of the report.",
+          "source": "gCaptain (Reuters)",
           "date": "2026-12-05",
-          "url": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat"
+          "url": "https://gcaptain.com/tanker-struck-by-unidentified-projectile-off-uae/"
         },
         {
-          "title": "Lower Mississippi at New Orleans: one-way rule for deep-draft ships in force to Dec 11",
-          "summary": "After the asphalt tanker Atlantic Asphalt lost steering on Nov 13 and struck the docked riverboat American Heritage near the Crescent City Connection (mile 96), a Coast Guard safety zone requires one-way passage for deep-draft vessels and large tows, enforced until Dec 11. All 190 aboard the riverboat survived; MARAD honored its captain, Leonard Stewart, on Dec 3.",
-          "source": "gCaptain",
-          "date": "2026-12-04",
-          "url": "https://gcaptain.com/marad-honors-riverboat-captain-for-heroism-in-mississippi-river-disaster/"
+          "title": "US military says it disabled an LPG tanker in the Gulf of Oman",
+          "summary": "The US military said it disabled an LPG tanker in the Gulf of Oman on Dec 7. The vessel's name and further details were not given in the report seen.",
+          "source": "Al Jazeera",
+          "date": "2026-12-07",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-military-attacks-lpg-tanker-in-gulf-of-oman"
         },
         {
-          "title": "FMC opens enforcement case against MSC and ZIM over unfiled agreement",
-          "summary": "The Federal Maritime Commission served an order to show cause on Dec 2 concerning a September 2024 master agreement between the carriers, amended in May 2025, that was never filed. Responses are due Feb 2, 2027, with a decision expected by July 1, 2027; no findings or penalties have been made.",
+          "title": "Qatar: Hormuz disruption delays parts of North Field LNG expansion",
+          "summary": "QatarEnergy CEO Saad al-Kaabi said construction of the North Field South and West projects is delayed because long-lead equipment cannot pass through Hormuz; North Field East is still expected to start in the first half of 2027. Repairs to the two Ras Laffan LNG trains damaged in March are expected to take three years.",
+          "source": "gCaptain (Reuters)",
+          "date": "2026-12-05",
+          "url": "https://gcaptain.com/hormuz-disruption-to-delay-qatars-north-field-expansion/"
+        },
+        {
+          "title": "MSC buys the former 'Newnew Polar Bear'",
+          "summary": "MSC has acquired the vessel formerly named Newnew Polar Bear, a ship with a record of incidents in the Arctic and the Baltic Sea.",
           "source": "gCaptain",
-          "date": "2026-12-03",
-          "url": "https://gcaptain.com/fmc-launches-enforcement-action-against-msc-and-zim-over-undisclosed-shipping-agreement/"
+          "date": "2026-12-07",
+          "url": "https://gcaptain.com/msc-buys-former-newnew-polar-bear-vessel-with-arctic-and-baltic-sea-incident-history/"
+        },
+        {
+          "title": "China fires water cannon at Philippine vessel in South China Sea",
+          "summary": "A Chinese vessel used a water cannon against a Philippine vessel in the South China Sea, the latest in a series of encounters in the disputed waters.",
+          "source": "gCaptain (Bloomberg)",
+          "date": "2026-12-05",
+          "url": "https://gcaptain.com/china-fires-water-cannon-at-philippine-vessel-in-south-china-sea/"
         }
       ]
     },
@@ -107,52 +100,52 @@
       "items": [
         {
           "title": "Stocks (Fri Dec 4 close): S&P 500 7,297.07 (−1.47%), Dow 50,760.79 (−0.77%), Nasdaq 24,186.78 (−2.37%)",
-          "summary": "Friday's session is the latest completed one. Doubts about returns on AI spending weighed on tech: Nvidia fell 7.8% after a report it would likely delay its 10-Q filing, Broadcom 7.9%, AMD 8% and Oracle 9.5%, and the PHLX semiconductor index lost 6.4%. For the week the S&P 500 and Dow were roughly flat and the Nasdaq up 0.2%. In Asia the Nikkei fell 2.7% and the Kospi 5%, while the FTSE 100 rose 0.49% and the DAX 0.37%.",
-          "source": "AP via AJC",
-          "date": "2026-12-04",
-          "url": "https://www.ajc.com/news/2026/12/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"
+          "summary": "Friday's losses were led by chipmakers: Nvidia fell nearly 8% and semiconductor ETFs more than 6%. Before Monday's open (05:25 ET), Dow futures were up 0.24%, S&P 500 futures flat (+0.02%) and Nasdaq 100 futures down 0.33%.",
+          "source": "Trading & Investment News; Reuters",
+          "date": "2026-12-07",
+          "url": "https://www.tradingandinvestmentnews.co.uk/fed-decision-cpi-futures-slide/"
         },
         {
-          "title": "November payrolls −6,000; unemployment 4.0%",
-          "summary": "The US economy shed 6,000 jobs in November against forecasts near +86,000–90,000, with September and October revised down by a combined 78,000. The jobless rate dipped to 4.0% from 4.1%, partly because the labor force shrank by 178,000; hourly earnings rose 0.2% m/m and 3.0% y/y. The 10-year Treasury yield eased to about 5.01% from 5.07% before the release.",
-          "source": "StockAnalysis",
-          "date": "2026-12-04",
-          "url": "https://stockanalysis.com/news/us-jobs-report-november-2026/"
+          "title": "Oil (Mon Dec 7, early trade): Brent $93.05 (+1.55%), WTI $84.42 (+1.53%)",
+          "summary": "At 05:13 GMT Monday Brent was up $1.42 and WTI up $1.27, recovering part of Friday's 1.4% drop after tanker attacks off the eastern UAE. Offsetting factors cited include the IEA's expectation of a return to surplus and Saudi Aramco's cut to January prices for Asian buyers.",
+          "source": "Trading & Investment News (Reuters)",
+          "date": "2026-12-07",
+          "url": "https://www.tradingandinvestmentnews.co.uk/oil-tanker-attacks-brent-93/"
         },
         {
-          "title": "Fed meets Dec 8–9; economists expect a 25 bp hike to 4.00–4.25%",
-          "summary": "All 93 economists in a Reuters poll expect a quarter-point increase, with the decision due Wed Dec 9 at 2:00 pm ET (1:00 pm CT) and new projections. After the jobs data, futures price two further hikes in 2027, down from three. October CPI was 3.8% headline and 3.3% core.",
-          "source": "Reuters via Kitco",
-          "date": "2026-12-04",
-          "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/fed-rate-hike-seen-next-week-two-tap-2027"
+          "title": "Fed decides Wed Dec 9: futures price a 94.6% chance of a 25 bp hike to 4.00–4.25%",
+          "summary": "CME FedWatch shows a 94.6% probability of a quarter-point increase at the Fed's last meeting of the year under Chair Kevin Warsh, and 5.4% for 50 bp. Treasury yields were higher across maturities early Monday; US November CPI is due Thursday Dec 10 at 7:30 am CT.",
+          "source": "Trading & Investment News; TokenPost",
+          "date": "2026-12-07",
+          "url": "https://www.tradingandinvestmentnews.co.uk/fed-decision-cpi-futures-slide/"
         },
         {
-          "title": "Week ahead: US November CPI on Thu Dec 10; Bank of Canada, RBA, RBNZ, SNB decisions",
-          "summary": "Consensus for November CPI is 0.0% m/m (prior +0.4%) and 3.7% y/y, with core seen at +0.2% m/m. Central bank decisions: RBA Dec 8 (hold at 4.85% expected), Bank of Canada Dec 9 (hike to 2.75% expected), RBNZ Dec 9 (hike to 3.00% expected), SNB Dec 10 (hold at 0%). UK October GDP is due Dec 11.",
-          "source": "Newsquawk",
-          "date": "2026-12-05",
-          "url": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
+          "title": "Nvidia delays 10-Q filing; shares down 3.5% premarket after Friday's 7.8% fall",
+          "summary": "Nvidia postponed its quarterly report and disclosed issues with internal controls after senior management departures. Broadcom and Adobe report results this week.",
+          "source": "Reuters (via 93.3 The Drive)",
+          "date": "2026-12-07",
+          "url": "https://www.933thedrive.com/2026/12/07/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet/"
         },
         {
-          "title": "Oil (Fri Dec 4 settle): WTI $83.15 (−$1.21), Brent $91.63 (−$1.31)",
-          "summary": "Rising US crude and product inventories, record US output and softer Chinese demand outweighed Gulf supply risks on Friday. OilPrice.com reported the week's loss at roughly $5/bbl.",
-          "source": "Newsquawk",
-          "date": "2026-12-04",
-          "url": "https://www.newsquawk.com/headlines/crude-wrap-wti-f7-settles-usd-121-lower-at-8315bbl"
+          "title": "Cheniere to join the S&P 500 on Dec 21; Samsung reported in talks for $15bn Modexus deal",
+          "summary": "Cheniere Energy rose 2.8% premarket after being named to the S&P 500, effective Dec 21. Bloomberg reported Samsung Electronics is in advanced talks to buy data-center cooling firm Modexus Solutions for about $15 billion; neither company has confirmed a deal.",
+          "source": "Reuters (via 93.3 The Drive)",
+          "date": "2026-12-07",
+          "url": "https://www.933thedrive.com/2026/12/07/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet/"
         },
         {
-          "title": "Baker Hughes: US rig count unchanged at 607",
-          "summary": "The count held for a second week as of Dec 4, with 470 oil, 127 gas and 10 miscellaneous rigs; the total is 58 higher than a year earlier.",
-          "source": "Reuters via BOE Report",
-          "date": "2026-12-04",
-          "url": "https://boereport.com/2026/12/04/us-energy-firms-leave-total-rig-count-unchanged-for-second-week-says-baker-hughes/amp/"
+          "title": "US exchanges begin 23-hour, five-day trading",
+          "summary": "Nasdaq, NYSE Arca, Cboe EDGX, MEMX and 24X National Exchange started 23-hours-a-day trading at 8 pm CT on Sunday Dec 6. Overnight sessions had accounted for about 0.9% of average daily volume before the launch.",
+          "source": "Trading & Investment News (Reuters)",
+          "date": "2026-12-07",
+          "url": "https://www.tradingandinvestmentnews.co.uk/fed-decision-cpi-futures-slide/"
         },
         {
-          "title": "Dollar index 104.86 after jobs data, sixth straight weekly gain; bitcoin near $52,250",
-          "summary": "The dollar index slipped 0.22% on Friday but posted its longest run of weekly gains in about two years. The euro ended at $1.0834 and sterling at $1.2988, each down about 0.8–0.9% on the week, and the dollar traded at 160.64 yen. Bitcoin fell 2.7% to $52,248 after touching $50,062, its lowest since August 2024.",
-          "source": "Reuters via Kitco",
-          "date": "2026-12-04",
-          "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/dollar-drops-after-jobs-report-still-week"
+          "title": "Japan's largest 2026 IPO suspended after data breach",
+          "summary": "WHI Holdings halted its planned Dec 15 Tokyo listing, which aimed to raise ¥105bn ($654m), after an unauthorised party downloaded 2,222 files through a subsidiary's cloud storage. Bain Capital and GIC are the main shareholders.",
+          "source": "Al Jazeera",
+          "date": "2026-12-07",
+          "url": "https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack"
         }
       ]
     },
@@ -160,53 +153,53 @@
       "name": "World",
       "items": [
         {
-          "title": "Regional foreign ministers in Doha agree to step up diplomacy on the Iran war",
-          "summary": "Foreign ministers of Saudi Arabia, Iran, Turkey, Qatar, Egypt and Pakistan met on Dec 6 on the sidelines of the Doha Forum and, according to Riyadh, agreed to intensify efforts to reduce tensions; no formal outcome was published. Iran's Abbas Araghchi said lack of trust is the main obstacle to ending the conflict and called for new collective security arrangements in the Gulf.",
+          "title": "Israel: Eisenkot announces emergency government backed by 46 lawmakers",
+          "summary": "Prime minister-designate Gadi Eisenkot said just before Sunday's midnight deadline that he had formed a government; 61 of 120 Knesset votes are needed, and the confidence vote is due by next Sunday. Netanyahu remains caretaker prime minister until a new government is approved.",
+          "source": "Al Jazeera",
+          "date": "2026-12-07",
+          "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
+        },
+        {
+          "title": "US says F-16 lost near Hormuz was hit by another US aircraft",
+          "summary": "CENTCOM's preliminary assessment found the jet, downed on Dec 4, was subject to incorrect targeting by another US aircraft; the pilot was recovered by an autonomous boat after about an hour and is in good condition. A full investigation is under way.",
           "source": "Al Jazeera",
           "date": "2026-12-06",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
+          "url": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran"
         },
         {
-          "title": "Lebanon's president urges calm after clashes at pro-Hezbollah blockades in Beirut",
-          "summary": "Hezbollah supporters have blocked Beirut roads, including the airport route, for several days in protest at a case referred to the top security court over alleged explosives smuggling. Prime Minister Nawaf Salam said more than 80 soldiers and security personnel have been injured; President Joseph Aoun called on Dec 6 for all sides to stop escalating.",
+          "title": "Ukraine: overnight Russian attacks kill four, injure dozens",
+          "summary": "Prime Minister Sergii Koretskyi said damage was reported in the Kyiv, Dnipropetrovsk, Zaporizhzhia, Poltava and Kharkiv regions, including gas production sites. Ukraine's air force said 88 of 114 drones were shot down or suppressed.",
+          "source": "Anadolu Agency",
+          "date": "2026-12-07",
+          "url": "https://www.aa.com.tr/en/eurasia/ukraine-says-4-killed-dozens-injured-in-russian-overnight-attacks/4150390"
+        },
+        {
+          "title": "Pakistan says large car bomb used in mine attack, blames India",
+          "summary": "Pakistani officials said a large car bomb was used in last week's attack on a mining project and accused India of involvement. The accusation had not been independently verified in the report.",
+          "source": "Al Jazeera",
+          "date": "2026-12-07",
+          "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india"
+        },
+        {
+          "title": "Thailand's parliament opens no-confidence debate against PM Anutin",
+          "summary": "The debate on Anutin Charnvirakul and 17 ministers runs through Thursday, with votes on Friday. The coalition holds 293 of 499 House seats and is expected to survive.",
+          "source": "Al Jazeera",
+          "date": "2026-12-07",
+          "url": "https://www.aljazeera.com/news/2026/12/7/thailand-pm-anutin-charnvirakul-faces-no-confidence-debate-in-parliament"
+        },
+        {
+          "title": "Nigeria: death toll from Plateau state village attacks rises to 98",
+          "summary": "Authorities in central Nigeria raised the toll from attacks on villages in Plateau state to 98.",
+          "source": "Al Jazeera",
+          "date": "2026-12-07",
+          "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98"
+        },
+        {
+          "title": "Brazil's Supreme Court upholds law that could shorten Bolsonaro's sentence",
+          "summary": "The court backed the so-called Dosimetry Law, which could reduce former president Jair Bolsonaro's prison term; President Lula's government had opposed it.",
           "source": "Al Jazeera",
           "date": "2026-12-06",
-          "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests"
-        },
-        {
-          "title": "Israel says it killed Hamas military chief Nafez Sabih in Gaza City strike",
-          "summary": "Prime Minister Netanyahu and Defense Minister Katz announced the strike on Dec 6; a hospital source said at least four people were killed in the targeted apartment building. Hamas had not confirmed the death at the time of reporting.",
-          "source": "Al Jazeera",
-          "date": "2026-12-06",
-          "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack"
-        },
-        {
-          "title": "Israel: Eisenkot's mandate to form a government expires at midnight Dec 6",
-          "summary": "The Oct 27 election gave Netanyahu's bloc 53 seats, Gadi Eisenkot's 48 and Arab-led parties 19, leaving Eisenkot 13 seats short of a majority as he courts United Torah Judaism and Ra'am. If he does not secure a coalition, President Herzog may give the mandate to another candidate. The outcome was pending at the time of reporting.",
-          "source": "Al Jazeera",
-          "date": "2026-12-05",
-          "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
-        },
-        {
-          "title": "Russian strikes kill 5, injure 40 in Ukraine's Zaporizhzhia region",
-          "summary": "Overnight Dec 5–6, 24 people including four children were injured in Zaporizhzhia city, where a drone struck a Christmas-tree gathering; the governor reported 724 strikes on 57 settlements in 24 hours. In the attack the previous night Russia launched 123 drones plus cruise and ballistic missiles, and President Zelenskyy asked allies for more Patriot interceptors.",
-          "source": "Euronews",
-          "date": "2026-12-06",
-          "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine"
-        },
-        {
-          "title": "Attack on Barrick's Reko Diq project in Pakistan kills 8; operations suspended",
-          "summary": "Three foreigners and five Pakistanis were killed in an attack on the copper-gold project in Balochistan claimed by the Baloch Liberation Front; the standoff lasted about 24 hours and ended with all seven attackers dead. Barrick, which owns 50%, has suspended operations at the site.",
-          "source": "Reuters via The Star",
-          "date": "2026-12-05",
-          "url": "https://www.thestar.com.my/news/world/2026/12/05/militants-attack-barrick039s-reko-diq-project-in-pakistan-take-hostages"
-        },
-        {
-          "title": "John Bolton sentenced to six months for mishandling classified information",
-          "summary": "A federal judge in Maryland imposed the sentence on Dec 4; prosecutors had sought five years and Bolton had asked for probation. The former national security adviser pleaded guilty in June to one felony count, with a $2.25m fine and forfeiture of federal retirement pay.",
-          "source": "AP via OPB",
-          "date": "2026-12-04",
-          "url": "https://www.opb.org/article/2026/12/04/ex-trump-national-security-adviser-bolton-gets-6-months-in-prison-for-mishandling-classified-info/"
+          "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence"
         }
       ]
     },
@@ -214,39 +207,25 @@
       "name": "Sports",
       "items": [
         {
-          "title": "Texans (5–6) at Steelers (7–4) tonight, 7:20 pm CT on NBC/Peacock",
-          "summary": "Houston plays at Pittsburgh's Acrisure Stadium on Sunday Night Football after a Week 12 overtime win over Baltimore. On the final injury report DE Danielle Hunter (hamstring) and WR Kayshon Boutte (hip) are out, while WRs Marvin Harrison Jr. (hamstring) and Tank Dell (shoulder) are questionable.",
-          "source": "Steelers.com / NBC Sports",
+          "title": "Steelers 13, Texans 10: last-second field goal drops Houston to 5–7",
+          "summary": "Chris Boswell kicked a 32-yard field goal as time expired on Sunday night in Pittsburgh. C.J. Stroud went 25 of 39 for 238 yards, one touchdown and one interception; Ka'imi Fairbairn missed a 56-yard try with 10:49 left. Houston (5–7) remains second in the AFC South behind Jacksonville.",
+          "source": "Yahoo Sports / FOX 26 Houston",
+          "date": "2026-12-07",
+          "url": "https://sports.yahoo.com/nfl/articles/houston-texans-fall-steelers-13-042659560.html"
+        },
+        {
+          "title": "Broncos 41, Dolphins 10: Denver improves to 9–3, first in AFC West",
+          "summary": "Bo Nix completed 23 of 27 passes for 258 yards and three touchdowns, and Pat Bryant caught 8 passes for 115 yards and two scores. Denver out-gained Miami 397 to 177 and held the ball for 37:23.",
+          "source": "theScore / FOX Sports",
           "date": "2026-12-06",
-          "url": "https://www.steelers.com/news/week-13-injury-report-texans"
+          "url": "https://www.thescore.com/nfl/event/140765"
         },
         {
-          "title": "Broncos (8–3) host Dolphins (1–10) today, 3:05 pm CT on FOX",
-          "summary": "Denver returns from its 27–5 loss at Pittsburgh and plays wearing patches honoring defensive line coach Jamar Cain, who died this week at 46. RB RJ Harvey (knee) is questionable and would need to be activated to the 53-man roster; snow is in the forecast.",
-          "source": "AP via CBS Sports",
-          "date": "2026-12-06",
-          "url": "https://www.cbssports.com/nfl/news/grieving-broncos-look-to-rebound-against-dolphins/"
-        },
-        {
-          "title": "Zverev finishes 2026 as ATP No. 1",
-          "summary": "The year-end top five: Alexander Zverev 10,350 points, Jannik Sinner 7,950, Carlos Alcaraz 7,600, Ben Shelton 5,570 and Daniil Medvedev 4,220. Zverev regained the top spot from Sinner in November.",
-          "source": "Tennis365",
-          "date": "2026-12-05",
-          "url": "https://www.tennis365.com/atp-tour/when-could-carlos-alcaraz-overtake-alexander-zverev-at-no-1-in-atp-rankings"
-        },
-        {
-          "title": "Australian Open 2027: first three main-draw wildcards confirmed",
-          "summary": "Tennis Australia has awarded wildcards to Emerson Jones, Shi Han and Reese Brantmeier, with five places still open, one of them reserved for the French federation under a reciprocal arrangement.",
-          "source": "Tennis365",
-          "date": "2026-12-06",
-          "url": "https://www.tennis365.com/australian-open/serena-williams-australian-open-wildcards-mix-emma-raducanu-need-one"
-        },
-        {
-          "title": "Sorana Cirstea reverses retirement plan, will play in 2027",
-          "summary": "The Romanian, who had said 2026 would be her final season, announced on Instagram around Dec 4 that she will continue competing next year.",
-          "source": "Ubitennis",
-          "date": "2026-12-05",
-          "url": "https://www.ubitennis.net/2026/12/sorana-cirstea-announces-u-turn-on-tennis-retirement/"
+          "title": "Week 14: Texans at Commanders and Broncos at Jets, both Sun Dec 13 at 12:00 pm CT",
+          "summary": "Houston visits Washington, then hosts Jacksonville on Dec 20. Denver plays the Jets (4–8) at MetLife Stadium on CBS.",
+          "source": "FantasyData / FOX Sports",
+          "date": "2026-12-07",
+          "url": "https://fantasydata.com/nfl/houston-texans-schedule"
         }
       ]
     }
