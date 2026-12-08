@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T05:55:29-06:00",
+  "updated": "2026-12-08T12:49:45-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
@@ -19,6 +19,13 @@
           "url": "https://theedgemalaysia.com/node/828559"
         },
         {
+          "title": "Vortexa: MR2 rates find a floor; TC14 back to $75/t by Nov 30",
+          "summary": "Vortexa data show TC14 Houston–Amsterdam fell more than 50% from its late-October peak before recovering about 35% to $75/t by Nov 30, while TC2 Rotterdam–New York steadied near $27/t. Ulsan–Singapore is down nearly 60% from mid-October. Argus put the US Gulf–NWE diesel arbitrage near $148/t against freight of about $65/t.",
+          "source": "Hellenic Shipping News (Vortexa, Argus)",
+          "date": "2026-12-04",
+          "url": "https://www.hellenicshippingnews.com/mr2-markets-are-finding-their-floor/"
+        },
+        {
           "title": "Tufton extends MR Sven at $38,000/day, almost double its prior rate",
           "summary": "Tufton extended the 2010-built MR product tanker Sven by three to six months at $38,000/day from early next year, against $19,500/day previously. In September it fixed the MR Mia Grace for 12–14 months at $39,000/day. The company cited sanctions and disruption around Hormuz as reasons the tanker market is tight.",
           "source": "IndexBox",
@@ -33,18 +40,18 @@
           "url": "https://gulfnews.com/world/americas/middle-east-conflict-saudi-arabia-intercepts-missile-targeting-riyadh-as-us-officials-deny-imminent-iran-strike-plans-1.500774893"
         },
         {
+          "title": "China's November crude imports 12.24m b/d; product exports 5.76m t",
+          "summary": "Chinese customs data show November crude imports of 50.31m tonnes (12.24m b/d), the highest this year and above pre-war levels. Oil product exports were 5.76m tonnes, about 12% higher than a year earlier.",
+          "source": "Cornerstone Futures (China customs data)",
+          "date": "2026-12-08",
+          "url": "https://www.cornerstonefuturesllc.com/post/morning-highlights-brent-back-above-90-after-asian-dip-as-china-s-crude-imports-top-prewar-levels"
+        },
+        {
           "title": "Middle East crude exports fell 16% in November to 15.94m b/d, Kpler data show",
           "summary": "Kpler figures put November Middle East crude exports at 15.94m b/d against 19.05m b/d in October. Bypass pipelines in Saudi Arabia and the UAE can carry at most 8.8m b/d around Hormuz. Iranian claims of further mine strikes on tankers are not independently verified.",
           "source": "Petroleum Economist",
           "date": "2026-12-07",
           "url": "https://www.petroleum-economist.com/magazine/2026/december-2026january-2027/digital-exclusives/the-stories-that-matter-7-december-2026/"
-        },
-        {
-          "title": "IMO MEPC 85 adopts MARPOL Annex I and ballast-water amendments",
-          "summary": "A regulatory digest reports that MEPC 85 (Dec 4) adopted MARPOL Annex I changes on oily bilge-water tanks and Oil Record Book entries, revised Ballast Water Convention annexes (expected in force May 1, 2029), and agreed in principle to a PSSA off Oman's Arabian Sea coast. Further GHG measures are due at MEPC 86 on April 8, 2027.",
-          "source": "IHMM Global DG Transport Regulatory Update",
-          "date": "2026-12-07",
-          "url": "https://ihmm.org/ihmm-global-dg-transport-regulatory-update-december-1-8-2026/"
         }
       ]
     },
@@ -52,11 +59,11 @@
       "name": "Shipping, Ports & Security",
       "items": [
         {
-          "title": "Qatari LNG carrier Umm Slal hit in Gulf waters; UKMTO reports LNG tanker fire off Khasab",
-          "summary": "Nakilat said its LNG carrier Umm Slal was struck by an unidentified object on Monday Dec 7 with no crew injuries; Qatar blamed Iran. Separately UKMTO reported an LNG tanker on fire after a projectile strike about 9 nm northeast of Khasab, Oman, at 20:32 UAE time, crew safe. Whether the two reports are the same ship has not been confirmed.",
-          "source": "Gulf News (Reuters, UKMTO)",
+          "title": "Qatari LNG carrier hit near Khasab; fire not contained, crew safe",
+          "summary": "A Nakilat-owned Qatari LNG carrier was struck by an unknown projectile late on Dec 7 about 17 km northeast of Khasab, Oman; UKMTO said the crew was safe but the fire was not yet contained, and Qatar called it a serious escalation. Kpler data show Ras Laffan loading about two cargoes a day in December, roughly two-thirds of pre-conflict levels. A crude tanker was also struck in the strait hours earlier.",
+          "source": "gCaptain (Bloomberg, UKMTO, Kpler)",
           "date": "2026-12-08",
-          "url": "https://gulfnews.com/world/americas/middle-east-conflict-saudi-arabia-intercepts-missile-targeting-riyadh-as-us-officials-deny-imminent-iran-strike-plans-1.500774893"
+          "url": "https://gcaptain.com/qatari-lng-tanker-attack-threatens-recovery-in-exports/"
         },
         {
           "title": "LR1 Nave Andromeda attacked off Fujairah; one seafarer killed",
@@ -71,6 +78,13 @@
           "source": "Cyprus Mail (IMO, EIA, Bloomberg)",
           "date": "2026-12-08",
           "url": "https://cyprus-mail.com/2026/12/08/deadly-tanker-attack-raises-fresh-alarm-for-shipping-as-gulf-incidents-reach-154"
+        },
+        {
+          "title": "CENTCOM: US aircraft disabled tanker Fogas; blockade tally 166 redirected, 7 disabled",
+          "summary": "CENTCOM said a US aircraft disabled the Angola-flagged tanker Fogas on Sunday Dec 6, bringing its blockade count since July to 166 vessels redirected and seven disabled. The Sinokor-managed VLCC Tonga Prosperity was reportedly struck, possibly by a drone, with no damage reported.",
+          "source": "Cornerstone Futures (CENTCOM, Reuters)",
+          "date": "2026-12-08",
+          "url": "https://www.cornerstonefuturesllc.com/post/morning-highlights-brent-back-above-90-after-asian-dip-as-china-s-crude-imports-top-prewar-levels"
         },
         {
           "title": "Iran claims more mine strikes in Hormuz; not independently verified",
@@ -100,24 +114,24 @@
       "items": [
         {
           "title": "Stocks (Mon Dec 7 close): S&P 500 7,222.54 (−74.53, −1.0%), Dow 50,420.61 (−340.18, −0.7%), Nasdaq 23,826.04 (−360.74, −1.5%)",
-          "summary": "Technology and chip stocks led the decline as investors cut risk ahead of Wednesday's Fed decision; the PHLX Semiconductor Index fell 3.96% after a 6.40% drop on Friday. Treasury yields were little changed. Closing levels as reported from AP data.",
+          "summary": "Technology and chip stocks led the decline as investors cut risk ahead of Wednesday's Fed decision; the PHLX Semiconductor Index fell 3.96% after a 6.40% drop on Friday. Treasury yields were little changed. Closing levels as reported from AP data. Tuesday intraday (not a close): at 11:42 am ET the Dow was 50,404.81 (−0.03%), S&P 500 7,217.23 (−0.07%) and Nasdaq 23,851.29 (+0.11%), with Microsoft, Amazon and Meta higher and Nvidia lower, per Reuters.",
           "source": "The Library (AP closing data); 24/7 Wall St.",
           "date": "2026-12-07",
           "url": "https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-falls-1-5-as-tesla-and-chipmakers-slide-ahead-of-the-fed-dec-7-2026/"
         },
         {
-          "title": "Oil settles lower Dec 7: Brent $89.89 (−$1.74, −1.9%), WTI $81.59 (−$1.56, −1.9%)",
-          "summary": "Crude fell for a third session as recovering Middle East supply and IEA expectations of a surplus this quarter outweighed the Gulf tanker attacks. Rising crude and diesel stocks, lower refining margins, Saudi Aramco's January price cuts for Asia and the US sanctions delistings also weighed.",
-          "source": "Reuters (via Longbridge); Bloomberg (via Rigzone)",
-          "date": "2026-12-07",
-          "url": "https://longbridge.com/en/news/307996841"
+          "title": "Oil Dec 7 settles: Brent $89.89 (−1.9%), WTI $81.59 (−1.9%); mixed Tuesday trade",
+          "summary": "Crude fell for a third session Monday on IEA expectations of a surplus this quarter, Aramco's January price cuts for Asia and US sanctions delistings, outweighing the Gulf tanker attacks. Tuesday trade has been two-way: Brent was $89.34 early, then $90.72 (+0.9%) and WTI $82.48 at 6:45 am ET. US SPR stocks fell about 3.4m bbl to 267.1m bbl, the lowest since records began in 1982.",
+          "source": "Cornerstone Futures; Eurasia Business News (Reuters, DOE)",
+          "date": "2026-12-08",
+          "url": "https://www.cornerstonefuturesllc.com/post/morning-highlights-brent-back-above-90-after-asian-dip-as-china-s-crude-imports-top-prewar-levels"
         },
         {
-          "title": "Fed decides Wednesday: CME FedWatch about 95% for a quarter-point hike; 10-year near 5.01%",
-          "summary": "The two-day FOMC meeting starts Tuesday Dec 8 with the decision on Dec 9; a 25 bp hike would lift the target range to 4.00–4.25%. The 10-year Treasury yield ended Monday at about 5.01%, slightly below the prior week's 5.02%.",
-          "source": "US News America (CME FedWatch); nk_advisory",
+          "title": "FOMC decision Wednesday: ~95% odds of a 25 bp hike; 10-year at 5.02%",
+          "summary": "The two-day FOMC meeting began Tuesday Dec 8 with the decision, new projections and dot plot on Wednesday Dec 9; CME FedWatch showed about 95% odds of a 25 bp hike to 4.00–4.25%. Treasury yields were higher Tuesday: 2-year 4.82%, 10-year 5.02%, 30-year 5.38%. No major US data were scheduled Tuesday.",
+          "source": "Eurasia Business News; US News America (CME FedWatch)",
           "date": "2026-12-08",
-          "url": "https://usnewsamerica.com/the-morning-briefing-tuesday-december-8-2026/"
+          "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-futures-rise-before-the-fed-meeting-after-two-tech-sell-offs/"
         },
         {
           "title": "Dollar eases: DXY 104.67 (−0.26%), EUR/USD 1.0867, USD/JPY 160.3",
@@ -181,11 +195,18 @@
           "url": "https://gulfnews.com/world/americas/middle-east-conflict-saudi-arabia-intercepts-missile-targeting-riyadh-as-us-officials-deny-imminent-iran-strike-plans-1.500774893"
         },
         {
-          "title": "Supreme Court hears Arizona proof-of-citizenship voting case Tuesday",
-          "summary": "The justices hear argument on Dec 8 over Arizona's voter-roll and proof-of-citizenship rules; a ruling is expected by summer.",
-          "source": "US News America",
+          "title": "China and Russia agree to deepen strategic coordination; Lavrov and Araghchi talk",
+          "summary": "Foreign Minister Wang Yi met Russian Security Council Secretary Sergei Shoigu in Beijing and agreed to deepen strategic coordination. Separately, Russia's Lavrov and Iran's Araghchi spoke by phone, with Moscow restating support for diplomacy.",
+          "source": "Just Security (Reuters); Gulf News",
           "date": "2026-12-08",
-          "url": "https://usnewsamerica.com/the-morning-briefing-tuesday-december-8-2026/"
+          "url": "https://www.justsecurity.org/177080/early-edition-december-8-2026/"
+        },
+        {
+          "title": "UN Security Council condemns attacks on medical facilities; US and Russia abstain",
+          "summary": "The Council adopted a resolution condemning attacks on hospitals and medical workers, with 13 votes in favour and the US and Russia abstaining.",
+          "source": "Just Security (AP)",
+          "date": "2026-12-08",
+          "url": "https://www.justsecurity.org/177080/early-edition-december-8-2026/"
         },
         {
           "title": "Ukraine: Kyiv and Moscow report diverging casualty trends",
@@ -193,13 +214,6 @@
           "source": "US News America (ISW, Le Monde)",
           "date": "2026-12-08",
           "url": "https://usnewsamerica.com/the-morning-briefing-tuesday-december-8-2026/"
-        },
-        {
-          "title": "Thailand's parliament opens no-confidence debate against PM and 17 ministers",
-          "summary": "Thai lawmakers began a no-confidence debate targeting the prime minister and 17 cabinet members on Dec 7; no vote outcome had been reported.",
-          "source": "Global Watch (The Straits Times)",
-          "date": "2026-12-07",
-          "url": "https://news.theater-strategy.org/en/headlines/2026-12-07"
         }
       ]
     },
