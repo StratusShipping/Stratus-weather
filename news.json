@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T12:49:45-06:00",
+  "updated": "2026-12-09T05:56:27-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
@@ -19,11 +19,11 @@
           "url": "https://theedgemalaysia.com/node/828559"
         },
         {
-          "title": "Vortexa: MR2 rates find a floor; TC14 back to $75/t by Nov 30",
-          "summary": "Vortexa data show TC14 Houston–Amsterdam fell more than 50% from its late-October peak before recovering about 35% to $75/t by Nov 30, while TC2 Rotterdam–New York steadied near $27/t. Ulsan–Singapore is down nearly 60% from mid-October. Argus put the US Gulf–NWE diesel arbitrage near $148/t against freight of about $65/t.",
-          "source": "Hellenic Shipping News (Vortexa, Argus)",
-          "date": "2026-12-04",
-          "url": "https://www.hellenicshippingnews.com/mr2-markets-are-finding-their-floor/"
+          "title": "Scorpio Tankers Q4 to date: LR2 spot $176,000/day, MR $58,000/day",
+          "summary": "In a Dec 2 update, Scorpio said its LR2 pool and spot vessels have earned about $176,000/day so far in Q4 with 71% of expected days fixed, MRs about $58,000/day (80% fixed) and Handymaxes about $51,000/day (71%). Its time-chartered-out LR2s earn $32,150/day and MRs $25,900/day.",
+          "source": "Scorpio Tankers (GlobeNewswire)",
+          "date": "2026-12-02",
+          "url": "https://www.globenewswire.com/news-release/2026/12/02/3413766/0/en/scorpio-tankers-inc-announces-updates-on-fourth-quarter-2026-tce-rates.html"
         },
         {
           "title": "Tufton extends MR Sven at $38,000/day, almost double its prior rate",
@@ -33,11 +33,18 @@
           "url": "https://indexbox.io/blog/tufton-secures-sharp-rate-uplift-across-tanker-and-bulker-fleet"
         },
         {
-          "title": "US Treasury removes eight Iran-linked tankers from sanctions list",
-          "summary": "The US Treasury took eight tankers linked to Iran off its sanctions list, according to Gulf News' live coverage on Dec 7–8. Reuters reporting cited the move among the factors weighing on oil prices on Monday.",
-          "source": "Gulf News; Reuters (via Longbridge)",
-          "date": "2026-12-08",
-          "url": "https://gulfnews.com/world/americas/middle-east-conflict-saudi-arabia-intercepts-missile-targeting-riyadh-as-us-officials-deny-imminent-iran-strike-plans-1.500774893"
+          "title": "Bessent: Iran sanctions and blockade enforcement to intensify",
+          "summary": "US Treasury Secretary Scott Bessent said measures against Iran-linked shipping are expected to tighten, and wrote on Dec 7 that Iran would lose all of its oil income by the end of December. The US blockade of Iran-linked tankers remains in place.",
+          "source": "Insurance Journal (Bloomberg); Times of Israel",
+          "date": "2026-12-09",
+          "url": "https://www.insurancejournal.com/news/international/2026/12/09/895103.htm"
+        },
+        {
+          "title": "Newbuilds: 25,900 dwt stainless chemical tanker SC Jadeite delivered; COSCO starts 50k MR",
+          "summary": "Wuchang Shipbuilding delivered SC Jadeite on Dec 4, the fourth of ten stainless-steel chemical tankers for Junzheng/SC Shipping (22 tanks, 29,500 cbm, over 20 grades segregated). COSCO Shipping Heavy Industry Dalian began building a 50,000 dwt MR for COSCO Shipping Energy on Dec 3, and Turkey's Gisan launched the 6,043 dwt IMO II tanker Letia on Dec 5.",
+          "source": "Baird Maritime",
+          "date": "2026-12-09",
+          "url": "https://www.bairdmaritime.com/shipping/tankers/tanker-news-roundup-december-9-uk-dual-fuel-newbuild-turkish-chemical-carrier-launch-and-more"
         },
         {
           "title": "China's November crude imports 12.24m b/d; product exports 5.76m t",
@@ -45,13 +52,6 @@
           "source": "Cornerstone Futures (China customs data)",
           "date": "2026-12-08",
           "url": "https://www.cornerstonefuturesllc.com/post/morning-highlights-brent-back-above-90-after-asian-dip-as-china-s-crude-imports-top-prewar-levels"
-        },
-        {
-          "title": "Middle East crude exports fell 16% in November to 15.94m b/d, Kpler data show",
-          "summary": "Kpler figures put November Middle East crude exports at 15.94m b/d against 19.05m b/d in October. Bypass pipelines in Saudi Arabia and the UAE can carry at most 8.8m b/d around Hormuz. Iranian claims of further mine strikes on tankers are not independently verified.",
-          "source": "Petroleum Economist",
-          "date": "2026-12-07",
-          "url": "https://www.petroleum-economist.com/magazine/2026/december-2026january-2027/digital-exclusives/the-stories-that-matter-7-december-2026/"
         }
       ]
     },
@@ -59,46 +59,39 @@
       "name": "Shipping, Ports & Security",
       "items": [
         {
-          "title": "Qatari LNG carrier hit near Khasab; fire not contained, crew safe",
-          "summary": "A Nakilat-owned Qatari LNG carrier was struck by an unknown projectile late on Dec 7 about 17 km northeast of Khasab, Oman; UKMTO said the crew was safe but the fire was not yet contained, and Qatar called it a serious escalation. Kpler data show Ras Laffan loading about two cargoes a day in December, roughly two-thirds of pre-conflict levels. A crude tanker was also struck in the strait hours earlier.",
-          "source": "gCaptain (Bloomberg, UKMTO, Kpler)",
-          "date": "2026-12-08",
-          "url": "https://gcaptain.com/qatari-lng-tanker-attack-threatens-recovery-in-exports/"
+          "title": "JMIC raises Gulf of Oman threat level to 'substantial'; Fujairah anchorage thins",
+          "summary": "The Joint Maritime Information Center counted six vessels attacked in the Gulf of Oman over two weeks and raised its threat level from 'moderate'. Ships anchored off Fujairah fell by more than 40 between Dec 3 and Dec 6, leaving about 120, and at least two ships bound there turned back toward India.",
+          "source": "Insurance Journal (Bloomberg)",
+          "date": "2026-12-09",
+          "url": "https://www.insurancejournal.com/news/international/2026/12/09/895103.htm"
         },
         {
-          "title": "LR1 Nave Andromeda attacked off Fujairah; one seafarer killed",
-          "summary": "The 75,000 dwt LR1 product tanker Nave Andromeda (Navios Maritime Partners) was attacked off Fujairah on Dec 5; one Filipino crew member died and two were injured, with no critical damage or pollution reported. The fire on the Indian tanker Desh Viraat was put out and all 33 crew are safe. JMIC counted five tanker attacks Dec 4–6 and kept its threat level at severe.",
-          "source": "Cyprus Mail (TradeWinds, JMIC)",
+          "title": "Gulf energy flows: November oil shipments eased; Qatar LNG near two-thirds of pre-war",
+          "summary": "Bloomberg reports Gulf oil shipments slipped in November but remain well above early-war levels, helped by routes that avoid Hormuz. Kpler data put Qatar's early-December LNG loadings at about two-thirds of pre-war levels; CENTCOM said it struck a VLGC that ignored directions while breaching the blockade.",
+          "source": "gCaptain (Bloomberg, Kpler, CENTCOM)",
           "date": "2026-12-08",
-          "url": "https://cyprus-mail.com/2026/12/08/deadly-tanker-attack-raises-fresh-alarm-for-shipping-as-gulf-incidents-reach-154"
+          "url": "https://gcaptain.com/261812-2/"
         },
         {
-          "title": "IMO: 154 incidents and 26 seafarer deaths in the region since Feb 28",
-          "summary": "IMO figures updated Dec 7 show 154 maritime incidents and 26 seafarer fatalities in the Gulf, Hormuz and Gulf of Oman since the conflict began, up from 148 on Dec 1. EIA estimates Hormuz oil flows at 9.1m b/d in Q3 2026 against 21.6m b/d in Q4 2025. Marisks, cited by Bloomberg, said the Fujairah anchorage can no longer be treated as reliably safe.",
-          "source": "Cyprus Mail (IMO, EIA, Bloomberg)",
-          "date": "2026-12-08",
-          "url": "https://cyprus-mail.com/2026/12/08/deadly-tanker-attack-raises-fresh-alarm-for-shipping-as-gulf-incidents-reach-154"
+          "title": "Container lines: Clarksons sees fleet growth of 9.6% in 2027 vs ~3% demand",
+          "summary": "After a profitable 2026 (Hapag-Lloyd Q3 net income up more than sixfold, Maersk profit tripled), Clarksons expects the container fleet to grow 9.6% next year, against 3.2% demand growth in a Bloomberg survey. The SCFI is up 119% since January but below its October peak; more than 300 boxships have returned to Red Sea routings.",
+          "source": "gCaptain (Bloomberg)",
+          "date": "2026-12-09",
+          "url": "https://gcaptain.com/container-shipping-windfall-year-set-to-give-way-to-vessel-glut/"
         },
         {
-          "title": "CENTCOM: US aircraft disabled tanker Fogas; blockade tally 166 redirected, 7 disabled",
-          "summary": "CENTCOM said a US aircraft disabled the Angola-flagged tanker Fogas on Sunday Dec 6, bringing its blockade count since July to 166 vessels redirected and seven disabled. The Sinokor-managed VLCC Tonga Prosperity was reportedly struck, possibly by a drone, with no damage reported.",
-          "source": "Cornerstone Futures (CENTCOM, Reuters)",
-          "date": "2026-12-08",
-          "url": "https://www.cornerstonefuturesllc.com/post/morning-highlights-brent-back-above-90-after-asian-dip-as-china-s-crude-imports-top-prewar-levels"
+          "title": "Maersk/Hapag-Lloyd Gemini: AE2 back via Suez from Dec 4, AE3 from Dec 20",
+          "summary": "The partners are moving three more Asia–Europe loops back to the Suez Canal: AE2 from Dec 4, AE3 from Dec 20 and AE1 from Jan 14, 2027. Several other Gemini services were rerouted via Suez from September.",
+          "source": "gCaptain",
+          "date": "2026-11-16",
+          "url": "https://gcaptain.com/maersk-hapag-lloyd-expand-suez-canal-return-with-three-more-gemini-services/"
         },
         {
-          "title": "Iran claims more mine strikes in Hormuz; not independently verified",
-          "summary": "The IRGC said three oil tankers hit naval mines while using a southern passage of the strait, and Iran's navy said one tanker caught fire. Reuters said it could not independently verify earlier Iranian claims of four tankers striking mines.",
-          "source": "Gulf News; Cyprus Mail",
-          "date": "2026-12-08",
-          "url": "https://gulfnews.com/world/americas/middle-east-conflict-saudi-arabia-intercepts-missile-targeting-riyadh-as-us-officials-deny-imminent-iran-strike-plans-1.500774893"
-        },
-        {
-          "title": "Port Houston: foreign tonnage up 15% year to date; 32% of US crude exports",
-          "summary": "Port Houston reported foreign tonnage of 200.2m tons through September, up 15%, with exports up 20%; Houston handled 32% of US crude exports in that period. Deep-draft transits rose 12% in October and container volume reached a record October total of 415,326 TEU.",
-          "source": "IndexBox (Port Houston)",
-          "date": "2026-11-24",
-          "url": "https://www.indexbox.io/blog/houston-ship-channel-trade-activity-grows-through-late-2026/"
+          "title": "Yamal LNG delivers its 200th 2026 cargo to the EU ahead of import ban",
+          "summary": "The Arc7 carrier Boris Davydov discharged at Montoir-de-Bretagne on Dec 8, about three weeks earlier than the 200th cargo in 2025. EU imports from Yamal reached 14.18 Mt in 195 cargoes Jan–Nov (+6.3%), with 10–12 more cargoes expected before Jan 1.",
+          "source": "gCaptain",
+          "date": "2026-12-09",
+          "url": "https://gcaptain.com/yamal-lng-delivers-200th-cargo-to-eu-as-import-ban-approaches/"
         },
         {
           "title": "Lower Mississippi at New Orleans: salvage safety zone stays in place through Dec 11",
@@ -113,53 +106,53 @@
       "name": "Markets",
       "items": [
         {
-          "title": "Stocks (Mon Dec 7 close): S&P 500 7,222.54 (−74.53, −1.0%), Dow 50,420.61 (−340.18, −0.7%), Nasdaq 23,826.04 (−360.74, −1.5%)",
-          "summary": "Technology and chip stocks led the decline as investors cut risk ahead of Wednesday's Fed decision; the PHLX Semiconductor Index fell 3.96% after a 6.40% drop on Friday. Treasury yields were little changed. Closing levels as reported from AP data. Tuesday intraday (not a close): at 11:42 am ET the Dow was 50,404.81 (−0.03%), S&P 500 7,217.23 (−0.07%) and Nasdaq 23,851.29 (+0.11%), with Microsoft, Amazon and Meta higher and Nvidia lower, per Reuters.",
-          "source": "The Library (AP closing data); 24/7 Wall St.",
-          "date": "2026-12-07",
-          "url": "https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-falls-1-5-as-tesla-and-chipmakers-slide-ahead-of-the-fed-dec-7-2026/"
-        },
-        {
-          "title": "Oil Dec 7 settles: Brent $89.89 (−1.9%), WTI $81.59 (−1.9%); mixed Tuesday trade",
-          "summary": "Crude fell for a third session Monday on IEA expectations of a surplus this quarter, Aramco's January price cuts for Asia and US sanctions delistings, outweighing the Gulf tanker attacks. Tuesday trade has been two-way: Brent was $89.34 early, then $90.72 (+0.9%) and WTI $82.48 at 6:45 am ET. US SPR stocks fell about 3.4m bbl to 267.1m bbl, the lowest since records began in 1982.",
-          "source": "Cornerstone Futures; Eurasia Business News (Reuters, DOE)",
+          "title": "Stocks (Tue Dec 8 close): S&P 500 7,257.08 (+34.54, +0.48%), Dow 50,738.80 (+318.19, +0.63%), Nasdaq 24,026.11 (+200.07, +0.84%)",
+          "summary": "Software and cybersecurity shares led a rebound ahead of the Fed decision, and the Dow ended a three-day losing run. The Russell 2000 slipped 0.32% to 2,716.49 and the VIX fell to about 21.8. Figures are Tuesday's closes; Wednesday's session has not opened.",
+          "source": "CEO Economy; Vista Partners",
           "date": "2026-12-08",
-          "url": "https://www.cornerstonefuturesllc.com/post/morning-highlights-brent-back-above-90-after-asian-dip-as-china-s-crude-imports-top-prewar-levels"
+          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-08"
         },
         {
-          "title": "FOMC decision Wednesday: ~95% odds of a 25 bp hike; 10-year at 5.02%",
-          "summary": "The two-day FOMC meeting began Tuesday Dec 8 with the decision, new projections and dot plot on Wednesday Dec 9; CME FedWatch showed about 95% odds of a 25 bp hike to 4.00–4.25%. Treasury yields were higher Tuesday: 2-year 4.82%, 10-year 5.02%, 30-year 5.38%. No major US data were scheduled Tuesday.",
-          "source": "Eurasia Business News; US News America (CME FedWatch)",
+          "title": "Oil Dec 8 settles: Brent $90.75 (+$0.86, +0.96%), WTI $82.29 (+$0.70, +0.86%)",
+          "summary": "Crude ended a three-session decline as Gulf shipping risks persisted. Brent (February) remains about 24% below its October peak.",
+          "source": "Eurasia Business News",
           "date": "2026-12-08",
-          "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-futures-rise-before-the-fed-meeting-after-two-tech-sell-offs/"
+          "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-u-s-stocks-edge-higher-before-the-fed-as-teslas-slide-deepens-oil-price-at-82/"
         },
         {
-          "title": "Dollar eases: DXY 104.67 (−0.26%), EUR/USD 1.0867, USD/JPY 160.3",
-          "summary": "The dollar index slipped 0.26% on Dec 7. The euro rose 0.38% to $1.0867 after touching a 20-month low below $1.08, and the dollar eased 0.24% to ¥160.3.",
-          "source": "nk_advisory market overview",
-          "date": "2026-12-07",
-          "url": "https://note.com/nk_advisory/n/ne75096d36fd7?hl=en"
+          "title": "Fed decision due Wednesday: ~95% odds of a 25 bp hike to 4.00–4.25%; 10-year 5.01%",
+          "summary": "Fed funds futures price about a 95% chance of a quarter-point increase from 3.75–4.00%; the statement, projections and press conference are due Wednesday afternoon. At Tuesday's close the 10-year Treasury yield was 5.01% (unchanged) and the 2-year 4.83% (+4 bp); other sources show the 10-year at 5.00–5.03%.",
+          "source": "Vista Partners; CEO Economy",
+          "date": "2026-12-08",
+          "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
         },
         {
-          "title": "US natural gas: January Henry Hub about $3.48/MMBtu Monday, down roughly 3%",
-          "summary": "Front-month gas closed near $3.477 on Dec 7 after settling at $3.584 on Dec 4. Reuters reporting pointed to near-record Lower 48 output of about 115.7 Bcf/d in December, storage above the five-year average and mostly mild forecasts through Dec 19; LNG feedgas is averaging about 19.8 Bcf/d. The next EIA storage report is Dec 10.",
-          "source": "nk_advisory; Pipeline & Gas Journal (Reuters)",
-          "date": "2026-12-07",
-          "url": "https://www.pgjonline.com/news/2026/december/2-us-natural-gas-futures-slide-on-near-record-output-mild-weather-and-ample-storage"
+          "title": "US data: Q3 productivity +4.9%, small-business optimism 95.2, October trade deficit $120.3bn",
+          "summary": "Revised Q3 nonfarm productivity rose 4.9% (first estimate 3.6%) while unit labor costs fell 2%. The NFIB index fell to 95.2 in November, a two-year low, and the October trade gap widened to $120.3bn from $104.5bn.",
+          "source": "Vista Partners; Eurasia Business News",
+          "date": "2026-12-08",
+          "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-u-s-stocks-edge-higher-before-the-fed-as-teslas-slide-deepens-oil-price-at-82/"
         },
         {
-          "title": "Tesla −10.4% as SpaceX combination talks end; Nvidia −5.7% on delayed filing",
-          "summary": "Tesla closed at $368.12 after both companies' special committees failed to agree terms, including valuation. Nvidia fell to $130.87 after delaying its quarterly filing ahead of a Wednesday deadline; Micron fell 6.7%. Coinbase rose 7.9% as bitcoin rebounded.",
-          "source": "The Library (AP, Reuters)",
-          "date": "2026-12-07",
-          "url": "https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-falls-1-5-as-tesla-and-chipmakers-slide-ahead-of-the-fed-dec-7-2026/"
+          "title": "Movers Dec 8: IBM +6.8%, Cisco +5.8%, Microsoft +4.0%; Tesla −0.9% after Monday's drop",
+          "summary": "SailPoint rose about 11% after raising its outlook and Okta about 10%; AMD fell 2.3% and Micron 1.9%. Nvidia slipped 0.9% ahead of Wednesday's deadline to file its delayed quarterly report; Tesla closed near $364.70 after falling about 10% Monday when SpaceX merger talks ended.",
+          "source": "CEO Economy; Vista Partners",
+          "date": "2026-12-08",
+          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-08"
         },
         {
-          "title": "Europe and Asia Monday: FTSE +0.3%, DAX +0.2%, CAC +0.5%; Hang Seng +0.5%, Shanghai −0.6%",
-          "summary": "European indices were modestly higher at 11:35 am ET on Dec 7 (intraday, not closing figures). In Asia, the Hang Seng closed up 0.46% and the Shanghai Composite down 0.59%.",
-          "source": "24/7 Wall St.",
+          "title": "FX before the Fed: EUR/USD around 1.082, USD/JPY around 160.9",
+          "summary": "Saxo's pre-meeting note put EUR/USD near 1.0821, just above the year's low of 1.0790, and USD/JPY near 160.91, after the dollar's strongest month since March. It also notes November payrolls fell by 6,000 with unemployment at 4%.",
+          "source": "Saxo",
           "date": "2026-12-07",
-          "url": "https://247wallst.com/cards/tech-took-the-heaviest-hit-with-the-nasdaq-down-1-5-as-inv-gspc-market-bell-01m9953t4t2whw907z2px14nmr"
+          "url": "https://www.home.saxo/en-sg/content/articles/forex/fed-fx-playbook-07122026"
+        },
+        {
+          "title": "Abroad: RBA holds at 4.85%; German industrial output −2.8% in October",
+          "summary": "Australia's central bank left its cash rate unchanged at 4.85% on Tuesday. German industrial production fell 2.8% in October, with autos down 12.3%.",
+          "source": "Vista Partners",
+          "date": "2026-12-08",
+          "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
         }
       ]
     },
@@ -167,53 +160,53 @@
       "name": "World",
       "items": [
         {
-          "title": "US funding runs out Friday Dec 11; no deal confirmed",
-          "summary": "Federal funding expires at the end of Friday, and a partial shutdown would begin at 12:01 am ET Saturday Dec 12 without a new bill. As of Monday no agreement was confirmed; President Trump said a lapse would force troop moves and a halt to Ukraine aid.",
-          "source": "US News America",
+          "title": "Shutdown deadline: House votes Wednesday on stopgap to March 19",
+          "summary": "Speaker Mike Johnson scheduled a Dec 9 vote on a bill extending most federal funding to March 19, 2027; it still needs Senate passage, where 60 votes are required and a first procedural vote was postponed on Dec 7. Funding lapses at 12:01 a.m. Saturday, Dec 12. President Trump has said a shutdown would force US troop moves from Asia, Europe and Africa.",
+          "source": "Political.org; N Globe News",
           "date": "2026-12-08",
-          "url": "https://usnewsamerica.com/the-morning-briefing-tuesday-december-8-2026/"
+          "url": "https://political.org/2026/12/08/house-to-vote-wednesday-on-stopgap-bill-extending-government-funding-to-march-19-as-friday-shutdown-deadline-nears/"
         },
         {
-          "title": "Iran: Washington steps up pressure; Tehran says nuclear talks not authorised",
-          "summary": "President Trump said Iran was near the end of the road, and Treasury Secretary Bessent said Iran would lose all oil income by month-end. Iran's nuclear chief said the Supreme Leader has not authorised nuclear talks, Iran stayed away from a UN Security Council meeting on its programme, and the IAEA said it could not verify Iranian compliance for the latest period.",
-          "source": "US News America; Gulf News",
+          "title": "Iran: government offices close Wednesday amid gas shortages; CNN reports US debate over war aims",
+          "summary": "AP reports Iran is closing government offices on Wednesday because of flu and gas shortages, with gas cuts possible in 11 of 30 provinces. CNN, citing five US officials, reports CENTCOM is working on how to define victory in the conflict that began in February; President Trump says the US has already won.",
+          "source": "Times of Israel (AP, CNN)",
           "date": "2026-12-08",
-          "url": "https://usnewsamerica.com/the-morning-briefing-tuesday-december-8-2026/"
+          "url": "https://www.timesofisrael.com/liveblog-december-08-2026/"
         },
         {
-          "title": "Saudi coalition intercepts Houthi missile aimed at Riyadh",
-          "summary": "The Saudi-led coalition said it intercepted a Houthi ballistic missile fired at Riyadh on Monday night, following Sunday's Houthi strikes on a Riyadh tower and a power plant. Houthi authorities reported civilian deaths from strikes in Yemen they blamed on Saudi Arabia; their figures conflict and are unverified. IndiGo suspended Riyadh and Dammam flights until Dec 31.",
-          "source": "Gulf News",
-          "date": "2026-12-08",
-          "url": "https://gulfnews.com/world/americas/middle-east-conflict-saudi-arabia-intercepts-missile-targeting-riyadh-as-us-officials-deny-imminent-iran-strike-plans-1.500774893"
-        },
-        {
-          "title": "US says jet lost near Hormuz was likely hit by another US aircraft; pilot rescued",
-          "summary": "A preliminary US assessment found the fighter jet lost on Friday was mistakenly targeted by another US aircraft; the pilot was recovered. Vice President Vance said the threat to US forces near Hormuz did not justify major combat operations, and US officials denied reports of an imminent joint strike with Israel.",
-          "source": "Gulf News (Axios)",
-          "date": "2026-12-08",
-          "url": "https://gulfnews.com/world/americas/middle-east-conflict-saudi-arabia-intercepts-missile-targeting-riyadh-as-us-officials-deny-imminent-iran-strike-plans-1.500774893"
-        },
-        {
-          "title": "China and Russia agree to deepen strategic coordination; Lavrov and Araghchi talk",
-          "summary": "Foreign Minister Wang Yi met Russian Security Council Secretary Sergei Shoigu in Beijing and agreed to deepen strategic coordination. Separately, Russia's Lavrov and Iran's Araghchi spoke by phone, with Moscow restating support for diplomacy.",
-          "source": "Just Security (Reuters); Gulf News",
+          "title": "Reuters: Chinese engineers helped equip a sanctioned Iranian aero-engine plant",
+          "summary": "Reuters reports five Chinese specialists traveled to Iran to install machinery at a factory run by US-sanctioned firm TEM. China's foreign ministry said it was unaware of the matter.",
+          "source": "Just Security (Reuters)",
           "date": "2026-12-08",
           "url": "https://www.justsecurity.org/177080/early-edition-december-8-2026/"
         },
         {
-          "title": "UN Security Council condemns attacks on medical facilities; US and Russia abstain",
-          "summary": "The Council adopted a resolution condemning attacks on hospitals and medical workers, with 13 votes in favour and the US and Russia abstaining.",
-          "source": "Just Security (AP)",
+          "title": "Germany: AfD's Ulrich Siegmund elected premier of Saxony-Anhalt",
+          "summary": "The state parliament elected Siegmund in the second round with 44 votes on Dec 8, making it the first German state government led by the far-right AfD. Chancellor Merz said German liberal democracy remains strong.",
+          "source": "Times of Israel (AFP, AP, Reuters)",
+          "date": "2026-12-08",
+          "url": "https://www.timesofisrael.com/liveblog-december-08-2026/"
+        },
+        {
+          "title": "Ukraine: European allies set peace-talk framework with sanctions 'snapback'",
+          "summary": "Politico, citing four European officials, reports allies agreed a framework to ease Russia sanctions gradually in return for compliance with a deal, with automatic reinstatement for violations. Russia has not agreed to the format and no date is set; Zelenskyy met Finland's President Stubb on Dec 8.",
+          "source": "Kyiv Independent (Politico); Just Security (Reuters)",
+          "date": "2026-12-07",
+          "url": "https://kyivindependent.com/europe-outlines-framework-for-russia-peace-talks-develops-sanctions-snapback-mechanism-politico-reports/"
+        },
+        {
+          "title": "Pentagon draft memo links Ukraine aid and Europe troop levels to budget deal",
+          "summary": "Politico and Axios report a draft memo from Defense Secretary Hegseth warns of ending Ukraine aid and withdrawing troops from Europe if no budget agreement is reached. The memo is a draft and no decision has been announced.",
+          "source": "Just Security (Politico, Axios)",
           "date": "2026-12-08",
           "url": "https://www.justsecurity.org/177080/early-edition-december-8-2026/"
         },
         {
-          "title": "Ukraine: Kyiv and Moscow report diverging casualty trends",
-          "summary": "Ukraine's commander-in-chief said on Dec 6 that Ukrainian casualties are down 25% since July, while ISW's Dec 7 assessment cited Ukrainian General Staff data showing Russian losses up 38%; neither figure is independently verified. A Russian strike on Kyiv on Dec 2 killed at least nine people.",
-          "source": "US News America (ISW, Le Monde)",
+          "title": "WHO calls DRC Ebola outbreak 'unprecedented'; over 6,000 deaths",
+          "summary": "More than 12,000 people have been infected and more than 6,000 have died, with no approved treatment or vaccine for this strain. Two men carrying response supplies were killed in an armed attack.",
+          "source": "Havana Times (Democracy Now)",
           "date": "2026-12-08",
-          "url": "https://usnewsamerica.com/the-morning-briefing-tuesday-december-8-2026/"
+          "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-8-2026/"
         }
       ]
     },
@@ -235,18 +228,25 @@
           "url": "https://www.thescore.com/nfl/event/140765"
         },
         {
-          "title": "Week 14: Texans at Commanders and Broncos at Jets, both Sun Dec 13 at 12:00 pm CT",
-          "summary": "Houston visits Washington, then hosts Jacksonville on Dec 20. Denver plays the Jets (4–8) at MetLife Stadium on CBS.",
-          "source": "FantasyData / FOX Sports",
-          "date": "2026-12-07",
-          "url": "https://fantasydata.com/nfl/houston-texans-schedule"
+          "title": "Week 14: Texans (5–7) at Commanders (5–6–1), Sun Dec 13, 12:00 pm CT on CBS",
+          "summary": "Houston plays at Northwest Stadium in Landover, Md., then hosts Jacksonville on Dec 20. Injury reports for the game have not been finalized; sources conflict, so no status is listed here.",
+          "source": "NFL.com; FantasyData",
+          "date": "2026-12-09",
+          "url": "https://www.nfl.com/games/texans-at-commanders-2026-reg-14?tab=overview"
         },
         {
-          "title": "Next Gen ATP Finals start Wednesday in Reggio Calabria",
-          "summary": "The 20-and-under event runs Dec 9–13 indoors at Reggio Calabria, Italy, with Landaluce, Kouame, Sakamoto, Cina, Blanch, Kumstat, Schwaerzler and Basile in two round-robin groups (draw made Dec 7). The final is Sunday Dec 13 at 8 pm local (1 pm CT); the champion can earn up to $540,000.",
+          "title": "Week 14: Broncos (9–3) at Jets (4–8), Sun Dec 13, 12:00 pm CT on CBS",
+          "summary": "Denver, first in the AFC West, visits MetLife Stadium in East Rutherford, N.J.",
+          "source": "FOX Sports; FantasyData",
+          "date": "2026-12-07",
+          "url": "https://www.foxsports.com/nfl/week-14-denver-broncos-vs-new-york-jets-dec-13-2026-game-boxscore-11315"
+        },
+        {
+          "title": "Next Gen ATP Finals open today in Reggio Calabria",
+          "summary": "Wednesday's round-robin matches: Kouame vs Basile and Sakamoto vs Kumstat from 14:00 local (7:00 am CT), then Cina vs Blanch and top seed Landaluce vs Schwaerzler not before 19:30 (12:30 pm CT). The event runs through the final on Sunday, Dec 13.",
           "source": "ATP Tour",
-          "date": "2026-12-02",
-          "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-history-draw-schedule"
+          "date": "2026-12-09",
+          "url": "https://www.atptour.com/en/scores/current/reggio-calabria/7696/daily-schedule"
         }
       ]
     }
