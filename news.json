@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T06:05:00-06:00",
+  "updated": "2026-12-10T12:53:00-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
@@ -40,18 +40,18 @@
           "url": "https://www.justsecurity.org/177705/early-edition-december-9-2026/"
         },
         {
+          "title": "STS activity shifts from Fujairah toward Oman as Gulf of Oman risk rises",
+          "summary": "Tracking data show the 14-day average of large tanker pairs doing ship-to-ship transfers off Fujairah and Khor Fakkan fell to 5.3 on Tuesday from about 5.7 on Saturday, while pairs off Shinas rose to 1.7 from 1.3 and Sohar held at 7.3. At least three ships have been hit near Fujairah since Dec 4, and the JMIC raised the Gulf of Oman threat level to 'substantial'.",
+          "source": "gCaptain (Bloomberg)",
+          "date": "2026-12-10",
+          "url": "https://gcaptain.com/oil-tanker-shuttling-shifts-toward-oman-as-fujairah-risks-mount/"
+        },
+        {
           "title": "Sweden lifts detention of sanctioned tanker Jin Hui after seven months",
           "summary": "The 182 m tanker, under EU and UK sanctions and suspected of shadow-fleet trading, had been held off Trelleborg since May 3. After it re-flagged from a claimed Syrian registry to Cameroon and the registration was confirmed, the Swedish Transport Agency lifted the operating ban; no destination was given.",
           "source": "gCaptain",
           "date": "2026-12-09",
           "url": "https://gcaptain.com/sweden-releases-suspected-shadow-fleet-tanker-after-seven-month-detention/"
-        },
-        {
-          "title": "Newbuilding: COSCO starts 50,000 dwt MR product tanker at Dalian",
-          "summary": "COSCO Shipping Heavy Industry began construction of a 50,000 dwt MR product tanker at Dalian on Dec 3 and laid the keel of a sister ship the same day.",
-          "source": "Baird Maritime",
-          "date": "2026-12-09",
-          "url": "https://www.bairdmaritime.com/shipping/tankers/tanker-news-roundup-december-9-uk-dual-fuel-newbuild-turkish-chemical-carrier-launch-and-more"
         }
       ]
     },
@@ -73,11 +73,18 @@
           "url": "https://straits.live/briefs/2026-12-09"
         },
         {
-          "title": "Fujairah anchorage thins by 40+ ships as Gulf of Oman attacks continue",
-          "summary": "JMIC counts six vessels attacked in the Gulf of Oman over two weeks and has raised its threat level there to 'substantial'. Ships anchored off Fujairah fell by more than 40 between Dec 3 and Dec 6, leaving about 120, and CENTCOM said it struck a VLGC that repeatedly ignored directions while breaching the US blockade.",
+          "title": "Tankers bound for Fujairah and Sohar STS hubs idle in Gulf of Oman and Arabian Sea",
+          "summary": "At least six vessels headed for the Fujairah and Sohar transfer hubs, with arrivals due Dec 5–15, are waiting offshore, and one tanker for Oman's Mina Al-Fahal is also holding. The Fujairah anchorage fell by more than 40 ships between Dec 3 and 6 but still holds about 120 tankers, per the Joint Maritime Information Center; two Japanese VLCCs reversed course.",
+          "source": "gCaptain (Bloomberg)",
+          "date": "2026-12-10",
+          "url": "https://gcaptain.com/more-oil-tankers-appear-reluctant-to-pick-up-cargoes-near-hormuz/"
+        },
+        {
+          "title": "Qatari LNG carrier struck near Khasab; crew safe",
+          "summary": "A LNG carrier owned by Qatar Gas Transport Company was hit late on Dec 7 about 17 km northeast of Khasab and caught fire; UKMTO reported the crew safe. Per Kpler, Ras Laffan had been loading about two cargoes a day this month, roughly two-thirds of pre-conflict levels and the highest since the war began.",
           "source": "gCaptain (Bloomberg)",
           "date": "2026-12-08",
-          "url": "https://gcaptain.com/261812-2/"
+          "url": "https://gcaptain.com/qatari-lng-tanker-attack-threatens-recovery-in-exports/"
         },
         {
           "title": "Black Sea: general cargo ship Shelekhov aground off Kabardinka near Novorossiysk",
@@ -85,13 +92,6 @@
           "source": "Baird Maritime",
           "date": "2026-12-10",
           "url": "https://www.bairdmaritime.com/security/incidents/accidents/shelekhov-black-sea-grounding"
-        },
-        {
-          "title": "Port Houston: October containers 415,326 TEU (+14%); foreign tonnage up 15% YTD",
-          "summary": "Port Houston figures summarized by IndexBox show foreign tonnage of 200.2 million tons through September (+15%), deep-draft transits up 12% y/y in October, and Houston handling 32% of US crude exports through September. Public terminals handled a record 3.76 million TEU in the first ten months (+4%).",
-          "source": "IndexBox (Port Houston data)",
-          "date": "2026-11-24",
-          "url": "https://www.indexbox.io/blog/houston-ship-channel-trade-activity-grows-through-late-2026/"
         },
         {
           "title": "Lower Mississippi at New Orleans: salvage safety zone stays in place through Dec 11",
@@ -120,6 +120,20 @@
           "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211912648.html"
         },
         {
+          "title": "Midday Thu Dec 10 (intraday, not a close): Dow −1,058 (−2.09%) to 49,676.97; S&P 500 −1.64% to 7,138.88",
+          "summary": "As of about noon ET, per Reuters figures reported by Wisevoter, the Nasdaq was down 1.53% at 23,694.61 and the VIX up 13.6% at 23.55, with tech and industrials leading declines after the Fed's hike and doubts over AI data-center financing; Nvidia was −4.3% and Broadcom +3.3%. November CPI, released this morning, showed 3.7% year-on-year, in line with forecasts (Forex Fundamentals calendar); Wisevoter reports −0.1% m/m and core 2.9% y/y.",
+          "source": "Wisevoter (Reuters); Forex Fundamentals",
+          "date": "2026-12-10",
+          "url": "https://wisevoter.com/world/us/2026/12/10/dow-falls-1058-points-fed-ai-financing"
+        },
+        {
+          "title": "Jobless claims rise 12,000 to 193,000; November payrolls −6,000",
+          "summary": "Initial claims for the week ended Dec 5 rose to a seasonally adjusted 193,000 versus a Reuters poll of 191,000, while continuing claims fell 51,000 to 1.661 million. Reuters notes November nonfarm payrolls fell by 6,000 and median unemployment duration rose to 12.2 weeks from 11.9.",
+          "source": "Yahoo Finance (Reuters)",
+          "date": "2026-12-10",
+          "url": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-increase-134318633.html"
+        },
+        {
           "title": "Fed raises rates 25 bp to 4.00–4.25% in unanimous 12–0 vote",
           "summary": "It is the second increase this year after September. Officials' projections point to further tightening in 2027, which the Yahoo live blog describes as two to three more hikes; Chair Kevin Warsh said he expects changes to Fed communications in 2027. President Trump publicly criticized the decision.",
           "source": "Yahoo Finance live updates",
@@ -141,13 +155,6 @@
           "url": "https://eurasiabusinessnews.com/2026/12/09/stock-market-today-december-9-2026-fed-raises-rates-to-4-00-4-25-and-stocks-slip-as-warsh-speaks/"
         },
         {
-          "title": "Adobe Q4 beats estimates but FY27 revenue guide of $27.9–28.1bn trails $29bn forecast",
-          "summary": "Q4 revenue was $6.87bn (+11%) and adjusted EPS $6.38, both slightly above estimates. FY27 EPS guidance of $28.00–28.20 was above consensus; the shares closed down 5.66% and fell more than 6.5% after hours.",
-          "source": "Yahoo Finance (Investing.com)",
-          "date": "2026-12-09",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-shares-fall-q4-beat-214330708.html"
-        },
-        {
           "title": "Broadcom: fiscal Q4 AI semiconductor revenue $22.3bn, up 245% y/y",
           "summary": "Broadcom reported after the close on Dec 9; AI chip revenue came in above its own forecast. Total revenue and guidance were not visible in the source read for this update.",
           "source": "Coinotag",
@@ -160,11 +167,18 @@
       "name": "World",
       "items": [
         {
-          "title": "Shutdown: House passes stopgap 344–74 to March 19; Senate stalled before Friday midnight deadline",
-          "summary": "The bill funds most agencies through March 19, 2027, with full-year funding for the VA, military construction and the legislative branch. Senate Democrats blocked a GOP move to begin debate on a larger package, and talks continue over limits on offensive operations against Iran.",
-          "source": "Al Jazeera; Bloomberg via Yahoo",
-          "date": "2026-12-09",
-          "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms"
+          "title": "Shutdown: Thune moves to take up House stopgap; funding lapses Saturday without a deal",
+          "summary": "Senate Majority Leader John Thune said he will try to send the House-passed stopgap (approved 344–74 on Wednesday) to the president after his broader package was blocked in a Wednesday-night test vote. Without unanimous consent the final vote could slip to Saturday, meaning a brief lapse; President Trump told ABC he expects a shutdown to be avoided.",
+          "source": "ABC News",
+          "date": "2026-12-10",
+          "url": "https://abcnews.com/Politics/senate-majority-leader-john-thune-signals-government-shutdown/story?id=138817147"
+        },
+        {
+          "title": "Israel: Knesset convenes Thursday for confidence vote on Eisenkot minority government",
+          "summary": "The session was set for 5:30 pm local (15:30 GMT) with about three hours of debate before the vote; Eisenkot is expected to win narrowly. The result had not been confirmed in the sources checked at the time of this update.",
+          "source": "Al Jazeera",
+          "date": "2026-12-10",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government"
         },
         {
           "title": "Houthi strike on Riyadh's Kingdom Tower wounds 13, third attack on a Riyadh building in a week",
@@ -174,18 +188,11 @@
           "url": "https://www.10things.news/p/10-things-global-news-9th-december-ba1"
         },
         {
-          "title": "Israel: Knesset repeals judicial appointments law; confidence vote on Eisenkot government Thursday",
-          "summary": "Lawmakers repealed the Netanyahu-era law on judicial appointments, ahead of a Thursday confidence vote on the proposed government led by Gadi Eisenkot.",
-          "source": "Newscura (Al Jazeera)",
-          "date": "2026-12-09",
-          "url": "https://newscura.com/global/timeline/2026-12-09"
-        },
-        {
-          "title": "Pakistan–Afghanistan: Kabul says it struck military sites in Balochistan (unverified)",
-          "summary": "Afghanistan's Defence Ministry claimed 24 Pakistani personnel were killed or wounded; the claim has not been independently confirmed. It followed Pakistani airstrikes after an attack on the Reko Diq mine that killed eight people, including three foreigners.",
-          "source": "10 Things (France 24, Reuters)",
-          "date": "2026-12-09",
-          "url": "https://www.10things.news/p/10-things-global-news-9th-december-ba1"
+          "title": "South Korea: National Assembly votes to impeach Supreme Court Chief Justice",
+          "summary": "Lawmakers voted by a large margin to impeach Chief Justice Jo Hee-de; the Constitutional Court will decide whether to remove him.",
+          "source": "Morning Star (world in brief)",
+          "date": "2026-12-10",
+          "url": "https://morningstaronline.co.uk/article/world-brief-77"
         },
         {
           "title": "Indonesia: at least 64 dead and 11,000 displaced in Papua unrest",
@@ -195,18 +202,18 @@
           "url": "https://www.10things.news/p/10-things-global-news-9th-december-ba1"
         },
         {
-          "title": "France plans eight more nuclear reactors by 2050",
-          "summary": "President Macron added eight reactors to the six already planned and asked EDF to assess a further wave by 2030. Estimated cost of the first six has risen 40% since 2022 to €72.8bn.",
-          "source": "10 Things (FT, Le Monde)",
-          "date": "2026-12-09",
-          "url": "https://www.10things.news/p/10-things-global-news-9th-december-ba1"
-        },
-        {
           "title": "North Korea launches at least two apparent ballistic missiles",
           "summary": "The launch was reported on Dec 9; further details such as range and landing area were not given in the summary read.",
           "source": "Newscura (Japan Times)",
           "date": "2026-12-09",
           "url": "https://newscura.com/global/timeline/2026-12-09"
+        },
+        {
+          "title": "Mozambique: militant attacks displace over 54,000 since late November",
+          "summary": "The UN humanitarian agency says more than 54,000 people have been displaced by attacks since late November, more than half of them children.",
+          "source": "Morning Star (world in brief)",
+          "date": "2026-12-10",
+          "url": "https://morningstaronline.co.uk/article/world-brief-77"
         }
       ]
     },
@@ -240,6 +247,13 @@
           "source": "ATP Tour",
           "date": "2026-12-09",
           "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-results"
+        },
+        {
+          "title": "Next Gen ATP Finals (Reggio Calabria) Thursday: Landaluce–Blanch and Cina–Schwaerzler in evening session",
+          "summary": "Thursday's order of play opens at 2 pm local (7 am CT) with Sakamoto vs Basile and Kouame vs Kumstat, followed from 7:30 pm (12:30 pm CT) by Cina vs Schwaerzler and top seed Landaluce vs Blanch. The 8-player, $2m event runs Dec 9–13.",
+          "source": "ATP Tour",
+          "date": "2026-12-10",
+          "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-schedule"
         }
       ]
     }
