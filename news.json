@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-09T12:51:11-06:00",
+  "updated": "2026-12-10T06:05:00-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
       "items": [
         {
-          "title": "Baltic LR indices: TC1 MEG–Japan WS1063 (TCE $312,188/day), LR1 TC5 WS1,008",
-          "summary": "In the Baltic Exchange weekly round-up to Dec 4, LR2 TC1 (75kt MEG–Japan) rose 10 points to WS1063 for a round-trip TCE of $312,188/day, and TC20 MEG–UKC was $18.82m lump sum ($292,518/day). LR1 TC5 MEG–Japan was WS1,008 ($209,825/day); MR TC17 MEG–East Africa slipped about 14 points to WS907 ($116,432/day).",
-          "source": "Baltic Exchange via The Edge Malaysia",
-          "date": "2026-12-04",
-          "url": "https://theedgemalaysia.com/node/828559"
+          "title": "MEG clean rates hold near record: LR2 TC1 WS1,066 ($312,956/day), LR1 TC5 WS1,009",
+          "summary": "ETI's week-49 report, priced as of Dec 4, puts LR2 TC1 (75kt AG–Japan) at WS1,065.63, a TCE of $312,956/day (+0.78%), and LR1 TC5 (55kt AG–Japan) at WS1,008.57 ($209,963/day, +1.36%). On the MRs, TC17 AG–East Africa was WS906.67 ($116,414/day) and TC12 Sikka–Japan WS382.81 ($39,934/day).",
+          "source": "ETI Tanker Market Weekly Outlook",
+          "date": "2026-12-09",
+          "url": "https://etint.substack.com/p/eti-tmwo-week-49-2026-delayed-report"
         },
         {
-          "title": "Atlantic MRs firm: TC14 USG–UKC WS408 ($59,158/day); USG–Caribbean $1.82m",
-          "summary": "MR TC14 (38kt US Gulf–UK Continent) gained 72 points to WS408, a TCE of $59,158/day (+$14,387). TC21 US Gulf–Caribbean rose to $1.82m lump sum from $1.11m ($82,337/day), TC2 ARA–USAC rose 26 points to WS179 ($11,668/day), and the MR Atlantic triangulation basket reached $68,483/day from $52,303.",
-          "source": "Baltic Exchange via The Edge Malaysia",
-          "date": "2026-12-04",
-          "url": "https://theedgemalaysia.com/node/828559"
+          "title": "Period and S&P: one-year MR assessed at $37,500/day; 2020-built MR2 Great Epsilon sold for $45.1m",
+          "summary": "ETI lists Seaways Warwick fixed on a 5-year MR charter at $24,000/day, Polar Bright taken for 3–5 months at $90,000/day and a 10-year Aramco charter for Sea Whale at $32,000/day. Its one-year assessments are $37,500/day for MRs and $79,250/day for Aframaxes; the 2020-built MR2 Great Epsilon sold at auction for $45.1m.",
+          "source": "ETI Tanker Market Weekly Outlook",
+          "date": "2026-12-09",
+          "url": "https://etint.substack.com/p/eti-tmwo-week-49-2026-delayed-report"
         },
         {
-          "title": "Scorpio Tankers Q4 to date: LR2 spot $176,000/day, MR $58,000/day",
-          "summary": "In a Dec 2 update, Scorpio said its LR2 pool and spot vessels have earned about $176,000/day so far in Q4 with 71% of expected days fixed, MRs about $58,000/day (80% fixed) and Handymaxes about $51,000/day (71%). Its time-chartered-out LR2s earn $32,150/day and MRs $25,900/day.",
-          "source": "Scorpio Tankers (GlobeNewswire)",
-          "date": "2026-12-02",
-          "url": "https://www.globenewswire.com/news-release/2026/12/02/3413766/0/en/scorpio-tankers-inc-announces-updates-on-fourth-quarter-2026-tce-rates.html"
+          "title": "d'Amico fixes two MR2s on period; 2027 now 44% covered at $25,549/day",
+          "summary": "d'Amico Tankers chartered out two MR2s, one for about 12 months and one for about two years, to two different counterparties; rates and names were not disclosed. Coverage for 2027 rises to 44% of vessel days at an average $25,549/day, with about 8% of 2028 covered at $25,393/day.",
+          "source": "Splash247",
+          "date": "2026-12-10",
+          "url": "https://splash247.com/damico-fixes-tanker-pair-on-bumper-rates/"
         },
         {
-          "title": "Tufton extends MR Sven at $38,000/day, almost double its prior rate",
-          "summary": "Tufton extended the 2010-built MR product tanker Sven by three to six months at $38,000/day from early next year, against $19,500/day previously. In September it fixed the MR Mia Grace for 12–14 months at $39,000/day. The company cited sanctions and disruption around Hormuz as reasons the tanker market is tight.",
-          "source": "IndexBox",
-          "date": "2026-12-08",
-          "url": "https://indexbox.io/blog/tufton-secures-sharp-rate-uplift-across-tanker-and-bulker-fleet"
+          "title": "VLCC earnings ease from peak: TD3C WS982 ($1.04m/day), TD2 WS1,014 ($1.10m/day)",
+          "summary": "In the same Dec 4 pricing, TD3C MEG–China slipped to WS981.88 with a TCE of $1,041,916/day (−5.4%) and TD2 MEG–Singapore stood at WS1,014.25 ($1,100,393/day, −3.5%). Aframax TD8 Kuwait–Singapore was WS1,050 and Suezmax TD20 WAF–UKC rose 4.5% to WS391.11.",
+          "source": "ETI Tanker Market Weekly Outlook",
+          "date": "2026-12-09",
+          "url": "https://etint.substack.com/p/eti-tmwo-week-49-2026-delayed-report"
         },
         {
           "title": "Treasury adds Iranian oil shipping network to sanctions list; Bessent says Iran has 'no oil on the water'",
@@ -47,8 +47,8 @@
           "url": "https://gcaptain.com/sweden-releases-suspected-shadow-fleet-tanker-after-seven-month-detention/"
         },
         {
-          "title": "Newbuilds: SC Jadeite chemical tanker delivered, Turkish IMO II Letia launched, last James Fisher dual-fuel tanker sails",
-          "summary": "Wuchang delivered the 25,900 dwt stainless chemical tanker SC Jadeite (22 tanks, 29,500 cbm, 4th of 10) on Dec 4, and Gisan launched the 6,043 dwt IMO II chemical tanker Letia for Nakkas on Dec 5. James Fisher's LNG dual-fuel products/chemical tanker Dolphin Fisher left Singapore for Rotterdam on Dec 7, and COSCO cut steel on a 50,000 dwt MR on Dec 3.",
+          "title": "Newbuilding: COSCO starts 50,000 dwt MR product tanker at Dalian",
+          "summary": "COSCO Shipping Heavy Industry began construction of a 50,000 dwt MR product tanker at Dalian on Dec 3 and laid the keel of a sister ship the same day.",
           "source": "Baird Maritime",
           "date": "2026-12-09",
           "url": "https://www.bairdmaritime.com/shipping/tankers/tanker-news-roundup-december-9-uk-dual-fuel-newbuild-turkish-chemical-carrier-launch-and-more"
@@ -59,39 +59,39 @@
       "name": "Shipping, Ports & Security",
       "items": [
         {
-          "title": "Hormuz: Qatari LNG carrier set on fire; IRGC claims tankers hit mines (unverified)",
-          "summary": "A Qatari LNG carrier caught fire after being struck in the strait late on Dec 7, and UKMTO reported two vessels hit by projectiles, with crews reported safe. Iran's IRGC navy said three oil tankers hit mines on Dec 8 and another on Dec 9; these claims have not been independently verified and no vessel names were given.",
-          "source": "Wisevoter; gCaptain",
-          "date": "2026-12-09",
-          "url": "https://wisevoter.com/world/2026/12/09/iran-navy-reports-tankers-hit-mines-hormuz"
+          "title": "US officials ask owners to keep moving oil via Hormuz; CENTCOM to add STS escort in Gulf of Oman",
+          "summary": "At a closed-door forum in London on Dec 9 with about 100 NOC, trader, owner and insurer representatives, US officials urged continued Gulf liftings, according to the Financial Times. CENTCOM said it will step up protection of ship-to-ship transfers in the Gulf of Oman but will not add forces in Hormuz or Bab el-Mandeb; officials cited more than 130 vessels attacked this year, three sunk, and about 4,500 escorted transits. Insurers and owner groups disputed the approach.",
+          "source": "Business Standard (PTI/FT)",
+          "date": "2026-12-10",
+          "url": "https://www.business-standard.com/world-news/take-risk-and-get-oil-through-strait-of-hormuz-us-tells-shipowners-126121000223_1.html"
         },
         {
-          "title": "JMIC: six vessels attacked in Gulf of Oman in two weeks; threat level now 'substantial'",
-          "summary": "The Joint Maritime Information Center counted six Iranian attacks on ships in the Gulf of Oman over two weeks. Vessels anchored off Fujairah fell by more than 40 between Dec 3 and Dec 6, with about 120 remaining; consultants warn ship-to-ship areas off Fujairah and Sohar remain exposed.",
-          "source": "Insurance Journal (Bloomberg)",
+          "title": "Hormuz traffic: 2 transits on Dec 6 vs 85/day pre-crisis; 78 vessels holding position",
+          "summary": "IMF PortWatch data cited by the Straits daily brief show two transits on Dec 6, and 78 AIS-visible ships were holding in the Strait/Gulf area on Dec 9 (excluding Fujairah and Khor Fakkan anchorages). Five Filipino seafarers were reported injured in a Fujairah tanker attack. An IRGC claim that two tankers caught fire during an STS transfer has not been confirmed by any maritime authority.",
+          "source": "Straits.live daily brief (AI-assisted)",
           "date": "2026-12-09",
-          "url": "https://www.insurancejournal.com/news/international/2026/12/09/895103.htm"
+          "url": "https://straits.live/briefs/2026-12-09"
         },
         {
-          "title": "CENTCOM: about 4,500 ships have crossed Hormuz under US protection",
-          "summary": "Central Command said roughly 4,500 merchant ships, including tankers carrying over 2 billion barrels of Gulf crude, have transited under US military protection in recent months; it did not state the period covered. The figure was released as a two-day navigation and energy forum opened in London.",
-          "source": "gCaptain",
-          "date": "2026-12-09",
-          "url": "https://gcaptain.com/centcom-says-4500-ships-have-transited-hormuz-under-u-s-military-protection/"
+          "title": "Fujairah anchorage thins by 40+ ships as Gulf of Oman attacks continue",
+          "summary": "JMIC counts six vessels attacked in the Gulf of Oman over two weeks and has raised its threat level there to 'substantial'. Ships anchored off Fujairah fell by more than 40 between Dec 3 and Dec 6, leaving about 120, and CENTCOM said it struck a VLGC that repeatedly ignored directions while breaching the US blockade.",
+          "source": "gCaptain (Bloomberg)",
+          "date": "2026-12-08",
+          "url": "https://gcaptain.com/261812-2/"
         },
         {
-          "title": "US container imports hit monthly record of 2.41m TEU in October",
-          "summary": "NRF/Hackett's Global Port Tracker put October loaded imports at 2.41 million TEU, up 16.3% year on year, as shippers front-load ahead of proposed USTR tariffs. Full-year 2026 imports are forecast at 26.6 million TEU (+4.4%).",
-          "source": "gCaptain",
-          "date": "2026-12-09",
-          "url": "https://gcaptain.com/u-s-container-imports-smash-record-as-fresh-tariff-threat-extends-peak-shipping-season/"
+          "title": "Black Sea: general cargo ship Shelekhov aground off Kabardinka near Novorossiysk",
+          "summary": "The 3,332 dwt Comoros-flagged, Turkish-owned ship went aground on the afternoon of Dec 9 in winds reported up to 55 knots, possibly after dragging anchor. The crew remained aboard on Dec 10; no salvage plan has been announced.",
+          "source": "Baird Maritime",
+          "date": "2026-12-10",
+          "url": "https://www.bairdmaritime.com/security/incidents/accidents/shelekhov-black-sea-grounding"
         },
         {
-          "title": "Maersk/Hapag-Lloyd Gemini: AE2 back via Suez from Dec 4, AE3 from Dec 20",
-          "summary": "The partners are moving three more Asia–Europe loops back to the Suez Canal: AE2 from Dec 4, AE3 from Dec 20 and AE1 from Jan 14, 2027. Several other Gemini services were rerouted via Suez from September.",
-          "source": "gCaptain",
-          "date": "2026-11-16",
-          "url": "https://gcaptain.com/maersk-hapag-lloyd-expand-suez-canal-return-with-three-more-gemini-services/"
+          "title": "Port Houston: October containers 415,326 TEU (+14%); foreign tonnage up 15% YTD",
+          "summary": "Port Houston figures summarized by IndexBox show foreign tonnage of 200.2 million tons through September (+15%), deep-draft transits up 12% y/y in October, and Houston handling 32% of US crude exports through September. Public terminals handled a record 3.76 million TEU in the first ten months (+4%).",
+          "source": "IndexBox (Port Houston data)",
+          "date": "2026-11-24",
+          "url": "https://www.indexbox.io/blog/houston-ship-channel-trade-activity-grows-through-late-2026/"
         },
         {
           "title": "Lower Mississippi at New Orleans: salvage safety zone stays in place through Dec 11",
@@ -99,6 +99,13 @@
           "source": "gCaptain",
           "date": "2026-11-18",
           "url": "https://gcaptain.com/coast-guard-restricts-mississippi-river-traffic-for-monthlong-cruise-ship-salvage/"
+        },
+        {
+          "title": "US container imports hit monthly record of 2.41m TEU in October",
+          "summary": "NRF/Hackett's Global Port Tracker put October loaded imports at 2.41 million TEU, up 16.3% year on year, as shippers front-load ahead of proposed USTR tariffs. Full-year 2026 imports are forecast at 26.6 million TEU (+4.4%).",
+          "source": "gCaptain",
+          "date": "2026-12-09",
+          "url": "https://gcaptain.com/u-s-container-imports-smash-record-as-fresh-tariff-threat-extends-peak-shipping-season/"
         }
       ]
     },
@@ -106,53 +113,46 @@
       "name": "Markets",
       "items": [
         {
-          "title": "Stocks (Tue Dec 8 close): S&P 500 7,257.08 (+34.54, +0.48%), Dow 50,738.80 (+318.19, +0.63%), Nasdaq 24,026.11 (+200.07, +0.84%)",
-          "summary": "Software and communication-services shares led Tuesday's gain, with Microsoft up 3.99%, while the Russell 2000 slipped 0.30%. Wednesday's session is still open; shortly after the open the Dow and S&P 500 were down about 0.1% and the Nasdaq about 0.2% ahead of the Fed decision.",
-          "source": "CEO Economy; The Library (USA Today)",
-          "date": "2026-12-08",
-          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-08"
-        },
-        {
-          "title": "Fed decision due 1:00 pm CT today; markets price a 25 bp hike to 4.00–4.25%",
-          "summary": "CME data showed about 95–98% odds of a quarter-point increase from 3.75–4.00%, which would be the second hike this year; Chair Kevin Warsh speaks at 1:30 pm CT. The 10-year Treasury yield closed Dec 8 at about 5.01% and the 2-year at 4.83%.",
-          "source": "INDmoney; Strategitz",
+          "title": "Stocks (Wed Dec 9 close): S&P 500 7,258.07 (+0.99), Dow 50,735.17 (−3.63), Nasdaq 24,063.38 (+37.28, +0.2%)",
+          "summary": "Indexes ended little changed after the Fed raised rates and signaled more increases; the S&P 500 was down as much as 1.4% after the announcement before recovering. The Russell 2000 gained 0.7% to 2,734.85. This is the latest completed session; Thursday's open follows the 7:30 am CT CPI release.",
+          "source": "AP via Yahoo Finance",
           "date": "2026-12-09",
-          "url": "https://www.indmoney.com/blog/us-stocks/fed-december-meeting-today-rate-hike-outlook-dot-plot-market-impact"
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211912648.html"
         },
         {
-          "title": "Oil: Brent settled $90.75 (+0.96%), WTI $82.28 (+0.85%) on Dec 8; slightly lower Wednesday",
-          "summary": "In Asian trade Dec 9 Brent was $90.53 (−0.24%) and WTI $82.03 (−0.32%) after API data showed US stocks up 2.23m bbl crude, 5.15m bbl gasoline and 5.06m bbl distillates for the week to Dec 4. US natural gas futures rose 3.71% on Dec 8; EIA's weekly figures are due today.",
-          "source": "Business Recorder (Reuters); Strategitz",
+          "title": "Fed raises rates 25 bp to 4.00–4.25% in unanimous 12–0 vote",
+          "summary": "It is the second increase this year after September. Officials' projections point to further tightening in 2027, which the Yahoo live blog describes as two to three more hikes; Chair Kevin Warsh said he expects changes to Fed communications in 2027. President Trump publicly criticized the decision.",
+          "source": "Yahoo Finance live updates",
           "date": "2026-12-09",
-          "url": "https://www.brecorder.com/news/40452762/oil-edges-lower-as-us-crude-and-fuel-inventories-rise"
+          "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-fed-raises-rates-by-25-basis-points-for-the-second-time-this-year-190206747.html"
         },
         {
-          "title": "Data: November CPI due Thursday Dec 10; recent readings show core PCE at 3.3%",
-          "summary": "October core PCE rose 0.3% m/m and 3.3% y/y, Q3 GDP was revised to 4.3% annualized, and November payrolls fell by 6,000 with unemployment at 4.0%. Forecasters cited expect November core CPI around +0.2% m/m.",
-          "source": "INDmoney",
+          "title": "Oil Dec 9: Brent $90.10 (−0.7%), WTI $82.35 (+0.1%); US crude stocks up 2.4m bbl",
+          "summary": "EIA data for the week to Dec 4 showed commercial crude up 2.4 million barrels to 424.6 million (fifth straight build, vs 1.5 million expected) and distillates up 5.9 million barrels; the build outweighed reports of tanker attacks near Hormuz. EIA expects Brent to average $85 in 2027 versus about $96 in 2026.",
+          "source": "PrimeXBT (Investing.com)",
           "date": "2026-12-09",
-          "url": "https://www.indmoney.com/blog/us-stocks/fed-december-meeting-today-rate-hike-outlook-dot-plot-market-impact"
+          "url": "https://primexbt.com/news/brent-settles-0-7-lower-at-90-10-as-u-s-crude-build-outweighs-hormuz-tanker-atta/"
         },
         {
-          "title": "Earnings Dec 9: Lululemon about −8.6% premarket, AeroVironment +15.9%; Broadcom and Adobe report after close",
-          "summary": "Lululemon missed on Q3 revenue and guided lower, while AeroVironment beat fiscal Q2 estimates and Synopsys gained about 7.9% premarket. Nvidia's delayed 10-Q filing was also due today.",
-          "source": "The Library",
+          "title": "Rate outlook: futures price about two-in-three odds of another hike Jan 27; 10-year near 4.98%",
+          "summary": "Before the decision the 10-year Treasury yield was 4.977% (down 3.1 bp); after the hike, futures implied nearly a two-thirds chance of another increase at the Jan 27 meeting. November CPI is due Thursday, Dec 10.",
+          "source": "Eurasia Business News",
           "date": "2026-12-09",
-          "url": "https://thelibraryestate.com/united-states-markets-pre-market-briefing-futures-slip-as-the-fed-prepares-its-final-decision-of-2026-dec-9-2026/"
+          "url": "https://eurasiabusinessnews.com/2026/12/09/stock-market-today-december-9-2026-fed-raises-rates-to-4-00-4-25-and-stocks-slip-as-warsh-speaks/"
         },
         {
-          "title": "Dollar index 104.73 (+0.09%) on Dec 8; USD/JPY near 160.90",
-          "summary": "The dollar was little changed ahead of the Fed, with EUR/USD around 1.09 and GBP/USD about 1.30 at Tuesday's close.",
-          "source": "Strategitz; Business Recorder",
-          "date": "2026-12-08",
-          "url": "https://strategitz.substack.com/p/global-markets-close-december-8-2026"
+          "title": "Adobe Q4 beats estimates but FY27 revenue guide of $27.9–28.1bn trails $29bn forecast",
+          "summary": "Q4 revenue was $6.87bn (+11%) and adjusted EPS $6.38, both slightly above estimates. FY27 EPS guidance of $28.00–28.20 was above consensus; the shares closed down 5.66% and fell more than 6.5% after hours.",
+          "source": "Yahoo Finance (Investing.com)",
+          "date": "2026-12-09",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-shares-fall-q4-beat-214330708.html"
         },
         {
-          "title": "Abroad Dec 8: Nikkei 60,012, FTSE 100 10,952, DAX 25,759; French shares lag after Article 49.3",
-          "summary": "French equities (EWQ) fell 0.39% after PM Lecornu used Article 49.3 to pass legislation without a vote; Korea's EWY rose 1.64%. The CAC 40 closed at 8,310.46 and the Hang Seng at 22,552.78.",
-          "source": "Business Recorder; Strategitz",
-          "date": "2026-12-08",
-          "url": "https://www.brecorder.com/news/40452762/oil-edges-lower-as-us-crude-and-fuel-inventories-rise"
+          "title": "Broadcom: fiscal Q4 AI semiconductor revenue $22.3bn, up 245% y/y",
+          "summary": "Broadcom reported after the close on Dec 9; AI chip revenue came in above its own forecast. Total revenue and guidance were not visible in the source read for this update.",
+          "source": "Coinotag",
+          "date": "2026-12-09",
+          "url": "https://en.coinotag.com/broadcom-avgo-q4-ai-chip-revenue-22-3-billion"
         }
       ]
     },
@@ -160,59 +160,73 @@
       "name": "World",
       "items": [
         {
-          "title": "Shutdown deadline: House votes today on stopgap to March 19, 2027; Senate pursues larger package",
-          "summary": "Funding lapses at 12:00 am Dec 12. The House bill keeps most agencies at current levels and gives full-year funding to VA, military construction and the legislative branch; the Senate is assembling a broader bill with defense, NDAA, FISA and farm-bill pieces, with limits on Iran war spending still under negotiation.",
-          "source": "Yahoo News (CBS News); NewsLooks",
+          "title": "Shutdown: House passes stopgap 344–74 to March 19; Senate stalled before Friday midnight deadline",
+          "summary": "The bill funds most agencies through March 19, 2027, with full-year funding for the VA, military construction and the legislative branch. Senate Democrats blocked a GOP move to begin debate on a larger package, and talks continue over limits on offensive operations against Iran.",
+          "source": "Al Jazeera; Bloomberg via Yahoo",
           "date": "2026-12-09",
-          "url": "https://www.yahoo.com/news/politics/articles/house-unveils-bill-avoid-shutdown-182024416.html"
+          "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms"
         },
         {
-          "title": "Iran: Vance says US is not in major combat operations; Tehran says talks channel remains open",
-          "summary": "Vice President JD Vance said the US is not engaged in major combat with Iran, and Foreign Minister Araghchi said Iran is willing to continue talks with Vance's team. Senate Democrats led by Adam Schiff called for an independent commission on the war.",
-          "source": "Just Security (Washington Post); World Watch",
+          "title": "Houthi strike on Riyadh's Kingdom Tower wounds 13, third attack on a Riyadh building in a week",
+          "summary": "Saudi Civil Defence said 13 people were wounded, six of them foreign nationals, in Wednesday's attack. The Faisaliah Tower was struck on Sunday.",
+          "source": "10 Things (CBS News, CNN)",
           "date": "2026-12-09",
-          "url": "https://www.justsecurity.org/177705/early-edition-december-9-2026/"
+          "url": "https://www.10things.news/p/10-things-global-news-9th-december-ba1"
         },
         {
-          "title": "Houthi aerial attack hits base of Riyadh's Kingdom Tower; 13 injured",
-          "summary": "Saudi authorities confirmed the strike, which the Houthis had threatened in response to Saudi operations in Yemen. A Houthi drone also hit a gas facility at Khamis Mushait on Dec 8.",
-          "source": "Just Security (New York Times); Business Recorder (Reuters)",
+          "title": "Israel: Knesset repeals judicial appointments law; confidence vote on Eisenkot government Thursday",
+          "summary": "Lawmakers repealed the Netanyahu-era law on judicial appointments, ahead of a Thursday confidence vote on the proposed government led by Gadi Eisenkot.",
+          "source": "Newscura (Al Jazeera)",
           "date": "2026-12-09",
-          "url": "https://www.justsecurity.org/177705/early-edition-december-9-2026/"
+          "url": "https://newscura.com/global/timeline/2026-12-09"
         },
         {
-          "title": "Russia reports large overnight air strike on Zaporizhzhia and Kyiv regions",
-          "summary": "Russia's Defense Ministry described a 'massive' attack; Ukraine's defense minister said Kyiv aims to multiply long-range drone output in 2027. President Zelenskyy said he does not see willingness in the White House to add sanctions or air defenses.",
-          "source": "Just Security (AP, Reuters, Politico)",
+          "title": "Pakistan–Afghanistan: Kabul says it struck military sites in Balochistan (unverified)",
+          "summary": "Afghanistan's Defence Ministry claimed 24 Pakistani personnel were killed or wounded; the claim has not been independently confirmed. It followed Pakistani airstrikes after an attack on the Reko Diq mine that killed eight people, including three foreigners.",
+          "source": "10 Things (France 24, Reuters)",
           "date": "2026-12-09",
-          "url": "https://www.justsecurity.org/177705/early-edition-december-9-2026/"
+          "url": "https://www.10things.news/p/10-things-global-news-9th-december-ba1"
         },
         {
-          "title": "Israel: Eisenkot government faces Knesset confidence vote Thursday",
-          "summary": "Prime Minister-elect Gadi Eisenkot's coalition is due to seek approval at 2 pm local time on Dec 10, pending committee sign-off.",
-          "source": "Just Security (Reuters)",
+          "title": "Indonesia: at least 64 dead and 11,000 displaced in Papua unrest",
+          "summary": "It is the worst violence in Papua in more than a decade, following a Dec 1 attack on a Papuan student dormitory in Kendari; 17 suspects have been identified.",
+          "source": "10 Things (BBC, RNZ)",
           "date": "2026-12-09",
-          "url": "https://www.justsecurity.org/177705/early-edition-december-9-2026/"
+          "url": "https://www.10things.news/p/10-things-global-news-9th-december-ba1"
         },
         {
-          "title": "Senate votes 50–49 against blocking US–Saudi nuclear cooperation agreement",
-          "summary": "A Democratic resolution to stop the administration's civil nuclear deal with Saudi Arabia failed by one vote.",
-          "source": "Just Security (New York Times)",
+          "title": "France plans eight more nuclear reactors by 2050",
+          "summary": "President Macron added eight reactors to the six already planned and asked EDF to assess a further wave by 2030. Estimated cost of the first six has risen 40% since 2022 to €72.8bn.",
+          "source": "10 Things (FT, Le Monde)",
           "date": "2026-12-09",
-          "url": "https://www.justsecurity.org/177705/early-edition-december-9-2026/"
+          "url": "https://www.10things.news/p/10-things-global-news-9th-december-ba1"
         },
         {
-          "title": "Germany: AfD's Ulrich Siegmund elected premier of Saxony-Anhalt",
-          "summary": "The state parliament elected Siegmund in the second round with 44 votes on Dec 8, making it the first German state government led by the far-right AfD. Chancellor Merz said German liberal democracy remains strong.",
-          "source": "Times of Israel (AFP, AP, Reuters)",
-          "date": "2026-12-08",
-          "url": "https://www.timesofisrael.com/liveblog-december-08-2026/"
+          "title": "North Korea launches at least two apparent ballistic missiles",
+          "summary": "The launch was reported on Dec 9; further details such as range and landing area were not given in the summary read.",
+          "source": "Newscura (Japan Times)",
+          "date": "2026-12-09",
+          "url": "https://newscura.com/global/timeline/2026-12-09"
         }
       ]
     },
     {
       "name": "Sports",
       "items": [
+        {
+          "title": "Broncos 9–3, first in AFC West (Chiefs also 9–3) and No. 2 in AFC; at Jets Sun Dec 13, 12:00 pm CT",
+          "summary": "Denver beat Miami 41–10 on Dec 6 and is listed as AFC West leader, with Kansas City also 9–3. Week 14 is at the Jets (4–8) at MetLife Stadium on CBS.",
+          "source": "NBC Sports / PFT",
+          "date": "2026-12-10",
+          "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14"
+        },
+        {
+          "title": "Texans 5–7, second in AFC South behind Jaguars (8–4), ninth in AFC; at Commanders Sun Dec 13, 12:00 pm CT",
+          "summary": "Houston lost 13–10 to Pittsburgh on Dec 7 and plays at Washington (5–6–1) on CBS, then hosts Jacksonville on Dec 20.",
+          "source": "NBC Sports / PFT",
+          "date": "2026-12-10",
+          "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14"
+        },
         {
           "title": "Texans place RB David Montgomery on injured reserve (foot), ending his season",
           "summary": "Houston moved Montgomery to IR on Dec 9, which ESPN's Adam Schefter reported ends his 2026 season; Woody Marks is expected to lead the backfield. The Texans are 5–7 after the 13–10 loss to Pittsburgh on Dec 7.",
@@ -221,32 +235,11 @@
           "url": "https://sports.yahoo.com/nfl/articles/texans-suffer-season-ending-injury-170642087.html"
         },
         {
-          "title": "Week 14: Texans (5–7) at Commanders (5–6–1), Sun Dec 13, 12:00 pm CT on CBS",
-          "summary": "Houston plays at Northwest Stadium in Landover, Md., then hosts Jacksonville on Dec 20. Injury reports for the game have not been finalized; sources conflict, so no status is listed here.",
-          "source": "NFL.com; FantasyData",
+          "title": "Next Gen ATP Finals day 1: Landaluce, Blanch, Kouame and Kumstat win openers",
+          "summary": "Red Group: Martín Landaluce d. Joel Schwaerzler 4-1 4-2 4-2; Darwin Blanch (USA) d. Federico Cina 2-4 4-2 4-2 4-3(5). Blue Group: Moise Kouame d. Pierluigi Basile 2-4 2-4 4-1 4-3(9) 4-3(7), saving eight match points; Jan Kumstat d. Rei Sakamoto 4-1 4-1 4-1.",
+          "source": "ATP Tour",
           "date": "2026-12-09",
-          "url": "https://www.nfl.com/games/texans-at-commanders-2026-reg-14?tab=overview"
-        },
-        {
-          "title": "Broncos 41, Dolphins 10: Denver improves to 9–3, first in AFC West",
-          "summary": "Bo Nix completed 23 of 27 passes for 258 yards and three touchdowns, and Pat Bryant caught 8 passes for 115 yards and two scores. Denver out-gained Miami 397 to 177 and held the ball for 37:23.",
-          "source": "theScore / FOX Sports",
-          "date": "2026-12-06",
-          "url": "https://www.thescore.com/nfl/event/140765"
-        },
-        {
-          "title": "Week 14: Broncos (9–3) at Jets (4–8), Sun Dec 13, 12:00 pm CT on CBS",
-          "summary": "Denver, first in the AFC West, visits MetLife Stadium in East Rutherford, N.J.",
-          "source": "FOX Sports; FantasyData",
-          "date": "2026-12-07",
-          "url": "https://www.foxsports.com/nfl/week-14-denver-broncos-vs-new-york-jets-dec-13-2026-game-boxscore-11315"
-        },
-        {
-          "title": "Next Gen ATP Finals day 1: Kouame saves eight match points; Kumstat wins in 50 minutes",
-          "summary": "In the Blue Group in Reggio Calabria, 17-year-old Moise Kouame beat Pierluigi Basile 2-4, 2-4, 4-1, 4-3(9), 4-3(7) in 2h17m, and Jan Kumstat beat Rei Sakamoto 4-1, 4-1, 4-1. Red Group play (Cina v Blanch, Landaluce v Schwaerzler) is scheduled for this evening.",
-          "source": "Tennis Majors",
-          "date": "2026-12-09",
-          "url": "https://www.tennismajors.com/atp/next-gen-atp-finals/kouame-saves-eight-match-points-to-beat-basile-at-next-gen-atp-finals-868184.html"
+          "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-results"
         }
       ]
     }
