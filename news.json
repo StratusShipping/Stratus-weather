@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T05:59:00-06:00",
+  "updated": "2026-12-11T13:00:00-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
@@ -17,6 +17,20 @@
           "source": "GuruFocus",
           "date": "2026-12-11",
           "url": "https://www.gurufocus.com/news/9252139/dht-warns-hormuz-attacks-are-slowing-crude-tanker-shipping"
+        },
+        {
+          "title": "Gulf STS transfers shift from Fujairah toward Oman; several tankers idling short of the hubs",
+          "summary": "Bloomberg ship-tracking shows the 14-day average of large tanker pairs doing STS off Fujairah and Khor Fakkan eased to 5.3 on Dec 8 from about 5.7, while Shinas (Oman) rose to 1.7 from 1.3 and Sohar held at 7.3. At least six ships bound for Fujairah and Sohar are waiting in the Gulf of Oman and Arabian Sea, and vessels at the Fujairah anchorage fell by more than 40 between Dec 3 and Dec 6, though about 120 tankers remain there per JMIC.",
+          "source": "gCaptain (Bloomberg)",
+          "date": "2026-12-10",
+          "url": "https://gcaptain.com/oil-tanker-shuttling-shifts-toward-oman-as-fujairah-risks-mount/"
+        },
+        {
+          "title": "UANI: Iranian seaborne crude exports at zero for a fourth month; Malaysia EOPL staging area empty",
+          "summary": "UANI's Tanker Tracker says the US blockade has kept Iran's seaborne crude exports at zero for four straight months, with the only November export observed a methanol cargo to Oman (about 11,612 b/d). More than 50 laden tankers are reported held inside the Gulf as floating storage, while the former STS area off Malaysia's Eastern Outer Port Limits has emptied.",
+          "source": "Seatrade Maritime",
+          "date": "2026-12-09",
+          "url": "https://www.seatrade-maritime.com/tankers/iranian-oil-cargoes-at-malaysia-s-eopl-fall-to-zero"
         },
         {
           "title": "IC Shipbrokers (Dec 10): product tanker activity firm with rising rates; crude steady",
@@ -38,20 +52,6 @@
           "source": "Splash247",
           "date": "2026-12-10",
           "url": "https://splash247.com/ernst-russ-locks-in-financing-for-chinese-tanker-newbuilds"
-        },
-        {
-          "title": "Chemical tanker deliveries: SC Jadeite (25,900 dwt stainless) delivered; IMO II Letia launched",
-          "summary": "Wuchang Shipbuilding delivered SC Jadeite, a 25,900 dwt stainless-steel chemical tanker, on Dec 4, the fourth of ten for SC Shipping. Gisan Shipyard launched the 6,043 dwt IMO Type II tanker Letia on Dec 5 (fourth of five), and COSCO Shipping Heavy Industry began building two 50,000 dwt MRs at Dalian for COSCO Shipping Energy.",
-          "source": "Baird Maritime",
-          "date": "2026-12-09",
-          "url": "https://www.bairdmaritime.com/shipping/tankers/tanker-news-roundup-december-9-uk-dual-fuel-newbuild-turkish-chemical-carrier-launch-and-more"
-        },
-        {
-          "title": "Guyana nears 1m b/d; first Uaru Gold cargo nominated to suezmax Advantage Smart",
-          "summary": "Guyana's December loading programme is 33–34m barrels, including about 4m barrels of the new Uaru Gold grade from FPSO Errea Wittu. Europe took 64% of Guyanese exports in Q3 per Kpler, and Platts plans a daily Uaru Gold assessment from Jan 4.",
-          "source": "Splash247",
-          "date": "2026-12-10",
-          "url": "https://splash247.com/guyanas-million-barrel-milestone-provides-fresh-fillip-for-tanker-owners"
         }
       ]
     },
@@ -73,6 +73,27 @@
           "url": "https://safety4sea.com/us-urges-ships-to-return-to-hormuz-as-security-risks-persist/"
         },
         {
+          "title": "Red Sea: Bab al-Mandeb transits 1,380 in November, still well below pre-crisis 2,280",
+          "summary": "An FDD brief counts 1,380 Bab al-Mandeb and 1,388 Suez transits in November, against pre-crisis monthly averages of 2,280 and 2,010; November was the third straight monthly increase. MSC began a partial Suez return in late August, and analysts expect the main container alliances to follow in Q1 2027.",
+          "source": "FDD",
+          "date": "2026-12-09",
+          "url": "https://www.fdd.org/analysis/policy-briefs/red-sea-traffic-is-recovering-but-the-houthis-arent-committed-to-freedom-of-navigation/"
+        },
+        {
+          "title": "Panama Canal to cut Neopanamax draft to 49 ft from Dec 27 as El Niño cuts rainfall",
+          "summary": "The canal authority will lower the maximum Neopanamax draft from 50 to 49 feet on Dec 27, citing low November rainfall and Gatun Lake levels. The WMO rates the current El Niño the strongest since 1950 records, and the International Transport Forum warns of higher freight costs and rerouting into 2027.",
+          "source": "gCaptain",
+          "date": "2026-12-10",
+          "url": "https://gcaptain.com/record-el-nino-threatens-shipping-capacity-and-port-operations-into-2027/"
+        },
+        {
+          "title": "Baltic: Estonia and Finland differ over Ukrainian drone strikes on Russian shipping",
+          "summary": "Estonia's prime minister said Ukraine has the right to defend itself, while Finland's president said attacks should not happen in international or Finnish waters. Ukrainian drones have struck Russia's Primorsk and Ust-Luga oil ports, and a Russian naval vessel and a cargo ship were targeted in November.",
+          "source": "gCaptain (Bloomberg)",
+          "date": "2026-12-10",
+          "url": "https://gcaptain.com/nato-allies-at-odds-over-ukraine-drone-strikes-in-baltic-sea/"
+        },
+        {
           "title": "Houston Ship Channel: overnight closures near Beltway 8 bridge expected from early January",
           "summary": "Per Moran Shipping Agencies, the channel is to close overnight near the Beltway 8 bridge during new-bridge construction, with each closure likely 8–10 hours and the work lasting 6–7 months; no Coast Guard notice is cited. ENGINE also reports Houston VLSFO lead times of 7–12 days, tight supply at the Galveston lightering area, a likely Saturday halt to bunkering there on high seas, and a sea-fog risk at Texas and Louisiana ports Sunday morning.",
           "source": "Manifold Times (ENGINE)",
@@ -80,18 +101,11 @@
           "url": "https://www.manifoldtimes.com/news/engine-americas-bunker-fuel-availability-outlook-10-dec-2026/"
         },
         {
-          "title": "NTSB focuses on steering gear in Mississippi River collision near New Orleans",
-          "summary": "Investigators are examining a steering-gear component in the collision between the river cruise ship American Heritage and the asphalt tanker Atlantic Asphalt near New Orleans.",
-          "source": "gCaptain",
-          "date": "2026-12-09",
-          "url": "https://gcaptain.com/ntsb-zeroes-in-on-steering-gear-component-in-mississippi-river-cruise-ship-collision/"
-        },
-        {
-          "title": "Port of Long Beach posts record November, on course for first 10m TEU year",
-          "summary": "gCaptain reports a record November at Long Beach that puts the port on track to handle 10 million TEU for the first time in a calendar year.",
-          "source": "gCaptain",
-          "date": "2026-12-10",
-          "url": "https://gcaptain.com/record-november-puts-port-of-long-beach-on-track-for-first-10-million-teu-year/"
+          "title": "BW Epic Kosan agreed for sale to Itochu-led Japanese group",
+          "summary": "BW Group, J. Lauritzen and other holders agreed to sell the small gas carrier owner to Itochu (45%), Iino Lines (25%), Tokyo Century (15%) and Shoei Kisen (15%); Nikkei put the value near ¥100bn, but no terms were announced. The company controls 48 ships, will be renamed Epic Kosan, and closing is expected in Q1 2027.",
+          "source": "Seatrade Maritime",
+          "date": "2026-12-11",
+          "url": "https://www.seatrade-maritime.com/tankers/gas-carrier-owner-bw-epic-kosan-sold-to-japanese-quartet"
         }
       ]
     },
@@ -106,6 +120,34 @@
           "url": "https://uk.finance.yahoo.com/news/major-us-stock-indexes-fared-214633896.html"
         },
         {
+          "title": "Oil Fri Dec 11 (intraday, not settlement): Brent $84.32 (−6.5%), WTI $76.34 (−6.8%); natural gas $4.000",
+          "summary": "At about 10 am CT Friday, Brent was down $5.86 and WTI down $5.57, the lowest levels since August. Reports attribute the move to the House vote to curb the Iran war, the change of government in Israel, and recovering Gulf exports; Henry Hub gas futures were up 0.65% at $4.000.",
+          "source": "OilPrice.com",
+          "date": "2026-12-11",
+          "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-7-as-Peace-Hopes-Outrun-Gulf-Risks.html"
+        },
+        {
+          "title": "Gulf oil exports averaged 20.4m b/d in November and 25.2m b/d in first week of December",
+          "summary": "Citing Goldman Sachs and Reuters, Gulf News reports November Gulf exports at 88% of the 2025 average, though Hormuz tanker movements remain well below pre-war levels. Goldman cautions that low visible inventories argue against a sustained price drop; US crude stocks rose 2.4m bbl to 424.6m in the week to Dec 4.",
+          "source": "Gulf News",
+          "date": "2026-12-11",
+          "url": "https://gulfnews.com/business/oil-prices-plunge-as-gulf-exports-recover-despite-tanker-attacks-1.500780399"
+        },
+        {
+          "title": "IEA December report trims 2027 surplus estimate to 2.5m b/d from 3.8m b/d",
+          "summary": "The IEA's December Oil Market Report lowered its projected 2027 global surplus and said rebuilding crude and condensate stocks could take until 2028. It also sees 2026 demand staying below 2025 because of the Hormuz disruption.",
+          "source": "OilPrice.com",
+          "date": "2026-12-11",
+          "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-7-as-Peace-Hopes-Outrun-Gulf-Risks.html"
+        },
+        {
+          "title": "Asia and Europe lower Friday: Kospi −5.4%, Nikkei −3.8%, FTSE 100 about −1%",
+          "summary": "Overseas markets fell on Dec 11 on concern over returns from AI investment, and BP and Shell each traded about 4% lower with crude. Before the US open, the 10-year Treasury yield was 4.905%, down 2.4 basis points.",
+          "source": "Yahoo Finance (BBC)",
+          "date": "2026-12-11",
+          "url": "https://finance.yahoo.com/energy/articles/oil-price-falls-lowest-since-131902587.html"
+        },
+        {
           "title": "Chipmakers lead losses; VIX 26.23, 10-year Treasury 4.93%",
           "summary": "The PHLX Semiconductor Index fell 4.69% to 8,794.95 on Dec 10, with Applied Materials −8.92%, Nvidia −5.46% and Caterpillar −7.77%; Broadcom rose 1.99%. The VIX rose 5.50 points to 26.23. The 10-year yield ended at 4.93% (+1 bp) and the 2-year at 4.78%.",
           "source": "CEO Economy",
@@ -118,20 +160,6 @@
           "source": "Zacks via Yahoo Finance",
           "date": "2026-12-10",
           "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-10-132300641.html"
-        },
-        {
-          "title": "Oil Dec 10 (intraday, not settlement): WTI $82.75 (+0.8%), Brent $90.44 (+0.8%) at 9:14 am ET",
-          "summary": "Prices were supported by Hormuz tanker risk and recent Houthi strikes in Saudi Arabia, against a fifth straight weekly US crude build (+2.4m bbl to 424.6m; gasoline +4.4m bbl). NYMEX January ULSD traded at $3.4007/gal and RBOB at $2.4932/gal. A settlement figure for Dec 10 and a Henry Hub price were not available in the sources checked.",
-          "source": "Wisevoter (Reuters, EIA)",
-          "date": "2026-12-10",
-          "url": "https://wisevoter.com/world/2026/12/10/crude-oil-futures-rise-december-10"
-        },
-        {
-          "title": "US existing home sales fall 6.2% in November to 3.49m annual rate, lowest since July 2010",
-          "summary": "Other data on Dec 9 showed October wholesale inventories up 1%.",
-          "source": "Zacks via Yahoo Finance",
-          "date": "2026-12-10",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-10-132300641.html"
         }
       ]
     },
@@ -139,18 +167,11 @@
       "name": "World",
       "items": [
         {
-          "title": "Shutdown deadline tonight: House passed stopgap to March 19; Senate has not acted",
-          "summary": "The House voted 344–74 on Dec 9 to extend government funding through March 19, 2027. The Senate failed to advance its own broader package amid a Democratic push to limit Iran war funding; current funding expires after midnight Friday, Dec 11.",
-          "source": "South China Morning Post (Reuters)",
-          "date": "2026-12-10",
-          "url": "https://scmp.com/news/world/united-states-canada/article/3377493/us-house-votes-avert-shutdown-senate-struggles-align-strategy"
-        },
-        {
-          "title": "Israel: Gadi Eisenkot becomes prime minister after Knesset confidence vote",
-          "summary": "Eisenkot's minority government won Thursday's vote with 58 of 120 seats, replacing Benjamin Netanyahu, whose party is now the largest in opposition. Eisenkot says Israel will use force if Hamas does not disarm.",
-          "source": "10 Things (BBC, WSJ, Axios)",
-          "date": "2026-12-10",
-          "url": "https://www.10things.news/p/10-things-global-news-11th-december-6be"
+          "title": "Funding deadline today: Senate to vote on House stopgap through March 19",
+          "summary": "Government funding expires at the end of Friday, Dec 11. After Democrats blocked a procedural vote on Wednesday, Majority Leader Thune set aside a larger package and scheduled a Senate vote on the House-passed continuing resolution (approved 344–74), which runs to March 19; a lapse remains possible if the Senate does not pass identical text in time.",
+          "source": "Al Jazeera",
+          "date": "2026-12-11",
+          "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know"
         },
         {
           "title": "House passes Iran war-powers resolution 213–208",
@@ -160,6 +181,13 @@
           "url": "https://www.15minutenews.com/headlines/2026/12/11"
         },
         {
+          "title": "Israel: Gadi Eisenkot becomes prime minister after Knesset confidence vote",
+          "summary": "Eisenkot's minority government won Thursday's vote with 58 of 120 seats, replacing Benjamin Netanyahu, whose party is now the largest in opposition. Eisenkot says Israel will use force if Hamas does not disarm.",
+          "source": "10 Things (BBC, WSJ, Axios)",
+          "date": "2026-12-10",
+          "url": "https://www.10things.news/p/10-things-global-news-11th-december-6be"
+        },
+        {
           "title": "Putin's year-end news conference: warns of wider war, no timetable for Ukraine",
           "summary": "Putin claimed Russia's tactical nuclear arsenal far exceeds NATO's and confirmed plans to strengthen Kaliningrad; Zelensky, citing intelligence, says forces there could rise from about 3,000 to over 40,000. The front line is described as largely static.",
           "source": "10 Things (NYT, CNN, FT)",
@@ -167,16 +195,16 @@
           "url": "https://www.10things.news/p/10-things-global-news-11th-december-6be"
         },
         {
+          "title": "US working toward large Russia–Ukraine prisoner exchange before Christmas",
+          "summary": "Jared Kushner said he and envoy Steve Witkoff discussed finalizing a large exchange with Kremlin aide Yuri Ushakov on Dec 8. The last major US-brokered swap, in May, exchanged 1,000 prisoners from each side; military officials from the US, Ukraine, European allies and NATO are due to meet in Brussels on post-war security.",
+          "source": "The Defense Post",
+          "date": "2026-12-09",
+          "url": "https://thedefensepost.com/2026/12/09/us-russia-ukraine-prisoner-swap/"
+        },
+        {
           "title": "Trump says US–China trade truce will be extended beyond Jan 10",
           "summary": "The statement comes ahead of a planned meeting with Xi Jinping at the G20 in Florida; Beijing had not responded publicly.",
           "source": "10 Things (AP, SCMP)",
-          "date": "2026-12-11",
-          "url": "https://www.10things.news/p/10-things-global-news-11th-december-6be"
-        },
-        {
-          "title": "EU postpones 2028–2034 budget talks to late January; Ukraine loan delayed",
-          "summary": "Council President António Costa deferred talks on the proposed €2 trillion budget after Spain's caretaker government said it could not commit. The delay also holds up a proposed €45bn loan to Ukraine.",
-          "source": "10 Things (Euronews, Al Jazeera)",
           "date": "2026-12-11",
           "url": "https://www.10things.news/p/10-things-global-news-11th-december-6be"
         },
@@ -207,8 +235,8 @@
           "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14"
         },
         {
-          "title": "Next Gen ATP Finals: Landaluce and Kumstat 2–0, through to semifinals",
-          "summary": "In Reggio Calabria on Dec 10, Martin Landaluce beat Darwin Blanch 4-1 4-2 4-3(4) and Jan Kumstat beat Moise Kouame 4-0 4-1 4-2, each qualifying with a game to spare. Joel Schwaerzler beat Federico Cina 4-3(5) 4-3(5) 2-4 4-1 and Rei Sakamoto beat Pierluigi Basile 4-3(2) 4-2 4-1. The event runs through Dec 13.",
+          "title": "Next Gen ATP Finals (Reggio Calabria): Landaluce and Kumstat 2–0, into semifinals",
+          "summary": "On Dec 10, top seed Martin Landaluce beat Darwin Blanch 4-1 4-2 4-3(4) and Jan Kumstat beat Moise Kouame 4-0 4-1 4-2 to finish group play unbeaten. Joel Schwaerzler beat Federico Cina 4-3(5) 4-3(5) 2-4 4-1 and Rei Sakamoto beat Pierluigi Basile 4-3(2) 4-2 4-1; the event runs through Dec 13.",
           "source": "ATP Tour",
           "date": "2026-12-10",
           "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-results"
