@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T06:00:00-06:00",
+  "updated": "2026-12-12T13:10:00-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
@@ -17,13 +17,6 @@
           "source": "Hellenic Shipping News (VesselsValue)",
           "date": "2026-12-10",
           "url": "https://www.hellenicshippingnews.com/weekly-vessel-valuations-report-december-10-2026/"
-        },
-        {
-          "title": "Chemical tanker deliveries: 25,900 dwt SC Jadeite handed over; IMO II Letia launched in Turkey",
-          "summary": "Wuchang Shipbuilding delivered the stainless-steel SC Jadeite (25,900 dwt, 22 tanks, 29,500 cbm) to Junzheng Shipping on Dec 4, the fourth of ten. Gisan launched the 6,043 dwt IMO II Letia for Nakkas on Dec 5, and James Fisher's fourth LNG dual-fuel IMO II tanker Dolphin Fisher left Singapore for Rotterdam on Dec 7 for NW Europe trading.",
-          "source": "Baird Maritime",
-          "date": "2026-12-09",
-          "url": "https://www.bairdmaritime.com/shipping/tankers/tanker-news-roundup-december-9-uk-dual-fuel-newbuild-turkish-chemical-carrier-launch-and-more"
         },
         {
           "title": "Sanctions: 14 crew stranded six months on OFAC-listed aframax Tyche I in Egypt",
@@ -134,11 +127,11 @@
           "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-11"
         },
         {
-          "title": "Dollar index 105.5, gold near $3,743; Bank of England meets next week",
-          "summary": "The DXY closed around 105.51 (−0.15%) and gold about $3,743 on Dec 11. Markets price a near-90% chance that the Bank of England raises rates at next week's meeting.",
-          "source": "Vista Global / The Fed Up Report",
-          "date": "2026-12-11",
-          "url": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/"
+          "title": "Week ahead: BoE and ECB decide Dec 17, Bank of Japan Dec 18; US PPI Dec 15, retail sales Dec 16",
+          "summary": "All three central banks are expected to raise rates, according to the calendar cited in the source. US producer prices are due Tue Dec 15 and November retail sales Wed Dec 16 (forecast flat); Oracle reports Dec 14 and Micron and Nike on Dec 17. The 10-year yield ended the week at 4.88%, down from 5.01% a week earlier, and gold futures at $3,743.70.",
+          "source": "The Company Chronicle",
+          "date": "2026-12-12",
+          "url": "https://thecompanychronicle.com/story/weekend-brief-december-12-2026"
         },
         {
           "title": "Corporate: Broadcom revenue nearly doubles; GameStop files for share sale; RH cuts outlook",
@@ -153,11 +146,18 @@
       "name": "World",
       "items": [
         {
-          "title": "Senate clears stopgap 82–14, avoiding a shutdown; government funded through March 19",
-          "summary": "The Senate sent the House-passed continuing resolution (344–74 in the House) to President Trump late Friday, hours before funding lapsed; he was expected to sign it. It also gives full-year funding for VA, legislative branch and military construction, with no Iran war restrictions.",
-          "source": "Roll Call",
+          "title": "Gadi Eisenkot becomes Israel's 15th prime minister, replacing Netanyahu, on a 58–50 Knesset vote",
+          "summary": "The Knesset approved Eisenkot's government on Thursday evening, Dec 10. In his first remarks he said Iran still poses a grave threat, that the war continues on several fronts, and pledged a state inquiry into October 7 and legislation to expand military service.",
+          "source": "Ynet News",
+          "date": "2026-12-10",
+          "url": "https://ynetnews.com/article/sy9fswug7e"
+        },
+        {
+          "title": "House votes 213–208 to direct US forces out of the Iran war without congressional approval",
+          "summary": "Four Republicans (Massie, Davidson, Fitzpatrick, Mace) joined Democrats on the war-powers resolution, the fourth House passage since the war began Feb 28. It sets no withdrawal deadline and does not cut funding; the White House opposes it.",
+          "source": "Al Jazeera / Reuters",
           "date": "2026-12-11",
-          "url": "https://rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown"
+          "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans"
         },
         {
           "title": "Ukraine: at least 25 killed in strike on Zaporizhzhia buses; Trump cites holiday truce windows",
@@ -165,6 +165,13 @@
           "source": "Monitor the Situation",
           "date": "2026-12-11",
           "url": "https://monitor-the-situation.com/brief/2026-12-11"
+        },
+        {
+          "title": "Senate clears stopgap 82–14, avoiding a shutdown; government funded through March 19",
+          "summary": "The Senate sent the House-passed continuing resolution (344–74 in the House) to President Trump late Friday, hours before funding lapsed; he was expected to sign it. It also gives full-year funding for VA, legislative branch and military construction, with no Iran war restrictions.",
+          "source": "Roll Call",
+          "date": "2026-12-11",
+          "url": "https://rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown"
         },
         {
           "title": "EU ambassadors agree 22nd Russia sanctions package; about €3bn approved for Ukraine",
@@ -181,25 +188,11 @@
           "url": "https://monitor-the-situation.com/brief/2026-12-11"
         },
         {
-          "title": "Maryland declares emergency after cyberattacks hit state government websites",
-          "summary": "Several states shut government websites, and unemployment portals in more than 20 states were reported targeted. No attribution was given in the report.",
-          "source": "Monitor the Situation",
-          "date": "2026-12-11",
-          "url": "https://monitor-the-situation.com/brief/2026-12-11"
-        },
-        {
           "title": "Cuba: NYT reports US pressing leaders to accept exile or face military action",
           "summary": "According to a New York Times report summarized by World in Summary, Washington is pressing Cuba's leadership to leave; the island's oil imports have been cut off for nearly a year. The claim rests on that report and has not been confirmed by officials in the source.",
           "source": "World in Summary (NYT)",
           "date": "2026-12-11",
           "url": "https://www.worldinsummary.com/editions/2026-12-11/"
-        },
-        {
-          "title": "Japan approves ¥66.3tn five-year defence plan; South Korea impeaches chief justice",
-          "summary": "Japan's plan is worth about $410bn. South Korea's National Assembly voted 169–0 to impeach Chief Justice Jo Hee-de, with the opposition PPP boycotting.",
-          "source": "Monitor the Situation / 10 Things",
-          "date": "2026-12-11",
-          "url": "https://monitor-the-situation.com/brief/2026-12-11"
         }
       ]
     },
@@ -207,8 +200,15 @@
       "name": "Sports",
       "items": [
         {
-          "title": "Broncos (9–3, 1st AFC West) at Jets Sun Dec 13, 12:00 pm CT on CBS",
-          "summary": "Denver's final injury report is light; Uwazurike is listed questionable only because his activation from injured reserve is expected Saturday. The Broncos waived WR Lil'Jordan Humphrey on Thursday, opening a roster spot.",
+          "title": "Broncos (9–3, tied 1st AFC West with Kansas City) at Jets (4–8) Sun Dec 13, 12:00 pm CT on CBS",
+          "summary": "Denver has won 7 of its last 8 and is 3–3 on the road; New York has won two straight. Kickoff is at MetLife Stadium and the Broncos are 3-point favourites, per AP.",
+          "source": "AP via La Nación",
+          "date": "2026-12-11",
+          "url": "https://www.lanacion.com.ar/usa/broncos-have-won-7-of-past-8-games-and-face-a-refreshed-jets-team-that-has-a-2-game-winning-streak-nid10122026/"
+        },
+        {
+          "title": "Broncos final injury report: Uwazurike questionable only pending IR activation; Humphrey waived",
+          "summary": "Denver's final report for the Jets game is light. Uwazurike is listed questionable because his activation from injured reserve is expected Saturday, and WR Lil'Jordan Humphrey was waived Thursday.",
           "source": "Broncos Wire via Yahoo Sports",
           "date": "2026-12-11",
           "url": "https://sports.yahoo.com/nfl/articles/broncos-release-final-injury-report-212507225.html"
@@ -228,11 +228,11 @@
           "url": "https://www.si.com/nfl/commanders/onsi/commanders-texans-final-injury-report-week-14"
         },
         {
-          "title": "Next Gen ATP Finals semifinals: Landaluce vs Sakamoto, Blanch vs Kumstat",
-          "summary": "On Dec 11 top seed Martin Landaluce beat Federico Cina 4-3(9), 4-0, 4-3 to finish 3–0, and Darwin Blanch beat Joel Schwaerzler 4-1, 2-4, 4-3(5), 4-3(5) to qualify. Rei Sakamoto beat Moise Kouame and Jan Kumstat (3–0) beat Pierluigi Basile; the event in Reggio Calabria ends Dec 13.",
-          "source": "ATP Tour",
-          "date": "2026-12-11",
-          "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-results"
+          "title": "Next Gen ATP Finals semifinals Saturday: Landaluce vs Sakamoto (12:00 pm CT), Kumstat vs Blanch (not before 1:30 pm CT)",
+          "summary": "Group winners Martin Landaluce and Jan Kumstat both went 3–0; Darwin Blanch took the last semifinal place by beating Joel Schwaerzler 4-1, 2-4, 4-3(5), 4-3(5). The final in Reggio Calabria is Sunday Dec 13, not before 10:00 am CT; semifinal results were not yet posted when this was compiled.",
+          "source": "Tennis Race / ATP Tour",
+          "date": "2026-12-12",
+          "url": "https://www.tennisrace.ai/next-gen-atp-finals-2026"
         }
       ]
     }
