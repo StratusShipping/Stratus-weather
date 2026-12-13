@@ -1,47 +1,54 @@
 {
-  "updated": "2026-12-13T05:59:00-06:00",
+  "updated": "2026-12-13T12:58:00-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
       "items": [
         {
-          "title": "Week 49 TCEs: LR2 TC1 about $313k/day, LR1 TC5 about $210k/day; MR TC12 up 9.2% to $39,934/day",
-          "summary": "ETI's delayed week 49 outlook puts TC1 (MEG–Japan LR2) at WS 1,065.63 and TC5 (LR1) at WS 1,008.57, both slightly firmer on the week. On MRs, TC17 eased 1.98% to $116,414/day. VLCC TD3C slipped 53 points to WS 981.88 (about $1.04m/day TCE). Figures are ETI's assessments.",
-          "source": "ETI Tanker Market Weekly Outlook",
-          "date": "2026-12-09",
-          "url": "https://etint.substack.com/p/eti-tmwo-week-49-2026-delayed-report"
+          "title": "Week 50: MR earnings up about 35%, VLCCs down 8% to about $278,500/day",
+          "summary": "Nortilus' weekly update for the week to Dec 10 has MR earnings up roughly 35% and Suezmaxes up 25%, while VLCC earnings eased 8% to about $278,500/day. Listed product tanker shares gained 7.1% on the week; it notes attacks have shifted toward the Fujairah anchorage.",
+          "source": "Nortilus Weekly Market Update",
+          "date": "2026-12-11",
+          "url": "https://nortilus.substack.com/p/weekly-market-update-week-50"
         },
         {
-          "title": "Titan Wind discloses $320–350m order for six 74,000 dwt LR1s from a Greek owner",
-          "summary": "The Shenzhen-listed group's yard Nantong Changfeng will deliver the LR1s in 2028–2029; the buyer was not named. The order comes days after chairman Yan Junxu was released from detention, and brings Titan Wind's disclosed tanker orders to 14 firm plus two options in under five months.",
+          "title": "d'Amico fixes two MR2s on period; 2027 cover now 44% at $25,549/day",
+          "summary": "d'Amico International Shipping chartered out two MR2s, one for about 12 months and one for about two years; hire rates were not disclosed. Its 2027 coverage stands at 44% of days at an average $25,549/day TCE, with about 8% of 2028 covered at $25,393/day.",
+          "source": "Splash247",
+          "date": "2026-12-10",
+          "url": "https://splash247.com/damico-fixes-tanker-pair-on-bumper-rates/"
+        },
+        {
+          "title": "Ernst Russ secures 10-year DekaBank financing for four 18,500 dwt IMO II chemical tankers",
+          "summary": "The Hamburg owner's four IMO II newbuilds at Wuhu Shipyard deliver in 2027, each with at least five years of employment; terms were not disclosed. Two further sister ships carry minimum three-year Cargill charters.",
+          "source": "Splash247",
+          "date": "2026-12-10",
+          "url": "https://splash247.com/ernst-russ-locks-in-financing-for-chinese-tanker-newbuilds/"
+        },
+        {
+          "title": "Hamburg's CST orders two 49,900 dwt MRs at CIMC SOE; MR newbuild benchmark at $52.5m",
+          "summary": "Chemikalien Seetransport booked two MR tankers at Nantong CIMC Sinopacific for delivery in Q4 2028 and Q1 2029; the price was not disclosed. Clarksons' mid-November MR newbuild price was $52.5m, about 8% higher year on year.",
+          "source": "Splash247",
+          "date": "2026-12-07",
+          "url": "https://splash247.com/germanys-cst-books-mr-tanker-pair-in-china/"
+        },
+        {
+          "title": "India lets state refiners charter China- and Hong Kong-linked tankers; US sanctions Baranskyi network",
+          "summary": "A Dec 7 finance ministry memo allows Indian Oil, BPCL and HPCL to hire China/HK-linked ships for Middle East crude, LPG and LNG for six months or until the Hormuz crisis ends. Separately, the US sanctioned a network linked to Viktor Baranskyi, including Allied Chartering and the tankers Salute Legend and Hao Fan.",
+          "source": "Splash247",
+          "date": "2026-12-09",
+          "url": "https://splash247.com/hormuz-crisis-forces-india-to-turn-to-chinese-tankers/"
+        },
+        {
+          "title": "Titan Wind discloses $320–350m order for six 74,000 dwt LR1s",
+          "summary": "The Chinese group reported an order for six LR1 product tankers from a Greek owner, valued at $320–350m.",
           "source": "Splash247",
           "date": "2026-12-10",
           "url": "https://splash247.com/titan-wind-bags-350m-tanker-order-days-after-chairmans-release/"
         },
         {
-          "title": "Itochu-led consortium agrees to buy BW Epic Kosan, 48-ship pressurised gas and ethylene carrier fleet",
-          "summary": "Itochu (45%), Iino Lines (25%) and a Tokyo Century/Shoei Kisen vehicle (15% each) will take all shares; the price was not disclosed. The fleet includes 16 ethylene-capable ships, J. Lauritzen is selling its 36% stake, and closing is expected in Q1 2027 subject to approvals.",
-          "source": "Splash247",
-          "date": "2026-12-11",
-          "url": "https://splash247.com/japanese-consortium-strikes-deal-to-buy-bw-epic-kosan/"
-        },
-        {
-          "title": "S&P: Humpuss buys 2006-built 11,243 dwt chemical tanker Sinar Agra for $7.15m",
-          "summary": "Indonesia's Humpuss Maritim bought the oil/chemical tanker from Samudera Shipping through its unit Hutama Trans Kencana (IDR131.38bn). Samudera agreed in October to sell it and sister Sinar Busan (11,277 dwt) for $14.5m combined.",
-          "source": "Splash247",
-          "date": "2026-12-11",
-          "url": "https://splash247.com/humpuss-buys-samudera-tanker/"
-        },
-        {
-          "title": "Sweden lifts detention of sanctioned MR Jin Hui after seven months off Trelleborg",
-          "summary": "The Swedish Transport Agency released the 2009-built, 46,105 dwt tanker after verifying a new Cameroon registration; it was boarded in May over a suspected false Syrian flag. EU and UK sanctions on the ship remain in place.",
-          "source": "Splash247",
-          "date": "2026-12-10",
-          "url": "https://splash247.com/shadow-fleet-tanker-cleared-to-leave-sweden/"
-        },
-        {
-          "title": "IACS pushes revised Common Structural Rules for tankers and bulkers to January 2032",
-          "summary": "The rules will be adopted on Jan 1, 2029 and take effect Jan 1, 2032, instead of July 2029. Wave loads will be based on 30 years of weather data and about 17bn AIS records; IACS says more steel will not necessarily be needed. Owner and yard consultation continues.",
+          "title": "IACS defers revised Common Structural Rules for tankers and bulkers to January 2032",
+          "summary": "Classification societies pushed back the overhaul of construction rules for oil tankers and bulk carriers, which now apply to ships contracted from January 2032.",
           "source": "Splash247",
           "date": "2026-12-10",
           "url": "https://splash247.com/overhaul-of-tanker-and-bulker-construction-rules-pushed-back-to-2032/"
@@ -52,46 +59,39 @@
       "name": "Shipping, Ports & Security",
       "items": [
         {
-          "title": "US asks owners and traders to send more tankers through Hormuz",
-          "summary": "At a two-day CENTCOM meeting in London with more than 100 industry representatives, Energy Secretary Chris Wright said more ships are needed while Iran is firing on vessels. Officials said flows were near prewar levels; other reporting puts traffic about 80% below prewar, so the picture is disputed.",
-          "source": "gCaptain (Bloomberg)",
-          "date": "2026-12-12",
-          "url": "https://gcaptain.com/us-wants-more-oil-tankers-through-strait-of-hormuz/"
+          "title": "Hormuz: IRGC says five tankers hit mines on Dec 13 — not independently verified",
+          "summary": "IRGC Navy statements said three tankers struck mines overnight and two more later on Sunday, saying they used 'unauthorised' routes under US escort. No ship names, flags or casualties were given; Reuters could not verify the claims and CENTCOM had not commented. Earlier in the week CENTCOM said the strait was clear of mines.",
+          "source": "GSM Global News (citing Reuters)",
+          "date": "2026-12-13",
+          "url": "https://gsmglobalnews.com/article/d20261213-hormuzfive1.html"
         },
         {
-          "title": "Hormuz: IRGC says tanker off Khasab hit a mine; not independently verified",
-          "summary": "After a vessel was struck about 15 nm northeast of Khasab on Dec 11, the IRGC claimed on Dec 12 that a tanker hit a mine; CTP-ISW could not verify it. CENTCOM says it had redirected 170 commercial vessels under the US blockade of Iran as of Dec 11.",
-          "source": "Critical Threats / UNI",
-          "date": "2026-12-12",
-          "url": "https://www.criticalthreats.org/analysis/iran-update-december-12-2026"
+          "title": "Hormuz transits fall to 9 on Dec 12; about 211 ships waiting",
+          "summary": "ShipFinder counted 9 crossings on Dec 12, down from 13 the day before. Another tracker reports about 211 vessels waiting and daily transiting deadweight near 1.6m tonnes versus a usual 10.3m. The Financial Times reported the US is weighing air cover off Fujairah; no decision has been announced.",
+          "source": "Daily News Egypt",
+          "date": "2026-12-13",
+          "url": "https://africa.dailynewsegypt.com/strait-of-hormuz-traffic-fujairah/"
         },
         {
-          "title": "Iran says ships calling at Israel from Jan 1 face a two-year Hormuz ban",
-          "summary": "Tehran's Persian Gulf Strait Authority said any vessel calling at an Israeli port from January 1 will be barred from transiting Hormuz for two years; ships with Israeli ownership, charter or cargo links are already barred. Secretary of State Rubio urged G20 members to oppose Iran's actions against shipping.",
+          "title": "JMIC raises Gulf of Oman threat level to 'substantial'; US urges owners to resume Hormuz transits",
+          "summary": "At CENTCOM's London forum, US officials asked owners to send more ships through Hormuz but ruled out more military support. JMIC lifted the Gulf of Oman threat from moderate to substantial, with Hormuz still 'severe'. Qatar's LNG carrier Umm Slal was damaged in an attack and two Fujairah-bound tankers turned away.",
           "source": "Splash247",
-          "date": "2026-12-11",
-          "url": "https://splash247.com/iran-threatens-two-year-hormuz-ban-for-ships-calling-at-israel/"
+          "date": "2026-12-10",
+          "url": "https://splash247.com/washington-urges-shipowners-to-take-more-risks-in-hormuz/"
         },
         {
-          "title": "Egypt's Sidi Kerir terminal resumes crude loadings after idle spell since Nov 30",
-          "summary": "One tanker loaded about 700,000 bbl for Trieste on Dec 10 and three more, including two VLCCs of about 2m bbl each, were at the buoys on Dec 11, with about 18 empty tankers waiting. About 20–30m bbl of Iraqi oil had been delayed.",
-          "source": "gCaptain (Bloomberg)",
-          "date": "2026-12-11",
-          "url": "https://gcaptain.com/oil-loading-resumes-at-key-mediterranean-port-for-saudi-crude/"
+          "title": "Fujairah/Khor Fakkan anchorages: string of tanker strikes Dec 4–7",
+          "summary": "Ships hit include tankers anchored east of Fujairah and Dibba (Dec 4), Desh Viraat and Nave Andromeda (Dec 5; three seafarers hospitalised), one off Khor Fakkan (Dec 6) and LNG carrier Umm Slal off Khasab (Dec 7). UKMTO and JMIC logged unidentified projectiles; there is no independent attribution. Windward counted six ships hit in nine days.",
+          "source": "Global Oil Shock",
+          "date": "2026-12-10",
+          "url": "https://globaloilshock.com/en/news/oil-price-week-50-2026/"
         },
         {
-          "title": "Red Sea: Houthi drones hit Yemen coast guard HQ in Aden; missiles intercepted over Saudi Arabia",
-          "summary": "Three drones struck the coast guard headquarters in Aden, killing at least 3 and injuring 7. Saudi air defences intercepted two missiles and two drones on Dec 11; the Houthis did not claim that attack.",
-          "source": "Critical Threats",
-          "date": "2026-12-12",
-          "url": "https://www.criticalthreats.org/analysis/iran-update-december-12-2026"
-        },
-        {
-          "title": "LA–Long Beach: ILWU Local 26 watchmen ratify four-year contract",
-          "summary": "About 250 watchmen at terminals handling more than half the complex's cargo ratified the deal, which includes wage and pension increases and keeps employer-paid healthcare. Final wage figures were not disclosed; the previous contract expired in July 2025.",
-          "source": "gCaptain",
-          "date": "2026-12-11",
-          "url": "https://gcaptain.com/la-long-beach-port-watchmen-ratify-four-year-labor-deal/"
+          "title": "Houthis claim strikes on Jeddah port and Saudi pipeline; Iran sets two-year ban for Israel-linked ships",
+          "summary": "The Houthis said they hit Riyadh, Jeddah port and an East-West pipeline pumping station; AP could not verify the claims. Iran's strait authority said vessels linked to Israeli ports will be barred from Hormuz for two years from the start of 2027.",
+          "source": "Gulf News",
+          "date": "2026-12-13",
+          "url": "https://gulfnews.com/world/gulf/middle-east-conflict-irgc-warns-us-after-downing-another-drone-houthis-claim-saudi-attacks-1.500781835"
         }
       ]
     },
@@ -100,45 +100,38 @@
       "items": [
         {
           "title": "Stocks (Fri Dec 11 close, latest session): S&P 500 7,066.17 (+0.28%), Dow 48,993.88 (−0.31%), Nasdaq 23,587.96 (+1.09%)",
-          "summary": "Friday's partial rebound followed Thursday's 2.9% S&P drop (Dow −1,586 points). For the week the S&P 500 fell 3.2%, the Dow 3.5% and the Nasdaq 2.5%, as the Fed's rate increase, AI funding concerns and lower oil weighed. VIX closed near 23.3. Markets reopen Monday Dec 14.",
-          "source": "Eastern Herald / VistaP Global",
+          "summary": "Technology rose 1.2% while energy fell 4.9% as oil dropped. For the week, the S&P 500 lost 3.16%, the Dow 3.48% and the Nasdaq 2.48%; the Russell 2000 fell 4.57%. Markets reopen Monday Dec 14.",
+          "source": "STL.News (citing Reuters)",
           "date": "2026-12-11",
-          "url": "https://easternherald.com/market/sp-500-today-december-12-2026"
+          "url": "https://www.stl.news/stock-market-closing-report-december-11-2026/"
         },
         {
-          "title": "Oil (Dec 11 settle): Brent $84.77 (−$5.41, −6%), WTI $77.20 (−$4.71)",
-          "summary": "WTI ended at its lowest since early August. AAA put the US gasoline average at $3.45/gal on Friday, about 49 cents below a month earlier.",
-          "source": "US News America / VistaP Global",
+          "title": "Oil (Dec 11 settle): Brent $84.77 (−$5.41, −6.0%), WTI $77.20 (−$4.71, −5.75%)",
+          "summary": "Both benchmarks lost more than 7% on the week (Brent −7.49%, WTI −7.16%), which the report attributed to hopes of an easing in the Iran conflict. The Brent–WTI spread was $7.57; Brent settled at its lowest since August.",
+          "source": "EnergyNow",
           "date": "2026-12-11",
-          "url": "https://usnewsamerica.com/the-morning-briefing-december-12-2026/"
+          "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
         },
         {
-          "title": "Fed raised rates 25 bp on Dec 9 to 4.00–4.25%; 10-year yield ends week at 4.88%",
-          "summary": "The 12–0 decision came with projections for two more quarter-point increases in 2027. The 10-year Treasury yield fell about 5 bp on Friday to 4.881%, its lowest since Nov 25.",
-          "source": "US News America / Eastern Herald",
+          "title": "Fed raised rates 25 bp to 4.00–4.25% on Dec 9; November CPI 3.7% y/y",
+          "summary": "November CPI, released Dec 10, was −0.1% month on month and 3.7% year on year. The 10-year Treasury yield ended the week at 4.88%, down from 5.01% a week earlier; the 2-year was 4.74%.",
+          "source": "STL.News / The Company Chronicle",
           "date": "2026-12-11",
-          "url": "https://usnewsamerica.com/the-morning-briefing-december-12-2026/"
+          "url": "https://thecompanychronicle.com/story/weekend-brief-december-12-2026"
         },
         {
-          "title": "IEA trims 2027 oil surplus forecast to 2.5m b/d from 3.8m b/d",
-          "summary": "The agency cut 2027 supply by 1.3m b/d to 106.9m b/d (Saudi −700,000 b/d, Russia −300,000 b/d) and raised 2027 demand growth to 2.18m b/d. It expects 2026 demand to fall 2.7m b/d and says rebuilding inventories could take until 2028.",
-          "source": "gCaptain (Reuters)",
+          "title": "Dollar index 105.51, yen at 161.38 per dollar; US natural gas $3.97",
+          "summary": "Friday's snapshot: DXY 105.506 (−0.16%), EUR/USD 1.0785, USD/JPY 161.382 (−0.15%). US natural gas futures were near $3.97 (−0.08%).",
+          "source": "Trading Economics",
           "date": "2026-12-11",
-          "url": "https://gcaptain.com/world-oil-market-to-see-smaller-surplus-in-2027/"
+          "url": "https://tradingeconomics.com/articles/12112026162654.htm"
         },
         {
-          "title": "Asia led global losses on Dec 11: Kospi −5.36%, Nikkei −3.76%; Europe lower",
-          "summary": "Closes on Dec 11: Nikkei 225 57,564.61, Kospi 5,064.32, Hang Seng 22,227.40 (−0.88%), STOXX 600 643.67 (−0.64%), FTSE 100 10,790.92 (−0.79%), DAX 25,315.60 (−1.13%). India's Sensex rose 0.91% to 84,605.19.",
-          "source": "Eastern Herald",
-          "date": "2026-12-11",
-          "url": "https://easternherald.com/market/sp-500-today-december-12-2026"
-        },
-        {
-          "title": "Broadcom fiscal Q4 revenue $35.44bn, up 97%; AI revenue outlook raised",
-          "summary": "AI revenue was $22.3bn and the company lifted its fiscal 2027 AI revenue forecast to $125bn from $115bn. The shares rose 8.72% on Dec 11.",
-          "source": "US News America",
+          "title": "Week ahead: ECB and BoE decide Dec 17, BoJ Dec 18; US PPI and retail sales due",
+          "summary": "US PPI is due Tue Dec 15 and November retail sales Wed Dec 16 (both 8:30 am ET; 7:30 CT), with jobless claims and housing starts Thursday. Earnings: Oracle Mon Dec 14 after the close; Micron and Nike Thu Dec 17.",
+          "source": "The Company Chronicle",
           "date": "2026-12-12",
-          "url": "https://usnewsamerica.com/the-morning-briefing-december-12-2026/"
+          "url": "https://thecompanychronicle.com/story/weekend-brief-december-12-2026"
         }
       ]
     },
@@ -146,46 +139,46 @@
       "name": "World",
       "items": [
         {
-          "title": "Israel: Eisenkot government in office; police clear pro-Netanyahu protest in Tel Aviv",
-          "summary": "Gadi Eisenkot's government, installed by a 58–50 Knesset vote, named Ron Prosor ambassador to Washington. Police arrested 24 people and 5 officers were hurt clearing protesters from the Ayalon Highway; Netanyahu calls himself the next prime minister.",
-          "source": "Times of Israel",
+          "title": "Ukraine: Trump says Putin agreed to two holiday ceasefires and a prisoner exchange",
+          "summary": "The announced pauses run Dec 31–Jan 2 and Jan 6–8. Separately, Putin said Russia took more than 8,100 sq km of Ukraine in 2026; the Institute for the Study of War puts Russian gains this year at 83 sq km.",
+          "source": "AP via NewsBreak / Al Jazeera",
           "date": "2026-12-12",
-          "url": "https://www.timesofisrael.com/liveblog-december-12-2026/"
+          "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
         },
         {
-          "title": "US government funded through March 19 after Senate passes stopgap",
-          "summary": "The Senate approved the continuing resolution on Dec 11 and sent it to the president, avoiding a shutdown. Separately, GOP defections in the House blocked debate on the defense bill and a surveillance-law renewal.",
-          "source": "US News America / Boston Report",
+          "title": "Serbia: explosions at Prva Iskra explosives plant kill at least 11, injure over 1,700",
+          "summary": "The blasts hit the factory near Belgrade on Dec 12.",
+          "source": "AP via NewsBreak",
           "date": "2026-12-12",
-          "url": "https://thebostonreport.com/2026/12/12/morning-briefing-december-12-2026"
+          "url": "https://www.newsbreak.com/baytobaynews-com-1733089/5066103491910-ap-top-stories-digest"
         },
         {
-          "title": "Ukraine: Trump says Putin agreed to two short holiday ceasefires and a 3,404-person prisoner swap",
-          "summary": "After a Dec 11 call, Trump said truces would run Dec 31–Jan 2 and Jan 6–8, with each side releasing 1,702 prisoners; Moscow's confirmation was not reported. A car bomb in central Kyiv killed four, including Brig. Gen. Serhii Sirchenko. The UN Security Council meets on Ukraine on Dec 14.",
-          "source": "US News America / APA",
+          "title": "Belgian Prime Minister Bart De Wever resigns over budget deadlock",
+          "summary": "De Wever stepped down on Dec 12 after his coalition failed to agree a budget.",
+          "source": "AP via NewsBreak",
           "date": "2026-12-12",
-          "url": "https://usnewsamerica.com/the-morning-briefing-december-12-2026/"
+          "url": "https://www.newsbreak.com/baytobaynews-com-1733089/5066103491910-ap-top-stories-digest"
         },
         {
-          "title": "G20 summit opens Dec 14 in Miami; China confirms Xi will attend",
-          "summary": "Leaders meet Dec 14–15 at Trump National Doral in Miami, with Xi Jinping's attendance confirmed by Beijing.",
-          "source": "US News America",
+          "title": "US: Senate passes stopgap funding most agencies to March 19; G20 meets at Doral, Miami, Dec 14–15",
+          "summary": "The Senate vote on Dec 11 avoided a government shutdown. President Trump hosts G20 leaders in Miami on Monday and Tuesday.",
+          "source": "AP via NewsBreak",
           "date": "2026-12-12",
-          "url": "https://usnewsamerica.com/the-morning-briefing-december-12-2026/"
+          "url": "https://www.newsbreak.com/baytobaynews-com-1733089/5066103491910-ap-top-stories-digest"
         },
         {
-          "title": "South Korea's National Assembly votes 169–4 to impeach Chief Justice Cho Hee-dae",
-          "summary": "The motion now goes to the Constitutional Court for a ruling.",
-          "source": "Boston Report",
+          "title": "Yemen: strike on Houthi-run prison in Saada kills 57",
+          "summary": "AP reported the death toll from the Dec 12 strike in northern Yemen.",
+          "source": "AP via NewsBreak",
           "date": "2026-12-12",
-          "url": "https://thebostonreport.com/2026/12/12/morning-briefing-december-12-2026"
+          "url": "https://www.newsbreak.com/baytobaynews-com-1733089/5066103491910-ap-top-stories-digest"
         },
         {
-          "title": "EU long-term budget talks for 2028–2034 pushed to late January",
-          "summary": "Leaders deferred negotiations on the next seven-year budget; a Ukraine air-defence coalition meets in Paris on Dec 16.",
-          "source": "Boston Report",
+          "title": "Spain: Carles Puigdemont returns after nine years abroad and is not arrested",
+          "summary": "The former Catalan leader re-entered Spain on Dec 12.",
+          "source": "AP via NewsBreak",
           "date": "2026-12-12",
-          "url": "https://thebostonreport.com/2026/12/12/morning-briefing-december-12-2026"
+          "url": "https://www.newsbreak.com/baytobaynews-com-1733089/5066103491910-ap-top-stories-digest"
         }
       ]
     },
@@ -193,25 +186,25 @@
       "name": "Sports",
       "items": [
         {
-          "title": "Broncos (9–3, tied 1st AFC West with Kansas City) at Jets (4–8) today, 12:00 pm CT on CBS",
-          "summary": "Denver won 41–10 over Miami last week and sits a game behind Buffalo (10–2) for the AFC's top seed. Kickoff at MetLife Stadium.",
-          "source": "CBS Sports (AP)",
-          "date": "2026-12-11",
-          "url": "https://www.cbssports.com/nfl/news/broncos-chase-afcs-top-seed-in-road-matchup-with-jets"
+          "title": "Broncos (9–3) at Jets (4–8) — kicked off 12:00 pm CT on CBS",
+          "summary": "Game in progress at the time of this update; the final score will appear in the next refresh.",
+          "source": "FOX Sports",
+          "date": "2026-12-13",
+          "url": "https://www.foxsports.com/nfl/week-14-denver-broncos-vs-new-york-jets-dec-13-2026-game-boxscore-11315"
         },
         {
-          "title": "Texans (5–7) at Commanders (5–6–1) today, 12:00 pm CT",
-          "summary": "Houston lost 13–10 at Pittsburgh last Sunday and is three games behind Jacksonville in the AFC South, two out of the last wild card with five games left. Out: OTs Trent Brown and Aireontae Ersery, WR Kayshon Boutte, LB Jake Hansen; WR Tank Dell questionable; RB David Montgomery on IR. Washington QB Jayden Daniels is cleared to start.",
-          "source": "Field Level Media",
-          "date": "2026-12-12",
-          "url": "https://fieldlevelmedia.com/nfl/texans-commanders-clash-with-fading-playoff-hopes/"
+          "title": "Texans (5–7) at Commanders (5–6–1) — kicked off 12:00 pm CT on CBS",
+          "summary": "Game in progress at Northwest Stadium, Landover, at the time of this update.",
+          "source": "FOX Sports",
+          "date": "2026-12-13",
+          "url": "https://www.foxsports.com/nfl/week-14-houston-texans-vs-washington-commanders-dec-13-2026-game-boxscore-11313"
         },
         {
-          "title": "Next Gen ATP Finals final today: Landaluce vs Blanch in Reggio Calabria",
-          "summary": "Top seed Martín Landaluce beat Rei Sakamoto 4–0, 3–4(4), 4–2, 4–3(4) and fifth seed Darwin Blanch beat Jan Kumstat 1–4, 4–1, 4–3(7), 4–2 in Saturday's semifinals. Blanch is the lowest-ranked finalist in the event's history.",
+          "title": "Landaluce wins Next Gen ATP Finals, beating Blanch 4-0, 4-2, 3-4(4), 4-2",
+          "summary": "The 20-year-old Spanish top seed went unbeaten in Reggio Calabria and earned $540,000; he is the second Spanish champion after Carlos Alcaraz in 2021. American Darwin Blanch, ranked No. 150, was runner-up.",
           "source": "ATP Tour",
-          "date": "2026-12-12",
-          "url": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-results"
+          "date": "2026-12-13",
+          "url": "https://www.atptour.com/en/news/landaluce-blanch-next-gen-atp-finals-2026-final-sunday"
         }
       ]
     }
