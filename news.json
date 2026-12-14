@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T05:59:00-06:00",
+  "updated": "2026-12-14T12:54:00-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
@@ -26,6 +26,13 @@
           "url": "https://www.shipuniverse.com/news/sixteen-year-old-tanker-nearly-doubles-its-daily-charter-rate-to-38000/"
         },
         {
+          "title": "MR2 sale and purchase: 2020-built Great Epsilon sold at auction for $45.1m, about 26% below VV value",
+          "summary": "VesselsValue's Dec 10 report records Navig8's 49,300 dwt MR2 Great Epsilon (New Times, 2020) sold at auction for $45.1m against a $60.84m valuation, and the 2006-built 47,000 dwt Chase Ocean sold for $23.0m (value $20.5m). MR2 and Aframax values were broadly stable; the 15,000 dwt 2009-built Super Infinity went for $9.0m.",
+          "source": "Hellenic Shipping News (VesselsValue)",
+          "date": "2026-12-10",
+          "url": "https://www.hellenicshippingnews.com/weekly-vessel-valuations-report-december-10-2026/"
+        },
+        {
           "title": "Kpler: Atlantic MR rates firm — TC14 USG–UKC at $11.74/bbl, TC2 at $3.35/bbl",
           "summary": "In its Dec 4 weekly, Kpler had TC14 US Gulf–UK Continent up $2.07 to $11.74/bbl and TC2 UKC–USAC up $0.49 to $3.35/bbl, while TC11 Korea–Singapore fell $0.63 to $2.37/bbl. TD25 USG–UKC Aframax rose $4.37 to $19.07/bbl, with record November PADD3 Aframax loadings of 2.4 mb/d.",
           "source": "Kpler",
@@ -45,25 +52,25 @@
       "name": "Shipping, Ports & Security",
       "items": [
         {
+          "title": "Another outbound tanker hit near Limah, Oman; Captain Leon's 19 crew confirmed safe",
+          "summary": "UKMTO reported a projectile struck an outbound tanker 11 nm NE of Limah early on Dec 14, starting a fire; no casualties were reported and the vessel was not identified. India confirmed the 49,999 dwt Captain Leon, also struck on Nov 20, was hit again on Dec 11 with all 19 Indian crew safe. The IMO tally stood at 157 incidents and 27 seafarer deaths before these two strikes.",
+          "source": "Splash247",
+          "date": "2026-12-14",
+          "url": "https://splash247.com/no-respite-for-tankers-in-hormuz/"
+        },
+        {
+          "title": "Iran says five tankers hit mines in Hormuz; CENTCOM says no ships struck mines in the recognised lanes",
+          "summary": "The IRGC's Dec 13 claim could not be independently verified, and no vessel names were given. Separately, Iran has said ships calling at Israeli ports from Jan 1 will be barred from Hormuz transits for two years.",
+          "source": "Splash247",
+          "date": "2026-12-14",
+          "url": "https://splash247.com/no-respite-for-tankers-in-hormuz/"
+        },
+        {
           "title": "JMIC: Hormuz threat level 'severe'; about 182 ships waiting east of the strait",
           "summary": "JMIC's Dec 13 advisory rates the Strait of Hormuz severe and the Arabian Gulf, Gulf of Oman, Gulf of Aden and southern Red Sea substantial. US-facilitated Hormuz transits averaged about 32 per day on Dec 10–12, down from 35, against a 2025 baseline near 138 per day; it counts 219 confirmed vessel incidents since March 1 and notes its transit figures do not fully reconcile.",
           "source": "JMIC / UKMTO",
           "date": "2026-12-13",
           "url": "https://www.ukmto.org/-/media/ukmto/products/update-122-jmic-advisory-13-dec.pdf"
-        },
-        {
-          "title": "Tanker Captain Leon struck near Khasab; FOS Mercury guards return fire off Aden",
-          "summary": "On Dec 11 the outbound tanker Captain Leon was hit by an unidentified projectile about 15 nm NE of Khasab, Oman; the crew was reported safe. The same day a skiff with five people approached the tanker FOS Mercury about 60 nm SW of Aden and the armed guard returned fire; crew and ship were safe. JMIC counts four tankers struck in Hormuz since Dec 1.",
-          "source": "JMIC / UKMTO",
-          "date": "2026-12-13",
-          "url": "https://www.ukmto.org/-/media/ukmto/products/update-122-jmic-advisory-13-dec.pdf"
-        },
-        {
-          "title": "Iran claims five tankers hit by mines in Hormuz; US Central Command calls it false",
-          "summary": "Iran's IRGC Navy said five tankers struck mines in the strait on Sunday; US Central Command rejected the claim. The reports have not been independently verified.",
-          "source": "The National",
-          "date": "2026-12-14",
-          "url": "https://thenationalnews.com/business/energy/2026/12/14/oil-prices-today-hormuz-attacks"
         },
         {
           "title": "US asks owners and traders to send more tankers through Hormuz",
@@ -73,11 +80,18 @@
           "url": "https://gcaptain.com/us-wants-more-oil-tankers-through-strait-of-hormuz/"
         },
         {
-          "title": "Asia–US container rates ease from mid-2022 highs; schedule reliability at 20%",
-          "summary": "ICIS puts Asia–US West Coast rates at $6,382–6,995/FEU and East Coast at $7,386–9,525/FEU; Freightos has the West Coast down 9% and East Coast down 6% on the week, while the SCFI rose 3.03%. Xeneta puts December transpacific reliability at 20%, down from 50% in March.",
-          "source": "ICIS",
-          "date": "2026-12-11",
-          "url": "https://www.icis.com/explore/resources/news/2026/12/11/11245490/asia-us-container-rates-continue-falling-liquid-tanker-rates-ex-us-gulf-stable-to-higher/"
+          "title": "Black Sea: two Turkish-controlled ships hit by drones; Russia claims strikes on four ships near Odesa",
+          "summary": "The roro Mira and containership Aurelia, carrying citrus to Russia, returned to Turkey under their own power; three crew on Mira had minor injuries and Turkish union DGD-SEN called for voyages to stop. Russia's claim that the Odesa-area ships carried military cargo is unverified. Ukraine confirmed a strike on Novatek's Ust-Luga condensate complex, a port averaging 842,000 b/d of exports this year.",
+          "source": "Splash247",
+          "date": "2026-12-14",
+          "url": "https://splash247.com/black-sea-shipping-takes-another-pounding/"
+        },
+        {
+          "title": "Suez container transits at about 74% of pre-crisis levels; nine ships waiting at LA/Long Beach",
+          "summary": "Xeneta estimates Suez container traffic at roughly 74% of pre-2023 levels, and Drewry warns shifting arrivals are causing short-term congestion at European ports. Flexport's ocean transit indicator reached 44.4 days in November, the longest since August 2022; Long Beach posted its best November on record.",
+          "source": "gCaptain (Bloomberg)",
+          "date": "2026-12-13",
+          "url": "https://gcaptain.com/global-trade-chases-ai-demand-with-suez-transits-nearing-normal/"
         }
       ]
     },
@@ -92,32 +106,46 @@
           "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
         },
         {
-          "title": "Oil (Mon Dec 14, 09:19 UAE time): Brent $85.88 (+1.2%), WTI $78.01 (+1.1%)",
-          "summary": "Crude recovered part of Friday's drop, when Brent fell about 6% to a four-month low and WTI about 5.75%, as attacks around Hormuz continued. US natural gas figures were not available from today's sources.",
-          "source": "The National",
+          "title": "Monday midday (12:30 pm ET Dec 14): major US index ETFs down 0.8–0.9%",
+          "summary": "SPY was down 0.8% at $699.61, QQQ down 0.9% and DIA down 0.9%, with only utilities and real estate higher; financials fell 1% and technology 1.1%. Benzinga cited concerns over AI funding, Iran tensions and high rates. Closing levels for Monday were not yet available.",
+          "source": "Benzinga",
           "date": "2026-12-14",
-          "url": "https://thenationalnews.com/business/energy/2026/12/14/oil-prices-today-hormuz-attacks"
+          "url": "https://www.benzinga.com/markets/market-summary/26/12/64135249/stock-market-today-wall-street-sinks"
         },
         {
-          "title": "10-year Treasury at about 4.90%; dollar index 105.50 after a seventh weekly gain; yen at 161.4",
-          "summary": "Saxo's Monday brief has the US 10-year at 4.903% after a 14 bp fall last week, EUR/USD at 1.0782 and USD/JPY at 161.41 near a four-month high, with intervention risk flagged. Reuters notes markets price about an 80% chance of a Fed hike in January.",
-          "source": "Saxo Morning Brew / Reuters",
+          "title": "Oil (Mon Dec 14, intraday): Brent $85.89 (+1.3%), WTI $78.21 (+1.4%)",
+          "summary": "Crude recovered from Friday's four-month lows after reported Houthi attacks on Saudi targets, including Jeddah port and a pipeline pumping station, and the disputed Hormuz mine claims. Brent lost 7.5% last week. US natural gas figures were not available from the sources checked.",
+          "source": "TipRanks / Reuters via Finwire",
           "date": "2026-12-14",
-          "url": "https://home.saxo/en-ch/content/articles/morning-brew/morning-brew-december-14-2026-14122026"
+          "url": "https://www.tipranks.com/news/stock-market-today-dec-14-markets-struggle-for-direction-after-last-weeks-losses"
         },
         {
-          "title": "Asia Monday: Nikkei +2.1% to 58,771.65, Kospi +1.2% to 5,126.04; US futures up about 0.5%",
-          "summary": "Hang Seng +0.4% to 22,308.25 and Shanghai +0.4% to 3,643.27 in early trade, led by technology shares. S&P 500 futures were up about 0.55% and Nasdaq futures 0.4%. The BoJ Tankan showed large manufacturers' sentiment at its highest since 1991.",
-          "source": "IOL (AFP) / Reuters via AOL",
+          "title": "Rates: 10-year Treasury about 4.90%, 2-year 4.78%; markets price ~80% chance of a January Fed hike",
+          "summary": "The Fed raised its benchmark rate by a quarter point last Wednesday to 4.25%, and Governor Waller said Friday core inflation remains above target. The 2s10s spread is its narrowest in two years. Producer prices are due Tuesday and November retail sales Wednesday.",
+          "source": "Benzinga / Reuters via Finwire",
           "date": "2026-12-14",
-          "url": "https://iol.co.za/business/economy/2026-12-14-oil-prices-ease-as-asian-stocks-rally-with-technology-shares-leading-regional-gains/"
+          "url": "https://www.benzinga.com/markets/market-summary/26/12/64135249/stock-market-today-wall-street-sinks"
         },
         {
-          "title": "Week ahead: US retail sales Dec 16; ECB, BoE and Norges Bank Dec 17; BoJ Dec 18",
-          "summary": "The ECB, BoE and BoJ are each expected to raise rates 25 bp, with the BoE seen as the closest call. Earnings include Oracle (Mon) and Micron and Nike (Thu); US jobless claims and import prices are due Thursday and Michigan sentiment Friday.",
-          "source": "Saxo Morning Brew",
+          "title": "FX: dollar at 161.92 yen, a four-month high; euro $1.0762 (−0.18%)",
+          "summary": "The euro is near its weakest since March 2025 ahead of Thursday's ECB decision; the ECB, BoE and BoJ are each expected to raise rates 25 bp this week. Gold was down about 1% at $3,693/oz.",
+          "source": "Reuters via Finwire",
           "date": "2026-12-14",
-          "url": "https://home.saxo/en-ch/content/articles/morning-brew/morning-brew-december-14-2026-14122026"
+          "url": "https://finwire.io/news/stock-markets-news/premarket-us-global-stocks-rise-ahead-of-busy-week-of-central-bank-meetings"
+        },
+        {
+          "title": "Energy deals: BP sells North Sea business to Serica for up to $3.6bn; Baker Hughes unit to Expro for $3.5bn",
+          "summary": "BP gets $2.45bn upfront plus up to $1.15bn contingent for ETAP, Glen Lyon, Clair and Clair Ridge (about 80,000 boe/d); Serica takes on decommissioning and closing is expected by end-2027. Baker Hughes agreed to sell its subsea and onshore pressure-control division to Expro for $1.925bn cash plus about 47% of Expro's stock.",
+          "source": "Splash247 / Oninvest",
+          "date": "2026-12-14",
+          "url": "https://splash247.com/bp-strikes-3-6bn-deal-to-sell-north-sea-business-to-serica/"
+        },
+        {
+          "title": "Asia and Europe Monday: Nikkei +1.9%, Hang Seng +0.5%, Stoxx 600 +0.25%",
+          "summary": "Topix rose 0.96%, Shanghai 0.10% and Kospi about 1.3%. Oracle reports fiscal Q2 after Monday's close (consensus EPS $1.82, revenue about $21.3bn); Micron and Nike report Thursday.",
+          "source": "TipRanks / Reuters via Finwire",
+          "date": "2026-12-14",
+          "url": "https://www.tipranks.com/news/stock-market-today-dec-14-markets-struggle-for-direction-after-last-weeks-losses"
         }
       ]
     },
@@ -132,18 +160,25 @@
           "url": "https://www.dailykos.com/stories/2026/12/13/800141792/community/overnight-news-digest-december-13-2026/"
         },
         {
-          "title": "China: magnitude 5.8 earthquake in Gansu kills at least 39",
-          "summary": "The quake struck Huining county, Baiyin, at 05:13 local time on Dec 14 at a depth of 10 km. Dozens were injured and snow is hampering rescue work.",
-          "source": "Daily Kos digest (citing BBC)",
-          "date": "2026-12-14",
-          "url": "https://www.dailykos.com/stories/2026/12/13/800141792/community/overnight-news-digest-december-13-2026/"
-        },
-        {
           "title": "G20 summit opens at Doral, Florida; Trump to host Xi on Tuesday",
           "summary": "Trump plans to sign a trade deal with Vietnam during the summit, and talks on a similar deal with India are progressing. Putin is due to join remotely; Ukraine's Zelenskiy was not invited. Britain holds the G20 presidency in 2027.",
           "source": "Reuters (via Devdiscourse)",
           "date": "2026-12-13",
           "url": "https://www.devdiscourse.com/article/international/4020547-reuters-world-news-summary"
+        },
+        {
+          "title": "Belgium: Prime Minister De Wever resigns after coalition fails to agree 2027 budget",
+          "summary": "Bart De Wever stepped down on Saturday when his five-party coalition could not reach agreement on next year's budget.",
+          "source": "Reuters (via Devdiscourse)",
+          "date": "2026-12-13",
+          "url": "https://www.devdiscourse.com/article/international/4020638-reuters-world-news-summary"
+        },
+        {
+          "title": "China: magnitude 5.8 earthquake in Gansu kills at least 39",
+          "summary": "The quake struck Huining county, Baiyin, early on Dec 14 at a depth of about 10 km; the BBC (via Daily Kos) reports at least 39 dead, while Reuters cited GFZ at magnitude 5.6. Snow is hampering rescue work.",
+          "source": "Daily Kos digest (citing BBC)",
+          "date": "2026-12-14",
+          "url": "https://www.dailykos.com/stories/2026/12/13/800141792/community/overnight-news-digest-december-13-2026/"
         },
         {
           "title": "Ukraine reports Russian strikes on critical infrastructure in six regions",
@@ -160,18 +195,11 @@
           "url": "https://www.devdiscourse.com/article/international/4020547-reuters-world-news-summary"
         },
         {
-          "title": "Serbia explosives plant blasts: death toll rises to 14",
-          "summary": "About 240 people remain in hospital after Saturday's explosions at the state-owned Prva Iskra plant near Belgrade. The cause is unclear and the case has been passed to organised-crime prosecutors.",
+          "title": "Serbia blasts: 14 dead, more than 1,700 injured; Canada–India trade pact concluded",
+          "summary": "The explosions at the Baric explosives plant near Belgrade damaged hundreds of homes, and authorities have not ruled out sabotage. Separately, Canada and India concluded a CEPA on Dec 12 cutting or removing tariffs on 95% of bilateral trade.",
           "source": "Reuters (via Devdiscourse)",
-          "date": "2026-12-13",
-          "url": "https://www.devdiscourse.com/article/international/4020547-reuters-world-news-summary"
-        },
-        {
-          "title": "Canada and India conclude trade agreement covering 95% of bilateral trade",
-          "summary": "Prime Ministers Carney and Modi concluded a Comprehensive Economic Partnership Agreement in Ottawa that reduces or removes tariffs on 95% of trade between the two countries.",
-          "source": "Reuters (via Devdiscourse)",
-          "date": "2026-12-12",
-          "url": "https://www.devdiscourse.com/article/international/4020547-reuters-world-news-summary"
+          "date": "2026-12-14",
+          "url": "https://www.devdiscourse.com/article/international/4020638-reuters-world-news-summary"
         }
       ]
     },
@@ -186,9 +214,9 @@
           "url": "https://abcnews.com/Sports/wireStory/bo-nix-sparks-frantic-late-rally-broncos-stun-138891982"
         },
         {
-          "title": "Commanders 22, Texans 19 (OT): Houston falls to 5–8",
-          "summary": "Washington won on a 35-yard overtime field goal by D. Stevens after Ka'imi Fairbairn made five field goals for Houston. C.J. Stroud was 32 of 50 for 254 yards, 1 TD and 1 INT; Washington's Jacory Croskey-Merritt ran for 130 yards. Houston's AFC South position was not confirmed in the sources checked.",
-          "source": "theScore / NFL.com",
+          "title": "Commanders 22, Texans 19 (OT): Houston 5–8, second in AFC South",
+          "summary": "Washington won on a 35-yard overtime field goal after Ka'imi Fairbairn made five for Houston; C.J. Stroud was 32 of 50 for 254 yards, 1 TD, 1 INT. Houston (two straight losses) trails Jacksonville (8–4) and leads Indianapolis (4–9) and Tennessee (2–11), per FOX Sports standings.",
+          "source": "theScore / FOX Sports",
           "date": "2026-12-13",
           "url": "https://www.thescore.com/nfl/event/140772"
         },
