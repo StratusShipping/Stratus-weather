@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T05:59:55-06:00",
+  "updated": "2026-12-15T12:59:35-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
@@ -26,6 +26,20 @@
           "url": "https://www.thedcn.com.au/news/baltic-exchange-weekly-report-11-december-2026"
         },
         {
+          "title": "Centrofin named as owner behind six 74,000 dwt LR1 newbuildings in China",
+          "summary": "The order at Titan Wind's Nantong yard unit is worth $320m–350m, or about $53m–58m per ship, against a $63.3m benchmark for panamax tankers in South Korea. Delivery is in 2028 and 2029. Centrofin also ordered six 114,000 dwt LR2s there in August for $420m–480m.",
+          "source": "Splash247",
+          "date": "2026-12-15",
+          "url": "https://splash247.com/centrofin-steps-up-tanker-expansion-with-lr1-sextet/"
+        },
+        {
+          "title": "Crude tankers: Persian Gulf–Asia rates at a three-month low; tanker shares fell Monday",
+          "summary": "TokenPost reports that more available ships lowered rates, which remain above pre-conflict levels; it gave no current figure. On Dec 14, Okeanis Eco Tankers closed down 7.5%, DHT 6.6% and Frontline 6.5%, per Kalkine, with no company news to explain the moves.",
+          "source": "TokenPost / Kalkine",
+          "date": "2026-12-15",
+          "url": "https://tokenpost.com/news/investing/75449"
+        },
+        {
           "title": "MARAD bars new Tanker Security Program entries built in arms-embargoed countries",
           "summary": "The rule took effect Dec 14 and covers new voluntary tanker agreement enrollments, new operating agreements and replacement ships; tankers already enrolled may stay. Further limits on repair, charter, financing and insurance are planned, with comments due Jan 13, 2027 (docket MARAD-2026-1453).",
           "source": "gCaptain",
@@ -38,20 +52,6 @@
           "source": "Smart Maritime Network",
           "date": "2026-12-14",
           "url": "https://smartmaritimenetwork.com/2026/12/14/odfjell-to-deploy-voyage-optimisation-tech-across-core-fleet"
-        },
-        {
-          "title": "Icon Energy to take 1.7% stake in entity buying a 2012-built, 50,000 dwt product tanker",
-          "summary": "The Nasdaq-listed Greek dry bulk owner will pay from existing cash and expects to close by the end of December. The vessel's name and price were not disclosed.",
-          "source": "Wisevoter (citing Splash247)",
-          "date": "2026-12-14",
-          "url": "https://wisevoter.com/world/2026/12/14/icon-energy-product-tanker-stake"
-        },
-        {
-          "title": "US Gulf chemical tanker spot rates steady to firmer; USG–Brazil up at the low end",
-          "summary": "ICIS reports USG–Brazil rates rose at the low end of the range, USG–ARA was unchanged with tight space, and USG–Asia was steady with contract volumes dominating. USG–India enquiry was limited; methanol accounted for most fixtures. No per-route $/mt figures were published.",
-          "source": "ICIS",
-          "date": "2026-12-11",
-          "url": "https://www.icis.com/explore/resources/news/2026/12/11/11245490/asia-us-container-rates-continue-falling-liquid-tanker-rates-ex-us-gulf-stable-to-higher/"
         }
       ]
     },
@@ -59,18 +59,25 @@
       "name": "Shipping, Ports & Security",
       "items": [
         {
-          "title": "Hormuz: 51,371 dwt tanker Acers reported on fire and abandoned; another tanker struck by a projectile",
-          "summary": "UKMTO reported both incidents. The 2006-built Acers was identified by maritime analysts, not officials; the second, unnamed ship can proceed under its own power with all crew accounted for. The IMO also reported damage on Sunday to the Kuwait-flagged VLCC Al Siddeeq.",
-          "source": "Splash247",
+          "title": "Hormuz: Qatari LNG carrier Al Kharsaah damaged on Monday; bulk carrier also struck",
+          "summary": "Nakilat said its ship was hit while transiting and no crew were hurt; it did not say who was responsible. UKMTO reported an outbound LNG tanker hit 11 nm west of Khasab with an engine-room fire, and an outbound bulk carrier struck 17 nm northeast of Khasab, crew status unconfirmed. Al Kharsaah is the third Nakilat ship hit in about six weeks.",
+          "source": "Reuters via Business Recorder / The Defense Post",
+          "date": "2026-12-15",
+          "url": "https://www.brecorder.com/news/40453741/lng-tanker-hit-in-strait-of-hormuz-iran-says-two-tankers-struck-naval-mines"
+        },
+        {
+          "title": "Tanker Acers (51,371 dwt) on fire and abandoned in Hormuz; Iran's mine claims remain unverified",
+          "summary": "The 2006-built ship was identified by maritime security firm Vanguard Tech after a UKMTO report on Dec 14. Iran said on Monday that eight tankers had hit mines and on Tuesday reported two tankers on fire after striking mines; US Central Command says the recognised lanes are free of mines.",
+          "source": "Splash247 / Reuters",
           "date": "2026-12-15",
           "url": "https://splash247.com/tankers-remain-in-the-firing-line-in-hormuz/"
         },
         {
-          "title": "Iran now claims eight tankers hit mines; CENTCOM says recognised lanes are mine-free",
-          "summary": "The claim follows an earlier one of five on Sunday, and the scale has not been independently verified. Separately, two of 11 Indian crew are missing after an attack off Oman on Sunday on the UAE-flagged dhow Emirates 5; three were hospitalised.",
-          "source": "Splash247",
-          "date": "2026-12-15",
-          "url": "https://splash247.com/tankers-remain-in-the-firing-line-in-hormuz/"
+          "title": "Houston Ship Channel: overnight closures at the Beltway 8 bridge to start in early January 2027",
+          "summary": "No vessels may pass under the bridge during construction closures, which are likely to last 8–10 hours each. Moran Shipping expects the pattern to continue for 6–7 months, with changes possible for weather.",
+          "source": "ENGINE via Manifold Times / Moran Shipping",
+          "date": "2026-12-11",
+          "url": "https://manifoldtimes.com/news/engine-americas-bunker-fuel-availability-outlook-10-dec-2026"
         },
         {
           "title": "Houston Ship Channel deep-draft visits up 8% through November; Project 11 user fee approved",
@@ -78,6 +85,13 @@
           "source": "Port Houston (Business Wire)",
           "date": "2026-12-14",
           "url": "https://www.marketminute.com/article/bizwire-2026-12-14-december-2026-meeting-port-houston-advances-planning-for-future-houston-ship-channel-improvements"
+        },
+        {
+          "title": "IMO, ILO and UN human rights office form a seafarers coordination group",
+          "summary": "The group was announced on Dec 14 at the opening of the IMO's Maritime Safety Committee in London, which runs through Dec 18. The IMO had recorded 150 attacks in the Gulf and Hormuz this year, with 26 seafarer deaths, as of Dec 2.",
+          "source": "gCaptain",
+          "date": "2026-12-14",
+          "url": "https://gcaptain.com/un-establishes-new-group-to-protect-seafarers-caught-in-armed-conflicts/"
         },
         {
           "title": "Ukraine grain exports: USDA cuts 2026/27 forecast by 5.3m tonnes in two months",
@@ -92,13 +106,6 @@
           "source": "Splash247",
           "date": "2026-12-14",
           "url": "https://splash247.com/hapag-lloyd-sweetens-4-2bn-zim-deal-with-german-state-backing/"
-        },
-        {
-          "title": "Panama Canal: southern waits above seven days; maximum draft drops to 49 ft from Dec 27",
-          "summary": "Kpler data as of Dec 11 also shows a VLGC ship-to-ship transfer on Dec 6–8, the first near the canal since September. A ship-agent report of a Neopanamax slot sold for about $3.0m is unverified. November was the driest on record there.",
-          "source": "Kpler",
-          "date": "2026-12-11",
-          "url": "https://www.kpler.com/blog/vlgc-sts-transfer-resurfaces-near-panama-canal-as-congestion-grows"
         }
       ]
     },
@@ -113,11 +120,25 @@
           "url": "https://krmg.com/2026/12/14/how-major-us-stock-indexes-fared-monday-12-14-2026/"
         },
         {
-          "title": "Oil (Mon Dec 14 settle): Brent $84.78 (+$0.01), WTI $77.52 (+0.4%)",
-          "summary": "Prices held near Friday's lows, the weakest since August, as Gulf supply incidents offset forecasts of a 2027 surplus. OPEC reported Saudi output fell more than 10% in November. Brent was around $84.93 early Tuesday.",
-          "source": "Reuters via AsiaOne",
+          "title": "Tuesday midday (11:50 am ET Dec 15): S&P 500 6,957.83 (−0.4%), Dow 48,010.18 (−1.0%), Nasdaq 23,363.42 (+0.2%)",
+          "summary": "Early gains faded by about 11 am ET, although Oracle rose after its results. The 10-year Treasury yield was about 4.86%. These are intraday levels, not closes.",
+          "source": "Yahoo Finance",
           "date": "2026-12-15",
-          "url": "https://www.asiaone.com/money/oil-steady-near-4-month-lows-forecasts-oil-surplus"
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-slips-sp-500-and-nasdaq-pare-gains-as-oracle-stock-rises-bitcoin-drops-154553516.html"
+        },
+        {
+          "title": "Producer prices fell 0.1% in November; core rose 0.4% against a 0.2% forecast",
+          "summary": "The headline index was up 5.7% from a year earlier, below the 6% forecast, with gasoline down 15.6% on the month. Excluding food, energy and trade services, prices rose 0.4% on the month and 4.9% on the year.",
+          "source": "Quartz",
+          "date": "2026-12-15",
+          "url": "https://qz.com/wholesale-prices-november-core-inflation-ppi-121526"
+        },
+        {
+          "title": "Oil: Brent $82.86 (−2.3%), WTI $75.81 (−2.2%) at 11:57 am ET Tuesday",
+          "summary": "On Monday Dec 14, Brent settled at $84.78 (+$0.01) and WTI at $77.52 (+0.4%). Brent was on course for its lowest close since Aug 6. The IEA now sees a 2027 surplus of 2.5 mb/d, down from 3.8 mb/d; EIA stock data are due Wednesday.",
+          "source": "PiQ Markets / Invezz",
+          "date": "2026-12-15",
+          "url": "https://piqmarkets.com/story/brent-falls-2-3-to-82-86-as-demand-worries-outweigh-shipping-threats"
         },
         {
           "title": "US natural gas: January Henry Hub settled at $3.939/MMBtu on Mon Dec 14",
@@ -127,11 +148,11 @@
           "url": "https://gasalpha.com/hh-price"
         },
         {
-          "title": "Rates: 10-year Treasury 4.86%, 2-year 4.72% on Dec 14, each down 2 basis points",
-          "summary": "The Fed's target range is 4.00%–4.25% after its Dec 9 quarter-point increase. November producer prices are due Tuesday at 7:30 am CT and retail sales Wednesday at the same time; the ECB and Bank of England decide Thursday and the Bank of Japan on Friday.",
-          "source": "Whatever Signal",
-          "date": "2026-12-14",
-          "url": "https://whateversignal.substack.com/p/whatever-signal-closing-wrap-monday-57b"
+          "title": "Rates and dollar: Fed at 4.00%–4.25%; ECB and Bank of England decide Thursday, Bank of Japan Friday",
+          "summary": "The 10-year Treasury yielded 4.863% and the 30-year 5.255% at 9:58 am ET Tuesday. The dollar index was 105.90 after reaching a 21-month high earlier in the day. November retail sales are due Wednesday at 7:30 am CT.",
+          "source": "JournalArta / Whatever Signal",
+          "date": "2026-12-15",
+          "url": "https://journalarta.com/en/2026/12/15/sp-500-slips-as-hot-core-producer-prices-keep-rate-pressure-in-focus/"
         },
         {
           "title": "Oracle fiscal Q2: revenue $22.1bn (+38%), adjusted EPS $2.04 versus $1.89 consensus",
@@ -139,20 +160,6 @@
           "source": "Investing.com via Yahoo Finance",
           "date": "2026-12-14",
           "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-climbs-q2-earnings-215354095.html"
-        },
-        {
-          "title": "Dollar firm Tuesday: about 161.81 yen, euro near $1.07, sterling near $1.283",
-          "summary": "The yen is around a four-month low ahead of this week's central bank meetings. Spot gold was up 0.9% at about $3,698/oz. Figures are from Tuesday morning, before the US open.",
-          "source": "Reuters via Finwire",
-          "date": "2026-12-15",
-          "url": "https://finwire.io/news/stock-markets-news/premarket-european-shares-retreat-as-ai-doubts-linger-us-dollar-firms"
-        },
-        {
-          "title": "Europe Tuesday morning: Stoxx 600 down 0.8%, DAX down 1%",
-          "summary": "The CAC 40, FTSE 100 and IBEX 35 were each about 0.7% lower, with technology shares weaker after Oracle's results. These are intraday moves on Dec 15.",
-          "source": "Investing.com",
-          "date": "2026-12-15",
-          "url": "https://za.investing.com/news/stock-market-news/european-shares-fall-on-fresh-ai-headwinds-from-oracle-earnings-4628576"
         }
       ]
     },
@@ -160,18 +167,46 @@
       "name": "World",
       "items": [
         {
-          "title": "Trump announces Russia–Ukraine ceasefire for Dec 24–26 at G20 summit in Doral",
-          "summary": "Zelenskyy confirmed the ceasefire, and Russia's Defense Ministry said strikes across Ukraine would be halted. Another outlet, GSM Global, reports that Russia set out three 48-hour pauses, also covering the New Year and Orthodox Christmas. Putin addressed the summit by video.",
-          "source": "ABC News",
-          "date": "2026-12-14",
-          "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178"
+          "title": "Russia and Ukraine begin the war's largest prisoner exchange",
+          "summary": "Each side returned 500 prisoners in Belarus on Tuesday in a first stage mediated by the US and UAE, and more are due Wednesday. Trump gave the planned total as 1,702 from each side. Three 48-hour holiday ceasefires have also been announced, the first on Dec 24–26.",
+          "source": "Al Jazeera / AP",
+          "date": "2026-12-15",
+          "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
         },
         {
-          "title": "Kuwait confirms drone attack; Iran's IRGC says it targeted Ali Al Salem air base",
-          "summary": "Kuwait's Foreign Ministry condemned the Dec 14 attack and blamed Iran. US–Iran talks remain stalled despite a memorandum signed in June. Houthi forces also reported attacks on Saudi military, oil and transport sites.",
+          "title": "G20: Trump and Xi to dine in Doral on Tuesday evening; US–China trade truce expires Jan 10",
+          "summary": "It is their fourth meeting this year. US officials said they expect no announcements but hope the truce will be extended.",
           "source": "ABC News",
+          "date": "2026-12-15",
+          "url": "https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363"
+        },
+        {
+          "title": "Trump says he is working on a deal to send US crude to China",
+          "summary": "China has not confirmed talks. A cargo would be the first in nearly two years; chartering a 2-million-barrel ship for the voyage costs about $30m, compared with $4m–20m in the early 2020s.",
+          "source": "gCaptain (Bloomberg)",
           "date": "2026-12-14",
-          "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
+          "url": "https://gcaptain.com/trump-eyes-restart-of-u-s-oil-shipments-to-china-as-high-tanker-rates-pose-hurdle/"
+        },
+        {
+          "title": "India: at least 50 miners trapped after coal mine explosion in West Bengal",
+          "summary": "The blast occurred late Sunday at the Chinakuri No 3 colliery. A state minister said five workers had been brought out, two of them dead. Rescuers have had no contact with those trapped, and a preliminary inquiry points to methane.",
+          "source": "Al Jazeera",
+          "date": "2026-12-15",
+          "url": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast"
+        },
+        {
+          "title": "Colombia cuts diplomatic ties with Cuba and Nicaragua",
+          "summary": "President Abelardo de la Espriella announced the decision on Monday and gave both countries' diplomats 24 hours to leave. Neither government had responded at the time of the report.",
+          "source": "Al Jazeera",
+          "date": "2026-12-15",
+          "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave"
+        },
+        {
+          "title": "Japan plans 66.3 trillion yen ($410bn) of defence spending over five years",
+          "summary": "The plan under Prime Minister Sanae Takaichi is 54% larger than the previous one. Sources told Reuters that Japan will delay replacing four Aegis destroyers.",
+          "source": "Reuters (via Devdiscourse)",
+          "date": "2026-12-15",
+          "url": "https://www.devdiscourse.com/article/international/4021440-reuters-world-news-summary"
         },
         {
           "title": "China: death toll from Gansu earthquake rises to at least 62",
@@ -179,34 +214,6 @@
           "source": "ABC News",
           "date": "2026-12-14",
           "url": "https://abcnews.com/International/54-magnitude-earthquake-china-leaves-37-dead-88/story?id=138896237"
-        },
-        {
-          "title": "G20 trade: US and Vietnam sign deal; US–India interim talks described as substantially concluded",
-          "summary": "Vietnam is to drop tariffs on nearly all US goods and buy $2.6bn of US farm products, according to Trump. The US Trade Representative says the India agreement is not yet signed. Trump is due to dine with Xi in Doral on Tuesday.",
-          "source": "GSM Global / ABC News",
-          "date": "2026-12-15",
-          "url": "https://gsmglobalnews.com/article/d20261215-g20slot6-hard1.html"
-        },
-        {
-          "title": "UK attributes June cyberattack on its energy sector to Russia's FSB",
-          "summary": "Prime Minister Andy Burnham said Russian responsibility was almost certain, and Britain sanctioned the FSB's Center 16 unit.",
-          "source": "Daily Kos digest (citing The Guardian, Kyiv Independent)",
-          "date": "2026-12-14",
-          "url": "https://www.dailykos.com/stories/2026/12/14/800142154/community/overnight-news-digest/"
-        },
-        {
-          "title": "US Supreme Court declines challenges to Ten Commandments classroom laws",
-          "summary": "The court gave no reasoning on Monday, leaving in place a Fifth Circuit ruling that allows the Texas and Louisiana laws requiring displays in public schools.",
-          "source": "Yahoo News",
-          "date": "2026-12-14",
-          "url": "https://www.yahoo.com/news/politics/article/supreme-court-declines-to-hear-challenge-to-ten-commandments-displays-in-public-schools-153643189.html"
-        },
-        {
-          "title": "Israel's government votes to open state inquiry into October 7, 2023 failures",
-          "summary": "The vote comes under new Prime Minister Gadi Eisenkot, who took office after a 58–50 Knesset vote with 11 abstentions.",
-          "source": "Just Security (citing Reuters)",
-          "date": "2026-12-14",
-          "url": "https://www.justsecurity.org/178661/early-edition-december-14-2026/"
         }
       ]
     },
@@ -214,18 +221,18 @@
       "name": "Sports",
       "items": [
         {
-          "title": "Jaguars beat Steelers 27–9 on Monday; a win in Houston on Sunday would clinch the AFC South",
-          "summary": "Jacksonville is 9–4 and the Texans are 5–8, second in the division, after Houston's 22–19 overtime loss at Washington on Dec 13. Texans–Jaguars is Sun Dec 20 at noon CT in Houston.",
-          "source": "ESPN",
-          "date": "2026-12-14",
-          "url": "https://www.espn.com/nfl/recap/_/gameId/401873123"
+          "title": "Texans (5–8) host Jaguars (9–4) Sunday at noon CT; Trevor Lawrence in concussion protocol",
+          "summary": "The Jaguars quarterback entered the protocol on Monday after their 27–9 win over Pittsburgh. Houston is second in the AFC South after a 22–19 overtime loss at Washington on Dec 13, and a Jacksonville win on Dec 20 would clinch the division.",
+          "source": "NBC Sports via Yahoo Sports / ESPN",
+          "date": "2026-12-15",
+          "url": "https://sports.yahoo.com/fantasy/articles/nfl-week-15-injury-report-170945051.html"
         },
         {
-          "title": "Texans: guard Ed Ingram (ankle) and tackle Blake Fisher hurt at Washington",
-          "summary": "Ingram left early in the fourth quarter and did not return. Tackles Aireontae Ersery and Trent Brown (finger surgery) were already out, so Nate Thomas and Braden Smith could start at tackle against Jacksonville.",
-          "source": "Athlon Sports via Yahoo Sports",
-          "date": "2026-12-14",
-          "url": "https://sports.yahoo.com/nfl/articles/problems-arise-again-texans-o-160851195.html"
+          "title": "Texans injuries: four offensive linemen listed as questionable",
+          "summary": "ESPN lists tackles Trent Brown, Aireontae Ersery and Blake Fisher (hamstring) and guard Ed Ingram (ankle). Tight end Marlin Klein is being evaluated for a concussion, and running back David Montgomery (foot) is on injured reserve.",
+          "source": "ESPN",
+          "date": "2026-12-15",
+          "url": "https://www.espn.ph/nfl/team/injuries/_/name/hou/houston-texans"
         },
         {
           "title": "Broncos 10–3 and first in AFC West; Jonathon Cooper's ankle still being assessed",
@@ -233,6 +240,13 @@
           "source": "Broncos Wire via Yahoo Sports",
           "date": "2026-12-14",
           "url": "https://sports.yahoo.com/nfl/articles/broncos-injuries-jonathon-cooper-injured-150110837.html"
+        },
+        {
+          "title": "Tennis: Cruz Hewitt, Popyrin and Storm Hunter receive Australian Open wild cards",
+          "summary": "Hewitt, 18, is ranked No. 337; France's Moise Kouame, 17, ranked No. 135, also received one. Main-draw play begins Jan 17. Jannik Sinner is out after iliotibial band surgery, and 2025 champion Madison Keys is not on the entry list.",
+          "source": "Tennis Now / Tennis Majors",
+          "date": "2026-12-14",
+          "url": "https://tennisnow.com/hewitt-kouame-headline-latest-australian-open-wild-cards/"
         },
         {
           "title": "Tennis: Martin Landaluce wins Next Gen ATP Finals, beating Darwin Blanch 4–0, 4–3, 3–4, 4–2",
