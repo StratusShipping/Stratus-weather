@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-18T05:59:41-06:00",
+  "updated": "2026-12-18T12:59:39-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
       "items": [
         {
-          "title": "LyondellBasell Channelview: no offsite impact found, cause still under investigation",
-          "summary": "The North Plant fire burned for about six hours on Dec 16 and was declared out at 4:45 pm CT. Preliminary information points to quench oil in the ethane-to-ethylene process. The Harris County Fire Marshal has an investigator on site, flaring may continue, and no restart date has been given in the reports reviewed.",
-          "source": "KHOU via Yahoo News",
-          "date": "2026-12-17",
-          "url": "https://www.yahoo.com/news/articles/lyondellbasell-plant-fire-heres-know-113054817.html"
+          "title": "LyondellBasell Channelview: ethylene unit down after Dec 16 fire, cause not yet known",
+          "summary": "Wood Mackenzie said the OP-1 ethylene unit shut during the fire, and traders put US spot ethylene at 33 cents/lb, up from 30 cents the day before. The company says quench oil was the main fuel; finding the ignition source could take months. No injuries or offsite air impact were reported, and the reports reviewed give no restart date.",
+          "source": "PCI Magazine; Seeking Alpha via TradingView",
+          "date": "2026-12-18",
+          "url": "https://www.pcimag.com/articles/115641-what-fueled-the-six-hour-texas-chemical-plant-fire"
         },
         {
           "title": "ICIS expects US chemical tanker freight to stay firm through 2027",
@@ -17,6 +17,13 @@
           "source": "ICIS",
           "date": "2026-12-15",
           "url": "https://www.icis.com/explore/resources/news/2026/12/15/11245762/outlook-27-us-chem-tanker-freight-rates-to-remain-strong-while-asia-us-container-rates-should-fall-but-volatility-remains/"
+        },
+        {
+          "title": "US Gulf chemical tanker spot rates steady to firmer (ICIS, week to Dec 11)",
+          "summary": "The low end of the US Gulf–Brazil range moved up on tighter space and more contract nominations. US Gulf–ARA was unchanged with limited space, US Gulf–Asia was steady, and US Gulf–India was quiet with fewer methanol and MEG cargoes.",
+          "source": "ICIS",
+          "date": "2026-12-11",
+          "url": "https://www.icis.com/explore/resources/news/2026/12/11/11245490/asia-us-container-rates-continue-falling-liquid-tanker-rates-ex-us-gulf-stable-to-higher/"
         },
         {
           "title": "Product tanker owners cite MR earnings near $100,000/day in some markets",
@@ -27,7 +34,7 @@
         },
         {
           "title": "Clean rates, latest Baltic weekly available (Dec 11): TC14 WS 561, TC2 WS 257, TC1 WS 1,077",
-          "summary": "TCEs were $91,000/day on TC14 US Gulf–UKC, $28,500/day on TC2 ARA–US Atlantic Coast and $317,000/day on TC1 MEG–Japan LR2. TC21 US Gulf–Caribbean was at $2.86m, or $144,300/day. The next weekly report is due today, Dec 18.",
+          "summary": "TCEs were $91,000/day on TC14 US Gulf–UKC, $28,500/day on TC2 ARA–US Atlantic Coast and $317,000/day on TC1 MEG–Japan LR2. TC21 US Gulf–Caribbean was at $2.86m, or $144,300/day. The Dec 18 weekly report was not yet available at the time of this update.",
           "source": "Baltic Exchange (via Daily Cargo News)",
           "date": "2026-12-14",
           "url": "https://www.thedcn.com.au/news/baltic-exchange-weekly-report-11-december-2026"
@@ -38,13 +45,6 @@
           "source": "Splash247",
           "date": "2026-12-18",
           "url": "https://splash247.com/precious-shipping-ramps-up-tanker-push/"
-        },
-        {
-          "title": "Seacon orders two 7,000 dwt chemical/oil tankers in China for $41.6m",
-          "summary": "The RMB279m contract is with Qidong Jisheng Shipbuilding. Deliveries are due by the end of March and the end of October 2028.",
-          "source": "Splash247",
-          "date": "2026-12-18",
-          "url": "https://splash247.com/seacon-orders-42m-chemical-tanker-pair-in-china/"
         },
         {
           "title": "EU formally adopts 22nd Russia sanctions package; Germany considers boarding shadow-fleet ships",
@@ -59,11 +59,11 @@
       "name": "Shipping, Ports & Security",
       "items": [
         {
-          "title": "At least eight tankers hit in 24 hours, the highest one-day count of the Iran war",
-          "summary": "The count comes from unnamed maritime security sources. Ships named include the VLCC Mulberry (engine-room fire, three crew reported missing), Navig8 Prestige JKB (engine-room fire), Diamond Shine (accommodation fire, no injuries) and Mooni (damaged off Fujairah). Iran also blacklisted Sinokor's entire fleet.",
-          "source": "Splash247",
+          "title": "Gulf ship attacks at wartime high: 15 vessels hit Dec 12–18, per Orbital Risk",
+          "summary": "UKMTO verified 174 Hormuz transits in the seven days to Dec 16, about 80% below pre-conflict levels, and calls that a minimum. Orbital counts seven ships hit on Dec 16, while Reuters' security sources count at least eight tankers in 24 hours. Orbital attributes the attacks to Iran; UKMTO does not name who is responsible.",
+          "source": "gCaptain",
           "date": "2026-12-18",
-          "url": "https://splash247.com/eight-tankers-hit-as-iran-escalates-hormuz-campaign/"
+          "url": "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/"
         },
         {
           "title": "Tanker Lilac: India joins search off Djibouti as accounts differ",
@@ -71,6 +71,13 @@
           "source": "gCaptain",
           "date": "2026-12-17",
           "url": "https://gcaptain.com/india-joins-search-for-missing-crew-after-tanker-lilac-attack-off-djibouti"
+        },
+        {
+          "title": "EU naval force boards sanctioned tanker MD Miranda in Gulf of Aden",
+          "summary": "A Spanish warship carried out the Dec 16 flag check and confirmed the tanker was flagless. It had 23 crew and was allowed to continue toward Shinas, Oman. It was the operation's second such boarding this month, after Soufia 1 on Dec 1.",
+          "source": "gCaptain",
+          "date": "2026-12-18",
+          "url": "https://gcaptain.com/eu-naval-forces-board-second-sanctioned-tanker-in-gulf-of-aden/"
         },
         {
           "title": "Report: China allowed arms components to reach Houthis in return for safe tanker passage",
@@ -99,13 +106,6 @@
           "source": "Splash247",
           "date": "2026-12-17",
           "url": "https://splash247.com/savannah-advances-1-6bn-ocean-terminal-expansion/"
-        },
-        {
-          "title": "Port of Los Angeles: container removed from Maersk Yosemite after methyl bromide release",
-          "summary": "It was moved off the ship on Dec 14 under a 1,000-yard safety zone. The Coast Guard said monitoring showed the release stayed inside the container; it did not give a cause or say when the ship would resume operations.",
-          "source": "gCaptain",
-          "date": "2026-12-15",
-          "url": "https://gcaptain.com/hazardous-container-removed-from-maersk-ship-after-chemical-release-at-port-of-los-angeles/"
         }
       ]
     },
@@ -121,7 +121,7 @@
         },
         {
           "title": "Oil (Dec 17 settle): Brent $89.66 (+4.04%), WTI $81.51 (+4.05%)",
-          "summary": "The gains followed the tanker attacks in the Middle East. The prices are for February Brent and January WTI.",
+          "summary": "The gains followed the tanker attacks in the Middle East. The prices are for February Brent and January WTI. On Friday at 8:55 am CT, Brent was quoted near $89.85 and WTI near $81.45 (ValuePlays).",
           "source": "FinancialMarkets",
           "date": "2026-12-18",
           "url": "https://www.financialmarkets.com/article/brent-rose-4-as-tanker-attacks-hit-a-wartime-high-us-natural-gas-fell-more-than"
@@ -134,18 +134,18 @@
           "url": "https://www.aga.org/research-policy/resource-library/natural-gas-market-indicators-december-17-2026/"
         },
         {
-          "title": "Bank of Japan raises its policy rate to 1.50% from 1.25%",
-          "summary": "Friday's vote was 7–2 and the increase, which was expected, takes effect Dec 21. The rate is the highest in about 31 years. Japan's November inflation excluding fresh food was 2.6%, up from 2.2% in October.",
-          "source": "StockAnalysis",
+          "title": "Central banks: BoJ raises to 1.50%, ECB to 2.75%, Bank of England holds at 4.00%",
+          "summary": "Japan's quarter-point increase on Friday passed 7–2. On Thursday the ECB lifted its deposit rate by a quarter point and the Bank of England held on a 5–4 vote. The Fed last moved on Dec 9, raising its range to 4.00–4.25%.",
+          "source": "Newsquawk; ValuePlays",
           "date": "2026-12-18",
-          "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/"
+          "url": "https://www.newsquawk.com/headlines/daily-us-opening-news---18th-december-2026"
         },
         {
-          "title": "10-year Treasury yield at 4.971% on Dec 17, up 7.6 basis points",
-          "summary": "The dollar index fell about 0.5% to 106.04, with the euro at $1.0731 and the dollar at 161.53 yen. These are late-session quotes rather than official closes.",
-          "source": "The Fed Up Report",
-          "date": "2026-12-17",
-          "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-thursday-f53"
+          "title": "10-year Treasury yield ends Dec 17 near 4.99%, up about 9 basis points",
+          "summary": "The 2-year was at 4.81% and the 30-year at 5.38%. Other sources put the 10-year at 4.97% late Thursday. The dollar index was about 106.1 early Friday, with the euro near $1.072 and the dollar near 161.5 yen.",
+          "source": "ValuePlays; Newsquawk",
+          "date": "2026-12-18",
+          "url": "https://www.valueplays.net/2026/12/18/weekly-market-brief-dec-18-2026/"
         },
         {
           "title": "Micron beats estimates; shares fall about 5% after hours",
@@ -155,11 +155,11 @@
           "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-thursday-f53"
         },
         {
-          "title": "Asia and Europe: Nikkei 59,765.96 (+3.0%) and Stoxx 600 (+1.2%) on Dec 17",
-          "summary": "South Korea's Kospi rose 2.3% to 5,153.66, while Hong Kong's Hang Seng slipped 0.4% to 21,872.67. The Stoxx 600 gain was its largest since Nov 26.",
-          "source": "Saxo",
+          "title": "US consumer sentiment rises to 56.4 in December, highest since February",
+          "summary": "The University of Michigan's final reading was up from 51.5 in November and 55.7 in the preliminary estimate. One-year inflation expectations eased to 3.5% from 3.7%, and five-year to 3.2% from 3.3%.",
+          "source": "StockAnalysis",
           "date": "2026-12-18",
-          "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-18-december-2026-18122026"
+          "url": "https://stockanalysis.com/news/michigan-consumer-sentiment-final-december-2026/"
         }
       ]
     },
@@ -181,6 +181,20 @@
           "url": "https://www.cbsnews.com/news/zelenskyy-trump-russia-ukraine-war-putin-peace/"
         },
         {
+          "title": "EU leaders clear the way for Ukraine's remaining membership talks",
+          "summary": "Reuters said Hungary had been the main holdout before Wednesday's agreement. The summit conclusions look to open the remaining negotiating clusters for Ukraine and Moldova by year-end; the final two cover agriculture and environmental policy.",
+          "source": "Reuters via Yahoo News",
+          "date": "2026-12-17",
+          "url": "https://www.yahoo.com/news/articles/eu-leaders-agree-ukraine-further-002943271.html"
+        },
+        {
+          "title": "Congress passes ban on Chinese-linked vehicles; bill goes to the president",
+          "summary": "It would bar the import, manufacture and sale of vehicles and certain automotive software and hardware tied to China, Russia, Iran or North Korea for at least 15 years. A sponsor, Sen. Bernie Moreno, indicated President Trump plans to sign it, possibly Monday. China's foreign ministry criticised the bill.",
+          "source": "AP via PBS NewsHour",
+          "date": "2026-12-18",
+          "url": "https://www.pbs.org/newshour/politics/congress-votes-to-ban-chinese-vehicles-for-at-least-15-years-its-a-boon-for-us-automakers"
+        },
+        {
           "title": "Congress overrides president's veto; Epstein files bill becomes law",
           "summary": "The Senate voted 98–1 and the House 415–5 on Thursday, the first override of President Trump's second term. The law lets survivors, state attorneys general and members of Congress sue to enforce disclosure. The Justice Department signalled it may contest parts of it in court.",
           "source": "AP via PBS NewsHour",
@@ -188,25 +202,18 @@
           "url": "https://www.pbs.org/newshour/politics/epstein-files-bill-becomes-law-after-senate-and-house-swiftly-override-trumps-veto"
         },
         {
-          "title": "UK prime minister proposes replacing the House of Lords with an elected senate",
-          "summary": "Andy Burnham set out the change in a 202-page, 10-year plan. It would follow the next election, due by 2029. The Lords has more than 800 members, and its Speaker warned of risks to the constitution.",
-          "source": "AP via PBS NewsHour",
-          "date": "2026-12-17",
-          "url": "https://www.pbs.org/newshour/world/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords-before-2030"
+          "title": "Census: more people left the US than arrived in the year to July 1",
+          "summary": "It is the first such result since the 1950s. Population growth was 0.15%, the slowest on record.",
+          "source": "US Census Bureau / NYT via Just Security",
+          "date": "2026-12-18",
+          "url": "https://www.justsecurity.org/179779/early-edition-december-18-2026/"
         },
         {
-          "title": "EU fines TikTok €1.91 billion under the Digital Services Act",
-          "summary": "The European Commission said the company did not adequately address the effect of features such as infinite scroll and autoplay on users, particularly minors, and must change its design. TikTok disputes the findings and is reported to be planning an appeal.",
-          "source": "European Commission / 10 Things Global News",
-          "date": "2026-12-17",
-          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
-        },
-        {
-          "title": "Philippine Senate removes Vice President Sara Duterte and bars her from office for life",
-          "summary": "Fifteen senators voted on Thursday to convict and four to acquit. The case concerned more than 817m pesos ($12.7m) in unexplained wealth, and she denies wrongdoing. President Marcos said he would nominate a replacement soon.",
-          "source": "AP via PBS NewsHour",
-          "date": "2026-12-17",
-          "url": "https://www.pbs.org/newshour/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth"
+          "title": "Nepal's foreign minister to visit Israel after peacekeepers killed in Syria",
+          "summary": "Nepali UN peacekeepers were killed on Wednesday by an Israeli military strike in southern Syria, according to the report. Foreign Minister Shishir Khanal said he planned to travel on Dec 18.",
+          "source": "NYT via Just Security",
+          "date": "2026-12-18",
+          "url": "https://www.justsecurity.org/179779/early-edition-december-18-2026/"
         }
       ]
     },
@@ -214,32 +221,32 @@
       "name": "Sports",
       "items": [
         {
-          "title": "Texans (5–8) host Jaguars (9–4) Sunday Dec 20 at noon CT; Lawrence misses second practice",
-          "summary": "Quarterback Trevor Lawrence remains in concussion protocol. Houston is second in the AFC South after a 22–19 overtime loss at Washington on Dec 13. Jacksonville clinches the division with a win or tie.",
-          "source": "Yahoo Sports / NBC Sports",
-          "date": "2026-12-17",
-          "url": "https://sports.yahoo.com/nfl/articles/jaguars-texans-thursday-injury-updates-223004379.html"
+          "title": "Texans (5–8) host Jaguars (9–4) Sunday Dec 20 at noon CT; Lawrence ruled out",
+          "summary": "Jacksonville coach Liam Coen said Friday that Trevor Lawrence (concussion) will not play and Quinn Ewers will start. Houston is second in the AFC South after a 22–19 overtime loss at Washington on Dec 13. A Jaguars win clinches the division; Houston won the first meeting 34–31 in October.",
+          "source": "AP via News4Jax; Yahoo Sports",
+          "date": "2026-12-18",
+          "url": "https://www.news4jax.com/sports/2026/12/18/jaguars-rule-qb-trevor-lawrence-out-for-houston-game-after-concussion-on-monday-night/"
         },
         {
           "title": "Texans injury report: Ingram and Klein out of practice again Thursday",
-          "summary": "Ed Ingram (ankle) and Marlin Klein (concussion) did not take part. Trent Brown (finger) and Logan Hall (knee) returned on a limited basis, joining Tank Dell and Aireontae Ersery. Reed Blankenship practised fully.",
+          "summary": "Ed Ingram (ankle) and Marlin Klein (concussion) did not take part. Trent Brown (finger) and Logan Hall (knee) returned on a limited basis, joining Tank Dell and Aireontae Ersery. Reed Blankenship practised fully. Friday's game designations were not yet posted in the version reviewed.",
           "source": "Houston Texans",
           "date": "2026-12-17",
           "url": "https://www.houstontexans.com/news/week-15-injury-report-texans-vs-jaguars"
         },
         {
           "title": "Broncos (10–3) at Raiders (5–8) Sunday Dec 20, 3:25 pm CT; Cooper still not practising",
-          "summary": "Linebacker Jonathon Cooper (ankle) was the only Denver player not at full participation Thursday. The Broncos lead the AFC West after beating the Jets 24–22 on Dec 13, and clinch a playoff place with a win plus a Patriots loss or tie.",
+          "summary": "Linebacker Jonathon Cooper (ankle) was the only Denver player not at full participation Thursday. The Broncos lead the AFC West after beating the Jets 24–22 on Dec 13, and clinch a playoff place with a win plus a Patriots loss or tie. His game status had not been announced in the reports reviewed.",
           "source": "Denver Broncos / NBC Sports",
           "date": "2026-12-17",
           "url": "https://www.denverbroncos.com/news/injuryreport/injury-report-2-broncos-improve-to-full-participants-thursday-ahead-of-week-15-game-vs-raiders"
         },
         {
-          "title": "Tennis: Eagles and Kites win on opening day of World Tennis League in Bengaluru",
-          "summary": "The Eagles beat the Falcons 23–17 on Dec 17, with Paula Badosa defeating Ella Seidel 6–4 and Sumit Nagal winning his singles 7–6. The Kites beat the Hawks 19–16. The exhibition event ends Sunday.",
-          "source": "IANS via MENAFN",
-          "date": "2026-12-17",
-          "url": "https://menafn.com/1112133761/WTL-Season-5-Kyrgios-Bublik-Take-Spotlight-As-Aussie-Mavericks-Kites-Akrixx-Eagles-Soar-To-Victory-On-Day-1"
+          "title": "Tennis: Hawks beat Falcons on day two of World Tennis League in Bengaluru",
+          "summary": "It was the Hawks' first win. On Dec 18 Iryna Shymanovich beat Ella Seidel 6–4, Dhakshineswar Suresh beat Zizou Bergs 7–6, and Bergs and Ramanathan won the men's doubles 6–3. The exhibition event ends Sunday.",
+          "source": "IANS",
+          "date": "2026-12-18",
+          "url": "https://ianslive.in/wtl-season-5-manzi-hawks-pick-up-their-first-win-on-day-2--20261218203607"
         },
         {
           "title": "Tennis: Zverev to begin 2027 as world No. 1; Alcaraz confirmed for Barcelona",
