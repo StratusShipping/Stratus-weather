@@ -1,9 +1,16 @@
 {
-  "updated": "2026-12-18T12:59:39-06:00",
+  "updated": "2026-12-19T06:00:27-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
       "items": [
+        {
+          "title": "US sanctions 12 companies and an LPG carrier over Iranian product and petrochemical trade",
+          "summary": "The Dec 18 OFAC action covers firms in seven countries including India, Turkey, China and the UAE, plus four individuals and the Barbados-flagged Gas Concept. Nine Liberian-flagged tankers and six companies were removed from the list. Figures are from a press report; the official fact sheet could not be opened.",
+          "source": "Political.org",
+          "date": "2026-12-18",
+          "url": "https://political.org/2026/12/18/us-imposes-new-iran-related-sanctions-on-petroleum-and-petrochemical-trade-delists-nine-tankers/"
+        },
         {
           "title": "LyondellBasell Channelview: ethylene unit down after Dec 16 fire, cause not yet known",
           "summary": "Wood Mackenzie said the OP-1 ethylene unit shut during the fire, and traders put US spot ethylene at 33 cents/lb, up from 30 cents the day before. The company says quench oil was the main fuel; finding the ignition source could take months. No injuries or offsite air impact were reported, and the reports reviewed give no restart date.",
@@ -12,32 +19,18 @@
           "url": "https://www.pcimag.com/articles/115641-what-fueled-the-six-hour-texas-chemical-plant-fire"
         },
         {
-          "title": "ICIS expects US chemical tanker freight to stay firm through 2027",
-          "summary": "The main driver is a shortage of available space rather than higher volumes, with longer routings, waiting time and ship-to-ship transfers limiting prompt tonnage. Most owners think trade flows would need at least six months to normalise even if the Middle East conflict ended now.",
-          "source": "ICIS",
-          "date": "2026-12-15",
-          "url": "https://www.icis.com/explore/resources/news/2026/12/15/11245762/outlook-27-us-chem-tanker-freight-rates-to-remain-strong-while-asia-us-container-rates-should-fall-but-volatility-remains/"
+          "title": "Seacon orders two 7,000 dwt chemical/oil tankers for about $41.6m",
+          "summary": "The Hong Kong-listed owner signed with Qidong Jisheng Shipbuilding at RMB279m for the pair. Delivery is due by the end of March 2028 for the first ship and the end of October 2028 for the second. It also has four 18,500 dwt chemical carriers from a 2024 order at $32.3m each.",
+          "source": "Splash247",
+          "date": "2026-12-18",
+          "url": "https://splash247.com/seacon-orders-42m-chemical-tanker-pair-in-china/"
         },
         {
-          "title": "US Gulf chemical tanker spot rates steady to firmer (ICIS, week to Dec 11)",
-          "summary": "The low end of the US Gulf–Brazil range moved up on tighter space and more contract nominations. US Gulf–ARA was unchanged with limited space, US Gulf–Asia was steady, and US Gulf–India was quiet with fewer methanol and MEG cargoes.",
-          "source": "ICIS",
-          "date": "2026-12-11",
-          "url": "https://www.icis.com/explore/resources/news/2026/12/11/11245490/asia-us-container-rates-continue-falling-liquid-tanker-rates-ex-us-gulf-stable-to-higher/"
-        },
-        {
-          "title": "Product tanker owners cite MR earnings near $100,000/day in some markets",
-          "summary": "Hafnia gave that figure at a Dec 9 Capital Link webinar, and Scorpio said individual US Gulf MR fixtures reached about $150,000/day. Hafnia estimates ton-mile demand from Handy to LR1 is up about 10%, while vetted clean capacity is down about 5% since the start of 2026.",
-          "source": "Capital Link via Benzinga",
-          "date": "2026-12-16",
-          "url": "https://www.benzinga.com/opinion/26/12/64197738/product-tanker-market-enters-2027-with-strong-freight-rates-tight-vessel-supply"
-        },
-        {
-          "title": "Clean rates, latest Baltic weekly available (Dec 11): TC14 WS 561, TC2 WS 257, TC1 WS 1,077",
-          "summary": "TCEs were $91,000/day on TC14 US Gulf–UKC, $28,500/day on TC2 ARA–US Atlantic Coast and $317,000/day on TC1 MEG–Japan LR2. TC21 US Gulf–Caribbean was at $2.86m, or $144,300/day. The Dec 18 weekly report was not yet available at the time of this update.",
-          "source": "Baltic Exchange (via Daily Cargo News)",
-          "date": "2026-12-14",
-          "url": "https://www.thedcn.com.au/news/baltic-exchange-weekly-report-11-december-2026"
+          "title": "TP ICAP agrees to buy shipbroker IFCHOR Galbraiths",
+          "summary": "IFCHOR Galbraiths has 26 offices and had net revenues of $158m in 2025. Terms were not disclosed, and completion is expected in January 2027. TP ICAP will rename its division Energy, Commodities & Shipping.",
+          "source": "Splash247",
+          "date": "2026-12-17",
+          "url": "https://splash247.com/tp-icap-swoops-for-ifchor-galbraiths-in-major-shipbroking-takeover"
         },
         {
           "title": "Precious Shipping buys four modern MRs for $182.4m",
@@ -47,11 +40,18 @@
           "url": "https://splash247.com/precious-shipping-ramps-up-tanker-push/"
         },
         {
-          "title": "EU formally adopts 22nd Russia sanctions package; Germany considers boarding shadow-fleet ships",
-          "summary": "The package blacklists 74 more vessels and bans services to oil and gas tankers insured in Russia. Germany's interior minister said uncooperative ships could be boarded, and Berlin plans to make sailing without a valid flag a criminal offence.",
-          "source": "Splash247",
-          "date": "2026-12-18",
-          "url": "https://splash247.com/germany-threatens-shadow-fleet-boardings/"
+          "title": "Clean rates, latest Baltic weekly available (Dec 11): TC14 WS 561, TC2 WS 257, TC1 WS 1,077",
+          "summary": "TCEs were $91,000/day on TC14 US Gulf–UKC, $28,500/day on TC2 ARA–US Atlantic Coast and $317,000/day on TC1 MEG–Japan LR2. TC21 US Gulf–Caribbean was at $2.86m, or $144,300/day. These are week-old figures; the Dec 18 report could not be accessed for this update.",
+          "source": "Baltic Exchange (via Daily Cargo News)",
+          "date": "2026-12-14",
+          "url": "https://www.thedcn.com.au/news/baltic-exchange-weekly-report-11-december-2026"
+        },
+        {
+          "title": "US Gulf chemical tanker spot rates steady to firmer (ICIS, week to Dec 11)",
+          "summary": "The low end of the US Gulf–Brazil range moved up on tighter space and more contract nominations. US Gulf–ARA was unchanged with limited space, US Gulf–Asia was steady, and US Gulf–India was quiet with fewer methanol and MEG cargoes.",
+          "source": "ICIS",
+          "date": "2026-12-11",
+          "url": "https://www.icis.com/explore/resources/news/2026/12/11/11245490/asia-us-container-rates-continue-falling-liquid-tanker-rates-ex-us-gulf-stable-to-higher/"
         }
       ]
     },
@@ -59,18 +59,32 @@
       "name": "Shipping, Ports & Security",
       "items": [
         {
-          "title": "Gulf ship attacks at wartime high: 15 vessels hit Dec 12–18, per Orbital Risk",
-          "summary": "UKMTO verified 174 Hormuz transits in the seven days to Dec 16, about 80% below pre-conflict levels, and calls that a minimum. Orbital counts seven ships hit on Dec 16, while Reuters' security sources count at least eight tankers in 24 hours. Orbital attributes the attacks to Iran; UKMTO does not name who is responsible.",
-          "source": "gCaptain",
-          "date": "2026-12-18",
-          "url": "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/"
+          "title": "Hormuz: AFP counts at least 200 ship attacks; Iran's mine claim is not confirmed",
+          "summary": "Iran's Revolutionary Guards navy said Saturday that two unnamed tankers caught fire after hitting mines. AFP found no mine strike in the incident reports it reviewed, which point to drones and missiles. UKMTO logged 174 transits in the seven days to Dec 16, 119 of them tankers, about 80% below pre-war levels.",
+          "source": "Gulf News / AFP",
+          "date": "2026-12-19",
+          "url": "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
         },
         {
-          "title": "Tanker Lilac: India joins search off Djibouti as accounts differ",
-          "summary": "Djibouti's presidency reported 19 rescued and seven missing of 26 aboard, while its ports authority said four crew were missing and the ship was adrift and burning. UKMTO said a tanker sank after a projectile strike. Responsibility has not been established; security sources told Reuters the Houthis may be involved.",
-          "source": "gCaptain",
-          "date": "2026-12-17",
-          "url": "https://gcaptain.com/india-joins-search-for-missing-crew-after-tanker-lilac-attack-off-djibouti"
+          "title": "Drones hit three merchant ships off Sulina, Romania; chemical tanker's master missing",
+          "summary": "The empty Panama-flagged oil and chemical tanker Oris Sofi caught fire on Dec 18, and 13 of its 14 crew were brought ashore. The cargo ship GMA Sultan and container ship Queen B II were also hit. Romania blames Russia, which denies responsibility.",
+          "source": "Marine Insight; The Early Bulletin",
+          "date": "2026-12-19",
+          "url": "https://www.marineinsight.com/black-sea-drones-three-ships-romania-sulina/"
+        },
+        {
+          "title": "Asia–Europe box rates up 15% in a week; carriers plan January increases",
+          "summary": "Drewry puts Shanghai–Rotterdam at $4,869 and Shanghai–Genoa at $6,670 per 40ft. Shanghai–Los Angeles eased 3% to $6,316, while New York rose 4% to $7,660. CMA CGM and MSC have set $7,000 per 40ft for Asia–North Europe from Jan 1.",
+          "source": "The Loadstar",
+          "date": "2026-12-18",
+          "url": "https://theloadstar.com/ocean-carriers-pile-on-rate-hikes-and-surcharges-as-bookings-accelerate/"
+        },
+        {
+          "title": "Forwarders concerned about port congestion before Chinese New Year",
+          "summary": "Yard utilisation is 98–99% in Hamburg and above 100% in Bremerhaven, and rail dwell at Los Angeles/Long Beach has reached 14 days. Asia–Europe schedule reliability was about 4% in November. Chinese New Year starts Feb 6.",
+          "source": "The Loadstar",
+          "date": "2026-12-18",
+          "url": "https://theloadstar.com/fears-a-pre-cny-shipping-rush-could-increase-port-congestion/"
         },
         {
           "title": "EU naval force boards sanctioned tanker MD Miranda in Gulf of Aden",
@@ -80,18 +94,11 @@
           "url": "https://gcaptain.com/eu-naval-forces-board-second-sanctioned-tanker-in-gulf-of-aden/"
         },
         {
-          "title": "Report: China allowed arms components to reach Houthis in return for safe tanker passage",
-          "summary": "Unnamed Western security officials said the understanding covers China-bound tankers loading at Saudi ports and followed direct talks this summer. China's foreign ministry rejected the claim, and some governments said they knew of no formal agreement.",
-          "source": "Bloomberg via gCaptain",
-          "date": "2026-12-17",
-          "url": "https://gcaptain.com/china-and-houthis-traded-red-sea-safe-passage-for-arms-parts"
-        },
-        {
-          "title": "Enterprise drops SPOT crude export terminal off Texas and gives up its federal licence",
-          "summary": "The surrender took effect Dec 11. The terminal was designed to load up to 2m b/d about 30 nautical miles off Brazoria County, but construction never began. The federal notice gives no commercial reason.",
+          "title": "Tanker Lilac: India joins search off Djibouti as accounts differ",
+          "summary": "Djibouti's presidency reported 19 rescued and seven missing of 26 aboard, while its ports authority said four crew were missing and the ship was adrift and burning. UKMTO said a tanker sank after a projectile strike. Responsibility has not been established; security sources told Reuters the Houthis may be involved.",
           "source": "gCaptain",
           "date": "2026-12-17",
-          "url": "https://gcaptain.com/enterprise-abandons-spot-offshore-oil-export-project-surrenders-federal-license/"
+          "url": "https://gcaptain.com/india-joins-search-for-missing-crew-after-tanker-lilac-attack-off-djibouti"
         },
         {
           "title": "Panama Canal to cut Neopanamax draft limit to 49 ft from Dec 27",
@@ -99,13 +106,6 @@
           "source": "ICIS",
           "date": "2026-12-15",
           "url": "https://www.icis.com/explore/resources/news/2026/12/15/11245762/outlook-27-us-chem-tanker-freight-rates-to-remain-strong-while-asia-us-container-rates-should-fall-but-volatility-remains/"
-        },
-        {
-          "title": "Savannah's $1.6bn Ocean Terminal rebuild passes 60% completion",
-          "summary": "Annual capacity is to rise from 200,000 teu to 1.75m teu, with phase one due in late 2027 and phase two in 2028. Four electric cranes have been ordered from Konecranes for delivery in January 2030.",
-          "source": "Splash247",
-          "date": "2026-12-17",
-          "url": "https://splash247.com/savannah-advances-1-6bn-ocean-terminal-expansion/"
         }
       ]
     },
@@ -113,53 +113,53 @@
       "name": "Markets",
       "items": [
         {
-          "title": "Stocks (Thu Dec 17 close): S&P 500 7,196.60 (+3.19%), Dow 48,973.79 (+2.21%), Nasdaq 24,420.18 (+4.14%)",
-          "summary": "The S&P 500 gained 222.52 points, the Dow 1,057.37 and the Nasdaq 971.68. Chipmakers led, with Nvidia up 11.75% and Broadcom 7.87%; reports linked the move to Senate testimony by Commerce Secretary Lutnick on chip exports to China.",
-          "source": "Portfolio Terminal / The Company Chronicle",
-          "date": "2026-12-17",
-          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-17-2026"
-        },
-        {
-          "title": "Oil (Dec 17 settle): Brent $89.66 (+4.04%), WTI $81.51 (+4.05%)",
-          "summary": "The gains followed the tanker attacks in the Middle East. The prices are for February Brent and January WTI. On Friday at 8:55 am CT, Brent was quoted near $89.85 and WTI near $81.45 (ValuePlays).",
-          "source": "FinancialMarkets",
+          "title": "Stocks (Fri Dec 18 close): S&P 500 7,301.33 (+1.46%), Dow 49,574.63 (+1.23%), Nasdaq 24,888.18 (+1.92%)",
+          "summary": "The S&P 500 gained 104.73 points, the Dow 600.84 and the Nasdaq 468.00. Large technology shares extended Thursday's chip-led advance, and Cisco led the Dow with a gain of more than 4%. The S&P 500 is up 5.92% over three sessions.",
+          "source": "Beinsure; Investrade",
           "date": "2026-12-18",
-          "url": "https://www.financialmarkets.com/article/brent-rose-4-as-tanker-attacks-hit-a-wartime-high-us-natural-gas-fell-more-than"
+          "url": "https://beinsure.com/news/sp-500-and-nasdaq-composite-recorded-strongest-three-day-gains-since-april-2025/"
         },
         {
-          "title": "US natural gas settles at $3.61/MMBtu on Dec 17, down about 7.4%",
-          "summary": "The January contract fell 29 cents. Stocks were 3,756 Bcf on Dec 11, 6.2% above the five-year average, and heating demand in the week to Dec 12 was 21.2% below normal. LNG feedgas averaged 20.1 Bcf/d through Dec 14.",
-          "source": "FinancialMarkets / American Gas Association",
+          "title": "Oil (Dec 18 settle): Brent $90.01 (+0.39%), WTI $81.25 (-0.32%)",
+          "summary": "For the week, Brent rose 6.18% and WTI 5.25%, with tanker attacks and a US crude stock draw of about 2.1m barrels cited. Expectations of a 2027 supply surplus limited gains. January WTI expires Monday; the February contract settled at $80.69.",
+          "source": "EnergyNow; The Circuitry",
           "date": "2026-12-18",
-          "url": "https://www.aga.org/research-policy/resource-library/natural-gas-market-indicators-december-17-2026/"
+          "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
         },
         {
-          "title": "Central banks: BoJ raises to 1.50%, ECB to 2.75%, Bank of England holds at 4.00%",
-          "summary": "Japan's quarter-point increase on Friday passed 7–2. On Thursday the ECB lifted its deposit rate by a quarter point and the Bank of England held on a 5–4 vote. The Fed last moved on Dec 9, raising its range to 4.00–4.25%.",
-          "source": "Newsquawk; ValuePlays",
+          "title": "US natural gas near $3.57/MMBtu at midday Friday, Dec 18",
+          "summary": "The January contract was down 3.6 cents at 10:45 am CT, after settling at $3.61 on Thursday. Henry Hub spot averaged $3.241. This is an intraday price; Friday's settlement was not available in the sources reviewed.",
+          "source": "Natural Gas Intelligence",
           "date": "2026-12-18",
-          "url": "https://www.newsquawk.com/headlines/daily-us-opening-news---18th-december-2026"
+          "url": "https://naturalgasintel.com/news/natural-gas-prices-struggle-for-momentum-as-demand-fails-to-impress/"
         },
         {
-          "title": "10-year Treasury yield ends Dec 17 near 4.99%, up about 9 basis points",
-          "summary": "The 2-year was at 4.81% and the 30-year at 5.38%. Other sources put the 10-year at 4.97% late Thursday. The dollar index was about 106.1 early Friday, with the euro near $1.072 and the dollar near 161.5 yen.",
-          "source": "ValuePlays; Newsquawk",
+          "title": "10-year Treasury yield 4.98% on Dec 18; markets price an 83% chance of a January Fed increase",
+          "summary": "The 2-year was about 4.81% and the 30-year 5.37%, both little changed on the day. The probability is for a quarter-point move at the January meeting, per CME FedWatch. The Fed's current range is 4.00–4.25%.",
+          "source": "GazeWire; Closing Look",
           "date": "2026-12-18",
-          "url": "https://www.valueplays.net/2026/12/18/weekly-market-brief-dec-18-2026/"
+          "url": "https://gazewire.com/economy/capital-markets/treasury-yields-climb-as-equities-rally-and-dollar-extends-gains"
         },
         {
-          "title": "Micron beats estimates; shares fall about 5% after hours",
-          "summary": "Fiscal first-quarter revenue was $63.61bn against $62.12bn expected, and adjusted EPS was $39.93 against $38.34. The company guided to about $68bn in revenue for the current quarter.",
-          "source": "The Fed Up Report",
-          "date": "2026-12-17",
-          "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-thursday-f53"
-        },
-        {
-          "title": "US consumer sentiment rises to 56.4 in December, highest since February",
-          "summary": "The University of Michigan's final reading was up from 51.5 in November and 55.7 in the preliminary estimate. One-year inflation expectations eased to 3.5% from 3.7%, and five-year to 3.2% from 3.3%.",
-          "source": "StockAnalysis",
+          "title": "Dollar index near 106.4 on Dec 18; eighth weekly gain in a row",
+          "summary": "One source put the index at 106.45, up 0.38% on the day, and another at 106.3. The euro was near $1.067, down 0.59%, and the dollar near 161.8 yen despite the Bank of Japan's increase to 1.50%.",
+          "source": "Closing Look; GazeWire",
           "date": "2026-12-18",
-          "url": "https://stockanalysis.com/news/michigan-consumer-sentiment-final-december-2026/"
+          "url": "https://closinglook.substack.com/p/friday-december-18-2026"
+        },
+        {
+          "title": "Earnings: Nike revenue down 11% to $11bn; Carnival revenue $6.46bn",
+          "summary": "Nike shares fell about 3% on Friday, and its chief executive cited port congestion. Carnival's fourth-quarter revenue was just under the $6.47bn consensus. Darden reported sales of $3.29bn against $3.27bn expected.",
+          "source": "Investrade; The Loadstar",
+          "date": "2026-12-18",
+          "url": "https://investrade.com/market-review-december-18-2026/"
+        },
+        {
+          "title": "US current account deficit widens 39% to $361.4bn in the third quarter",
+          "summary": "The consensus estimate was $320bn. The deficit was equal to 4.4% of GDP.",
+          "source": "Investrade",
+          "date": "2026-12-18",
+          "url": "https://investrade.com/market-review-december-18-2026/"
         }
       ]
     },
@@ -174,46 +174,46 @@
           "url": "https://www.arabnews.com/middle-east/iran-says-no-serious-negotiation-process-with-us-underway-3016906"
         },
         {
-          "title": "Zelensky rejects Trump's statement that he does not want a peace deal",
-          "summary": "The Ukrainian president, who met EU leaders in Brussels, said Trump was taking Russia's side and that Kyiv is ready for a fair compromise. Talks remain deadlocked over territory. A three-phase prisoner exchange is due to free more than 3,400 people by month-end.",
-          "source": "CBS News / AFP",
-          "date": "2026-12-17",
-          "url": "https://www.cbsnews.com/news/zelenskyy-trump-russia-ukraine-war-putin-peace/"
-        },
-        {
-          "title": "EU leaders clear the way for Ukraine's remaining membership talks",
-          "summary": "Reuters said Hungary had been the main holdout before Wednesday's agreement. The summit conclusions look to open the remaining negotiating clusters for Ukraine and Moldova by year-end; the final two cover agriculture and environmental policy.",
-          "source": "Reuters via Yahoo News",
-          "date": "2026-12-17",
-          "url": "https://www.yahoo.com/news/articles/eu-leaders-agree-ukraine-further-002943271.html"
-        },
-        {
-          "title": "Congress passes ban on Chinese-linked vehicles; bill goes to the president",
-          "summary": "It would bar the import, manufacture and sale of vehicles and certain automotive software and hardware tied to China, Russia, Iran or North Korea for at least 15 years. A sponsor, Sen. Bernie Moreno, indicated President Trump plans to sign it, possibly Monday. China's foreign ministry criticised the bill.",
+          "title": "Trump says US troops could leave South Korea without a trade and cost deal",
+          "summary": "He spoke Friday during a meeting with President Lee Jae Myung at Mar-a-Lago. The US has about 28,500 troops in the country. Lee said Seoul is moving toward defence spending of 3.5% of GDP. Trump also said he plans to meet Kim Jong Un next year.",
           "source": "AP via PBS NewsHour",
           "date": "2026-12-18",
-          "url": "https://www.pbs.org/newshour/politics/congress-votes-to-ban-chinese-vehicles-for-at-least-15-years-its-a-boon-for-us-automakers"
+          "url": "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached"
         },
         {
-          "title": "Congress overrides president's veto; Epstein files bill becomes law",
-          "summary": "The Senate voted 98–1 and the House 415–5 on Thursday, the first override of President Trump's second term. The law lets survivors, state attorneys general and members of Congress sue to enforce disclosure. The Justice Department signalled it may contest parts of it in court.",
-          "source": "AP via PBS NewsHour",
-          "date": "2026-12-17",
-          "url": "https://www.pbs.org/newshour/politics/epstein-files-bill-becomes-law-after-senate-and-house-swiftly-override-trumps-veto"
+          "title": "UN to appoint caretaker after Security Council fails to agree on a secretary-general",
+          "summary": "Eleven votes since July produced no successor to António Guterres, whose term ends Dec 31. Unnamed diplomats say Guyana's Catherine Pollard has been proposed for an initial two months. The council meets Monday, and the General Assembly has the final say.",
+          "source": "Al Jazeera",
+          "date": "2026-12-19",
+          "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general"
         },
         {
-          "title": "Census: more people left the US than arrived in the year to July 1",
-          "summary": "It is the first such result since the 1950s. Population growth was 0.15%, the slowest on record.",
-          "source": "US Census Bureau / NYT via Just Security",
-          "date": "2026-12-18",
-          "url": "https://www.justsecurity.org/179779/early-edition-december-18-2026/"
+          "title": "US advances arms sales to Israel over a senator's objections",
+          "summary": "Sen. Jeanne Shaheen put the Israeli share at $6bn; other reports say nearly $7bn. The State Department cited 13 cases for four countries totalling $7.75bn. Shaheen, who had placed holds on the sales, says Congress was bypassed.",
+          "source": "Gulf News; The Early Bulletin",
+          "date": "2026-12-19",
+          "url": "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
         },
         {
-          "title": "Nepal's foreign minister to visit Israel after peacekeepers killed in Syria",
-          "summary": "Nepali UN peacekeepers were killed on Wednesday by an Israeli military strike in southern Syria, according to the report. Foreign Minister Shishir Khanal said he planned to travel on Dec 18.",
-          "source": "NYT via Just Security",
-          "date": "2026-12-18",
-          "url": "https://www.justsecurity.org/179779/early-edition-december-18-2026/"
+          "title": "Security Council approves phased withdrawal of Lebanon peacekeepers",
+          "summary": "Friday's French-drafted resolution reportedly passed with 13 votes, with China and Russia abstaining. The UNIFIL mandate ends Dec 31 and the withdrawal runs through 2027. The force has about 7,500 troops from 45 countries.",
+          "source": "The Early Bulletin, citing Le Monde and El País",
+          "date": "2026-12-19",
+          "url": "https://earlybulletin.com/edition/2026-12-19-world-news/article/15067100-475e-4c17-beda-ca26a220f3b7"
+        },
+        {
+          "title": "Philippine Senate convicts Vice President Sara Duterte and removes her from office",
+          "summary": "The reported vote was 15–4 with one abstention; 14 were needed. She is barred from public office. Duterte denies the charges but said Friday she accepted the verdict. President Marcos will nominate a replacement from Congress.",
+          "source": "The Early Bulletin, citing Deutsche Welle",
+          "date": "2026-12-19",
+          "url": "https://earlybulletin.com/edition/2026-12-19-world-news/article/e3773adf-99e7-4f96-a800-8fb4c63b0a31"
+        },
+        {
+          "title": "France's 2027 budget clears after no-confidence votes fail; protests planned Saturday",
+          "summary": "Prime Minister Sébastien Lecornu survived four more motions on Friday. About 70,000 police are deployed nationwide. Public debt was reported at 119.6% of GDP in the third quarter.",
+          "source": "The Early Bulletin, citing FAZ and SCMP",
+          "date": "2026-12-19",
+          "url": "https://earlybulletin.com/edition/2026-12-19-world-news/article/8b721a15-3f3e-484e-ba27-03904be8756a"
         }
       ]
     },
@@ -221,32 +221,32 @@
       "name": "Sports",
       "items": [
         {
-          "title": "Texans (5–8) host Jaguars (9–4) Sunday Dec 20 at noon CT; Lawrence ruled out",
-          "summary": "Jacksonville coach Liam Coen said Friday that Trevor Lawrence (concussion) will not play and Quinn Ewers will start. Houston is second in the AFC South after a 22–19 overtime loss at Washington on Dec 13. A Jaguars win clinches the division; Houston won the first meeting 34–31 in October.",
-          "source": "AP via News4Jax; Yahoo Sports",
-          "date": "2026-12-18",
-          "url": "https://www.news4jax.com/sports/2026/12/18/jaguars-rule-qb-trevor-lawrence-out-for-houston-game-after-concussion-on-monday-night/"
+          "title": "Texans (5–8) host Jaguars (9–4) Sunday Dec 20 at noon CT",
+          "summary": "Houston lost 22–19 in overtime at Washington on Dec 13 and is second in the AFC South. Jacksonville clinches the division with a win or tie. Jaguars quarterback Trevor Lawrence (concussion) is out.",
+          "source": "NFL.com; Houston Texans",
+          "date": "2026-12-19",
+          "url": "https://www.nfl.com/news/week-15-playoff-scenarios"
         },
         {
-          "title": "Texans injury report: Ingram and Klein out of practice again Thursday",
-          "summary": "Ed Ingram (ankle) and Marlin Klein (concussion) did not take part. Trent Brown (finger) and Logan Hall (knee) returned on a limited basis, joining Tank Dell and Aireontae Ersery. Reed Blankenship practised fully. Friday's game designations were not yet posted in the version reviewed.",
+          "title": "Texans final injury report: Ingram and Klein out, six questionable",
+          "summary": "Guard Ed Ingram (ankle) and tight end Marlin Klein (concussion) will not play. Questionable: Trent Brown, Aireontae Ersery, Christian Barmore, Logan Hall, Henry To'oTo'o and Jake Hansen. Tank Dell and Reed Blankenship have no game designation.",
           "source": "Houston Texans",
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "url": "https://www.houstontexans.com/news/week-15-injury-report-texans-vs-jaguars"
         },
         {
-          "title": "Broncos (10–3) at Raiders (5–8) Sunday Dec 20, 3:25 pm CT; Cooper still not practising",
-          "summary": "Linebacker Jonathon Cooper (ankle) was the only Denver player not at full participation Thursday. The Broncos lead the AFC West after beating the Jets 24–22 on Dec 13, and clinch a playoff place with a win plus a Patriots loss or tie. His game status had not been announced in the reports reviewed.",
-          "source": "Denver Broncos / NBC Sports",
-          "date": "2026-12-17",
-          "url": "https://www.denverbroncos.com/news/injuryreport/injury-report-2-broncos-improve-to-full-participants-thursday-ahead-of-week-15-game-vs-raiders"
+          "title": "Broncos (10–3) at Raiders (5–8) Sunday Dec 20, 3:25 pm CT; Cooper out",
+          "summary": "Linebacker Jonathon Cooper (ankle) will miss the game, and tackle Garett Bolles missed Friday's practice with an illness. Denver beat the Jets 24–22 on Dec 13 and leads the AFC West by a game over Kansas City. A win plus a Patriots loss or tie clinches a playoff place.",
+          "source": "Yahoo Sports; NFL.com",
+          "date": "2026-12-19",
+          "url": "https://sports.yahoo.com/nfl/articles/broncos-final-week-15-decision-001717148.html"
         },
         {
-          "title": "Tennis: Hawks beat Falcons on day two of World Tennis League in Bengaluru",
-          "summary": "It was the Hawks' first win. On Dec 18 Iryna Shymanovich beat Ella Seidel 6–4, Dhakshineswar Suresh beat Zizou Bergs 7–6, and Bergs and Ramanathan won the men's doubles 6–3. The exhibition event ends Sunday.",
-          "source": "IANS",
-          "date": "2026-12-18",
-          "url": "https://ianslive.in/wtl-season-5-manzi-hawks-pick-up-their-first-win-on-day-2--20261218203607"
+          "title": "Tennis: Kites beat Eagles 22–18 at World Tennis League in Bengaluru",
+          "summary": "Belinda Bencic beat Paula Badosa 6–3 and won the mixed doubles 6–2 with Yuki Bhambri. Sumit Nagal beat Alexander Bublik 7–6 for the Eagles. The Hawks beat the Falcons 24–21. The exhibition event's final is Sunday.",
+          "source": "WebNewsWire",
+          "date": "2026-12-19",
+          "url": "https://www.webnewswire.com/2026/12/19/manzi-hawks-register-first-win-as-kites-hold-off-eagles-in-thrilling-contest/"
         },
         {
           "title": "Tennis: Zverev to begin 2027 as world No. 1; Alcaraz confirmed for Barcelona",
