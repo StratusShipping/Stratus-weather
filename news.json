@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T06:00:27-06:00",
+  "updated": "2026-12-19T12:59:20-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
@@ -47,11 +47,11 @@
           "url": "https://www.thedcn.com.au/news/baltic-exchange-weekly-report-11-december-2026"
         },
         {
-          "title": "US Gulf chemical tanker spot rates steady to firmer (ICIS, week to Dec 11)",
-          "summary": "The low end of the US Gulf–Brazil range moved up on tighter space and more contract nominations. US Gulf–ARA was unchanged with limited space, US Gulf–Asia was steady, and US Gulf–India was quiet with fewer methanol and MEG cargoes.",
-          "source": "ICIS",
-          "date": "2026-12-11",
-          "url": "https://www.icis.com/explore/resources/news/2026/12/11/11245490/asia-us-container-rates-continue-falling-liquid-tanker-rates-ex-us-gulf-stable-to-higher/"
+          "title": "Crew of 23 rescued from chemical tanker Rason Teresa after engine-room fire",
+          "summary": "The crew abandoned the Korean-flagged oil and chemical tanker about 592 nautical miles south of Hambantota, Sri Lanka, and were picked up by the Liberian-flagged Century Zhengzhou. Colombo's rescue centre coordinated the Dec 18 operation. This is based on one local report, which does not mention cargo.",
+          "source": "Daily News (Sri Lanka)",
+          "date": "2026-12-18",
+          "url": "https://dailynews.lk/2026/12/18/local/1058078/23-crew-members-rescued-from-fire-hit-oil-chemical-tanker-south-of-sri-lanka/"
         }
       ]
     },
@@ -59,18 +59,25 @@
       "name": "Shipping, Ports & Security",
       "items": [
         {
-          "title": "Hormuz: AFP counts at least 200 ship attacks; Iran's mine claim is not confirmed",
-          "summary": "Iran's Revolutionary Guards navy said Saturday that two unnamed tankers caught fire after hitting mines. AFP found no mine strike in the incident reports it reviewed, which point to drones and missiles. UKMTO logged 174 transits in the seven days to Dec 16, 119 of them tankers, about 80% below pre-war levels.",
-          "source": "Gulf News / AFP",
+          "title": "Iran says four tankers caught fire during transfers in Hormuz; report not verified",
+          "summary": "The Revolutionary Guards navy said explosions occurred on Saturday during ship-to-ship oil transfers, and named no vessels in the reports reviewed. Reuters could not immediately verify it. Separately, UKMTO logged 174 Hormuz transits in the seven days to Dec 16, 119 of them tankers, about 80% below pre-war levels.",
+          "source": "Reuters via Irish Times; Gulf News",
           "date": "2026-12-19",
-          "url": "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
+          "url": "https://www.irishtimes.com/world/middle-east/2026/12/19/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says/"
         },
         {
-          "title": "Drones hit three merchant ships off Sulina, Romania; chemical tanker's master missing",
-          "summary": "The empty Panama-flagged oil and chemical tanker Oris Sofi caught fire on Dec 18, and 13 of its 14 crew were brought ashore. The cargo ship GMA Sultan and container ship Queen B II were also hit. Romania blames Russia, which denies responsibility.",
-          "source": "Marine Insight; The Early Bulletin",
+          "title": "Romania: captain of chemical tanker Oris Sofi found after drone strikes on three ships",
+          "summary": "Officials said the captain, earlier reported missing, is in hospital and out of danger, with no deaths. Oris Sofi, GMA Sultan and Queen B II were hit near Sulina on Dec 18. Romania's president blames Russia, which has denied involvement. Reuters counts 18 ships struck near Romania and Bulgaria since October.",
+          "source": "Nacionale; AP via ABC News",
           "date": "2026-12-19",
-          "url": "https://www.marineinsight.com/black-sea-drones-three-ships-romania-sulina/"
+          "url": "https://www.nacionale.com/en/articles/romania-three-ships-hit-by-drones-black-sea-sulina-what-happened-nato"
+        },
+        {
+          "title": "Eight nations call for safe navigation through Hormuz and Bab al-Mandeb",
+          "summary": "Foreign ministers of Germany, France, Britain, Italy, Egypt, Pakistan, Saudi Arabia and Turkey met in Berlin on Dec 18 and asked for an end to attacks on commercial ships. UKMTO puts Bab al-Mandeb traffic about 23% below its level before the Houthi blockade announced July 22. The group plans to meet again in Egypt in early 2027.",
+          "source": "Arab News; Gulf News",
+          "date": "2026-12-18",
+          "url": "https://www.arabnews.pk/world/eight-nations-including-saudi-arabia-call-for-freedom-of-navigation-in-hormuz-and-bab-al-mandeb-3010383"
         },
         {
           "title": "Asia–Europe box rates up 15% in a week; carriers plan January increases",
@@ -85,13 +92,6 @@
           "source": "The Loadstar",
           "date": "2026-12-18",
           "url": "https://theloadstar.com/fears-a-pre-cny-shipping-rush-could-increase-port-congestion/"
-        },
-        {
-          "title": "EU naval force boards sanctioned tanker MD Miranda in Gulf of Aden",
-          "summary": "A Spanish warship carried out the Dec 16 flag check and confirmed the tanker was flagless. It had 23 crew and was allowed to continue toward Shinas, Oman. It was the operation's second such boarding this month, after Soufia 1 on Dec 1.",
-          "source": "gCaptain",
-          "date": "2026-12-18",
-          "url": "https://gcaptain.com/eu-naval-forces-board-second-sanctioned-tanker-in-gulf-of-aden/"
         },
         {
           "title": "Tanker Lilac: India joins search off Djibouti as accounts differ",
@@ -114,24 +114,24 @@
       "items": [
         {
           "title": "Stocks (Fri Dec 18 close): S&P 500 7,301.33 (+1.46%), Dow 49,574.63 (+1.23%), Nasdaq 24,888.18 (+1.92%)",
-          "summary": "The S&P 500 gained 104.73 points, the Dow 600.84 and the Nasdaq 468.00. Large technology shares extended Thursday's chip-led advance, and Cisco led the Dow with a gain of more than 4%. The S&P 500 is up 5.92% over three sessions.",
-          "source": "Beinsure; Investrade",
+          "summary": "The S&P 500 gained 104.73 points, the Dow 600.84 and the Nasdaq 468.00. AP cited company profits running ahead of analysts' forecasts. The S&P 500 is within 6.6% of its record high, after being nearly 12% below it earlier in the week.",
+          "source": "AP via 961bbb.com",
           "date": "2026-12-18",
-          "url": "https://beinsure.com/news/sp-500-and-nasdaq-composite-recorded-strongest-three-day-gains-since-april-2025/"
+          "url": "https://www.961bbb.com/2026/12/18/20112/"
         },
         {
-          "title": "Oil (Dec 18 settle): Brent $90.01 (+0.39%), WTI $81.25 (-0.32%)",
-          "summary": "For the week, Brent rose 6.18% and WTI 5.25%, with tanker attacks and a US crude stock draw of about 2.1m barrels cited. Expectations of a 2027 supply surplus limited gains. January WTI expires Monday; the February contract settled at $80.69.",
-          "source": "EnergyNow; The Circuitry",
+          "title": "Oil (Dec 18 settle): Brent $90.02 (+$0.36, +0.4%), WTI $81.25 (-$0.26, -0.3%)",
+          "summary": "It was the largest weekly gain in two months. Traders weighed attacks on Middle East shipping against resilient Gulf flows, in thin year-end trading. January WTI expires Monday; the February contract settled at $80.69.",
+          "source": "Bloomberg via Rigzone",
           "date": "2026-12-18",
-          "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
+          "url": "https://rigzone.com/news/wire/oil_posts_biggest_weekly_gain_in_two_months-18-dec-2026-185357-article"
         },
         {
-          "title": "US natural gas near $3.57/MMBtu at midday Friday, Dec 18",
-          "summary": "The January contract was down 3.6 cents at 10:45 am CT, after settling at $3.61 on Thursday. Henry Hub spot averaged $3.241. This is an intraday price; Friday's settlement was not available in the sources reviewed.",
-          "source": "Natural Gas Intelligence",
+          "title": "US natural gas (Dec 18): January contract down 3.6 cents to $3.571/MMBtu",
+          "summary": "The 1% decline followed milder late-December weather forecasts. The contract had settled near $3.61 on Thursday.",
+          "source": "Energy Intelligence",
           "date": "2026-12-18",
-          "url": "https://naturalgasintel.com/news/natural-gas-prices-struggle-for-momentum-as-demand-fails-to-impress/"
+          "url": "https://energyintel.com/000001a2-898a-d57f-a1e3-eb8ae4c20000"
         },
         {
           "title": "10-year Treasury yield 4.98% on Dec 18; markets price an 83% chance of a January Fed increase",
@@ -148,11 +148,11 @@
           "url": "https://closinglook.substack.com/p/friday-december-18-2026"
         },
         {
-          "title": "Earnings: Nike revenue down 11% to $11bn; Carnival revenue $6.46bn",
-          "summary": "Nike shares fell about 3% on Friday, and its chief executive cited port congestion. Carnival's fourth-quarter revenue was just under the $6.47bn consensus. Darden reported sales of $3.29bn against $3.27bn expected.",
-          "source": "Investrade; The Loadstar",
+          "title": "Earnings: Nike shares down 6.6%, Micron down 6.2%; Carnival up 6.5%",
+          "summary": "These are Friday, Dec 18 moves. Nike reported lower profit and revenue, with revenue down 11% to $11bn. Micron beat estimates but gave a cautious view on NAND memory demand. Carnival raised its dividend by 33% and said bookings extend into 2028.",
+          "source": "AP via 961bbb.com; Investrade",
           "date": "2026-12-18",
-          "url": "https://investrade.com/market-review-december-18-2026/"
+          "url": "https://www.961bbb.com/2026/12/18/20112/"
         },
         {
           "title": "US current account deficit widens 39% to $361.4bn in the third quarter",
@@ -172,6 +172,20 @@
           "source": "Reuters via Arab News / Xinhua",
           "date": "2026-12-17",
           "url": "https://www.arabnews.com/middle-east/iran-says-no-serious-negotiation-process-with-us-underway-3016906"
+        },
+        {
+          "title": "Russia and Ukraine to observe three 48-hour ceasefires from Dec 24 to Jan 8",
+          "summary": "The US-brokered pauses cover Western Christmas, New Year and Orthodox Christmas, and President Zelenskyy has asked President Trump to extend them. Strikes continued on Saturday: one person was killed in Zaporizhzhia, and Russia said it downed 180 drones overnight. A Ukrainian attack on the Kerch Bridge on Friday stopped rail traffic for hours.",
+          "source": "Al Jazeera; AP via 1News",
+          "date": "2026-12-19",
+          "url": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia"
+        },
+        {
+          "title": "Congress overrides presidential veto of Epstein records bill",
+          "summary": "The votes were 415–5 in the House and 98–1 in the Senate. The law lets state attorneys general, survivors and members of Congress sue to enforce release, and narrows the grounds for withholding documents. The Justice Department signalled it may challenge parts of it in court.",
+          "source": "AP via Global News",
+          "date": "2026-12-18",
+          "url": "https://globalnews.ca/news/12196204/epstein-files-bill-veto-trump/"
         },
         {
           "title": "Trump says US troops could leave South Korea without a trade and cost deal",
@@ -195,25 +209,11 @@
           "url": "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
         },
         {
-          "title": "Security Council approves phased withdrawal of Lebanon peacekeepers",
-          "summary": "Friday's French-drafted resolution reportedly passed with 13 votes, with China and Russia abstaining. The UNIFIL mandate ends Dec 31 and the withdrawal runs through 2027. The force has about 7,500 troops from 45 countries.",
-          "source": "The Early Bulletin, citing Le Monde and El País",
-          "date": "2026-12-19",
-          "url": "https://earlybulletin.com/edition/2026-12-19-world-news/article/15067100-475e-4c17-beda-ca26a220f3b7"
-        },
-        {
-          "title": "Philippine Senate convicts Vice President Sara Duterte and removes her from office",
-          "summary": "The reported vote was 15–4 with one abstention; 14 were needed. She is barred from public office. Duterte denies the charges but said Friday she accepted the verdict. President Marcos will nominate a replacement from Congress.",
-          "source": "The Early Bulletin, citing Deutsche Welle",
-          "date": "2026-12-19",
-          "url": "https://earlybulletin.com/edition/2026-12-19-world-news/article/e3773adf-99e7-4f96-a800-8fb4c63b0a31"
-        },
-        {
-          "title": "France's 2027 budget clears after no-confidence votes fail; protests planned Saturday",
-          "summary": "Prime Minister Sébastien Lecornu survived four more motions on Friday. About 70,000 police are deployed nationwide. Public debt was reported at 119.6% of GDP in the third quarter.",
-          "source": "The Early Bulletin, citing FAZ and SCMP",
-          "date": "2026-12-19",
-          "url": "https://earlybulletin.com/edition/2026-12-19-world-news/article/8b721a15-3f3e-484e-ba27-03904be8756a"
+          "title": "Ebola in DR Congo: 13,392 confirmed cases and 6,710 deaths through Dec 15",
+          "summary": "That is 435 more cases and 264 more deaths than the Dec 10 update, across eight provinces. Uganda has reported 20 cases and Kenya nine. The European agency rates the risk to EU residents as very low.",
+          "source": "ECDC",
+          "date": "2026-12-17",
+          "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17"
         }
       ]
     },
@@ -242,11 +242,11 @@
           "url": "https://sports.yahoo.com/nfl/articles/broncos-final-week-15-decision-001717148.html"
         },
         {
-          "title": "Tennis: Kites beat Eagles 22–18 at World Tennis League in Bengaluru",
-          "summary": "Belinda Bencic beat Paula Badosa 6–3 and won the mixed doubles 6–2 with Yuki Bhambri. Sumit Nagal beat Alexander Bublik 7–6 for the Eagles. The Hawks beat the Falcons 24–21. The exhibition event's final is Sunday.",
-          "source": "WebNewsWire",
+          "title": "Tennis: Kites beat Falcons 21–14 on Saturday at World Tennis League in Bengaluru",
+          "summary": "Belinda Bencic beat Ella Seidel 6–3 and also won the mixed doubles 6–4 and women's doubles 6–1. Dhakshineswar Suresh beat Yuki Bhambri 6–3 for the Falcons. The Kites end the league stage on 62 points and the Falcons, on 53, are out. The exhibition final is Sunday.",
+          "source": "IANS",
           "date": "2026-12-19",
-          "url": "https://www.webnewswire.com/2026/12/19/manzi-hawks-register-first-win-as-kites-hold-off-eagles-in-thrilling-contest/"
+          "url": "https://ianslive.in/wtl-season-5-aussie-mavericks-kites-continue-unbeaten-run-in-pole-position-to-make-final--20261219221534"
         },
         {
           "title": "Tennis: Zverev to begin 2027 as world No. 1; Alcaraz confirmed for Barcelona",
