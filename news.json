@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T05:58:58-06:00",
+  "updated": "2026-12-20T12:54:01-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
@@ -47,11 +47,11 @@
           "url": "https://splash247.com/seacon-orders-42m-chemical-tanker-pair-in-china/"
         },
         {
-          "title": "Stainless Tankers agrees to sell two 2007-built chemical tankers for $31.7m",
-          "summary": "The Oslo-listed owner is selling Lavraki (20,810 dwt) and City Island (19,996 dwt), with handover in January and March 2027. The price is about 1.6% above end-September valuations. Final sale contracts had not been signed when reported; four stainless ships would remain.",
-          "source": "Splash247",
-          "date": "2026-12-14",
-          "url": "https://splash247.com/stainless-tankers-lines-up-double-disposal/"
+          "title": "Week 51: product tanker rates up 9–12%, crude segments lower",
+          "summary": "A Dec 18 market summary puts VLCCs about 2% lower at roughly $272,700/day, with Suezmaxes and Aframaxes down 10–11%. It gives no route-level figures for clean tonnage. Listed product tanker shares fell 8.5% on the week.",
+          "source": "Nortilus",
+          "date": "2026-12-18",
+          "url": "https://nortilus.substack.com/p/weekly-market-update-week-51"
         }
       ]
     },
@@ -59,25 +59,25 @@
       "name": "Shipping, Ports & Security",
       "items": [
         {
+          "title": "Drone hits tanker SHT2 off Basra on Dec 20; crude pumping reported paused",
+          "summary": "Iraq says the Marshall Islands-flagged ship was struck on the funnel in the ship-to-ship area, and debris fell on the Panama-flagged Ophelia 1. No casualties were reported and no attacker was named. A Basra Oil Company source told Al Jazeera the halt was a temporary precaution; no restart time was given.",
+          "source": "Reuters via gCaptain; Euronews",
+          "date": "2026-12-20",
+          "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/"
+        },
+        {
           "title": "Iran reports four tanker explosions at Hormuz on Dec 19; cause and ships not confirmed",
-          "summary": "The Revolutionary Guards say two tankers struck mines and two exploded during ship-to-ship transfers, but named no vessels. US Central Command has rejected earlier mine claims. Iran also suspended strait traffic from Saturday evening to Sunday morning, citing a storm. UKMTO verified 174 transits in the week to Dec 16, about 80% below pre-war levels.",
-          "source": "The Defense Post; Al Jazeera",
+          "summary": "The Revolutionary Guards say two tankers struck mines and two exploded during ship-to-ship transfers, but named no vessels. The mine claims are not independently confirmed; an AFP review of about 200 ship attacks found no mine hits. UKMTO verified 174 transits in the week to Dec 16, about 80% below pre-war levels.",
+          "source": "The Defense Post; Euronews",
           "date": "2026-12-19",
           "url": "https://thedefensepost.com/2026/12/19/irans-guards-say-four-more-tankers-exploded-in-hormuz-in-one-day/"
         },
         {
-          "title": "Houthis threaten Saudi Red Sea ports, including Jeddah, and tell ships to leave",
-          "summary": "The Dec 19 statement followed Saudi-led action at Yemen's Ras Isa port. The coalition says it acted against three vessels that entered without permits and bypassed UN inspection. Houthi media describe airstrikes on the port, and witnesses told Xinhua that some tankers appeared to be hit.",
-          "source": "Reuters via Irish Times; CGTN/Xinhua",
-          "date": "2026-12-19",
-          "url": "https://www.irishtimes.com/world/middle-east/2026/12/19/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/"
-        },
-        {
-          "title": "Hormuz transit insurance put at $6m–$10m per trip",
-          "summary": "Risk adviser EOS says cover costs up to 40 times pre-war levels. The Washington Institute counts 23 strikes on ships around Hormuz so far in December, after 33 in November and at least 37 in October.",
-          "source": "The Washington Post via Yahoo",
-          "date": "2026-12-19",
-          "url": "https://www.yahoo.com/news/us/articles/little-progress-breaking-u-blockade-143257907.html"
+          "title": "Saudi-led coalition says a Houthi drone struck an LPG company in Jeddah",
+          "summary": "The Dec 20 statement names Khazeen Gas, which runs LPG storage and filling sites. The Houthis had not claimed it when reported. On Saturday they threatened Jeddah and other Saudi Red Sea ports and told shipping companies to leave, after coalition action against three vessels at Ras Isa in Yemen.",
+          "source": "Reuters via Cyprus Mail",
+          "date": "2026-12-20",
+          "url": "https://cyprus-mail.com/2026/12/20/saudi-led-coalition-says-houthi-drone-struck-gas-company-in-jeddah"
         },
         {
           "title": "Romania says drones that hit three ships off Sulina came from Crimea; Russia denies it",
@@ -121,8 +121,8 @@
         },
         {
           "title": "Oil (Dec 18 settle): Brent $90.02 (+$0.36, +0.4%), WTI $81.25 (-$0.26, -0.3%)",
-          "summary": "It was the largest weekly gain in two months. Traders weighed attacks on Middle East shipping against resilient Gulf flows, in thin year-end trading. January WTI expires Monday; the February contract settled at $80.69.",
-          "source": "Bloomberg via Rigzone",
+          "summary": "Brent gained about 6.2% on the week and WTI about 5.2%, the largest weekly rise in two months. Traders weighed attacks on Middle East shipping against resilient Gulf flows. January WTI expires Monday; the February contract settled at $80.69.",
+          "source": "Bloomberg via Rigzone; EnergyNow",
           "date": "2026-12-18",
           "url": "https://rigzone.com/news/wire/oil_posts_biggest_weekly_gain_in_two_months-18-dec-2026-185357-article"
         },
@@ -148,7 +148,7 @@
           "url": "https://closinglook.substack.com/p/friday-december-18-2026"
         },
         {
-          "title": "Week ahead: PCE inflation and final Q3 GDP on Wednesday; markets closed Friday",
+          "title": "Week ahead: PCE inflation and updated Q3 GDP on Wednesday; markets closed Friday",
           "summary": "Forecasts for the Dec 23, 7:30 am CT releases are core PCE up 0.2% on the month and GDP growth of 4.3%. US stock markets close at noon CT on Thursday, Dec 24, and all day on Dec 25. Cheniere Energy joins the S&P 500 before Monday's open.",
           "source": "FXEmpire; TradingKey",
           "date": "2026-12-20",
@@ -168,10 +168,24 @@
       "items": [
         {
           "title": "Russian attacks kill seven and injure at least 88 in Ukraine, officials say",
-          "summary": "Zaporizhzhia region accounted for four deaths and 65 injuries over the past day. Ukraine's air force says Russia launched 311 drones overnight into Dec 20 and that 230 were shot down. The first of three agreed 48-hour holiday ceasefires is due to begin Dec 24.",
+          "summary": "Zaporizhzhia region accounted for four deaths and 65 injuries over the past day. Ukraine's air force says Russia launched 311 drones overnight into Dec 20 and that 230 were shot down. The first of three agreed 48-hour holiday ceasefires is due to begin Dec 24. Explosions were also reported near the Crimean Bridge overnight; damage is unconfirmed.",
           "source": "The Kyiv Independent",
           "date": "2026-12-20",
           "url": "https://kyivindependent.com/russian-attacks-kill-seven-injure-at-least-88-across-ukraine-with-65-wounded-in-zaporizhzhia-oblast-alone"
+        },
+        {
+          "title": "Serbia seeks foreign help in probe of explosives plant blasts that killed 16",
+          "summary": "More than 1,700 people were injured at the Prva Iskra plant in Baric, about 30 km from Belgrade. Officials have not ruled out sabotage. The New York Times, citing unnamed US officials, reports that US intelligence believes Russia was responsible; that has not been established by the investigation.",
+          "source": "CBS News/AP",
+          "date": "2026-12-20",
+          "url": "https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/"
+        },
+        {
+          "title": "Israel: 45 arrested at Tel Aviv protest against the new government",
+          "summary": "Police said 43 officers were hurt on Saturday, Dec 19, and the city's main highway was blocked. AFP estimated 7,000–8,000 people at the start. Opposition leader Benjamin Netanyahu called for another rally next Saturday; Gadi Eisenkot is prime minister.",
+          "source": "AFP/AP via Al Jazeera",
+          "date": "2026-12-20",
+          "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
         },
         {
           "title": "UN Security Council condemns Israeli strike that killed four Nepali peacekeepers in the Golan",
@@ -200,20 +214,6 @@
           "source": "Al Jazeera",
           "date": "2026-12-19",
           "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general"
-        },
-        {
-          "title": "Trump says US troops could leave South Korea without a trade and cost deal",
-          "summary": "He spoke Friday during a meeting with President Lee Jae Myung at Mar-a-Lago. The US has about 28,500 troops in the country. Lee said Seoul is moving toward defence spending of 3.5% of GDP. Trump also said he plans to meet Kim Jong Un next year.",
-          "source": "AP via PBS NewsHour",
-          "date": "2026-12-18",
-          "url": "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached"
-        },
-        {
-          "title": "US holiday travel: FAA expects over 305,000 flights this week, with storms forecast",
-          "summary": "Wednesday, Dec 23 is expected to be busiest, at nearly 50,000 flights. Forecasters expect rain and thunderstorms across much of the East and Southeast that day, and heavy snow in western mountain areas.",
-          "source": "Yahoo News",
-          "date": "2026-12-19",
-          "url": "https://www.yahoo.com/news/weather-news/article/a-massive-storm-is-due-to-hit-the-eastern-us-on-biggest-christmas-travel-day-215409090.html"
         }
       ]
     },
@@ -221,15 +221,15 @@
       "name": "Sports",
       "items": [
         {
-          "title": "Texans (5–8) host Jaguars (9–4) today, Dec 20, at noon CT",
-          "summary": "Houston lost 22–19 in overtime at Washington on Dec 13 and is second in the AFC South. Jacksonville clinches the division with a win or tie. Jaguars quarterback Trevor Lawrence (concussion) is out.",
-          "source": "NFL.com; Houston Texans",
-          "date": "2026-12-19",
-          "url": "https://www.nfl.com/news/week-15-playoff-scenarios"
+          "title": "Texans (5–8) v Jaguars (9–4): Jacksonville led 3–0 early in the second quarter",
+          "summary": "The Dec 20 game in Houston kicked off at noon CT and was still being played at last check, so there is no final score here; records are pre-game. Houston is second in the AFC South, and Jacksonville clinches the division with a win or tie. Quinn Ewers is starting for Trevor Lawrence (concussion).",
+          "source": "Houston Texans; NFL.com",
+          "date": "2026-12-20",
+          "url": "https://www.houstontexans.com/gameday/2026/week-15-texans-vs-jaguars/box-score"
         },
         {
-          "title": "Texans add running back Jawhar Jordan for Sunday; Ingram and Klein out",
-          "summary": "Jordan was elevated from the practice squad on Saturday. Guard Ed Ingram (ankle) and tight end Marlin Klein (concussion) will not play, and six others are listed as questionable.",
+          "title": "Texans line-up: running back Jawhar Jordan added; Ingram and Klein out",
+          "summary": "Jordan was elevated from the practice squad on Saturday for the Jaguars game. Guard Ed Ingram (ankle) and tight end Marlin Klein (concussion) were ruled out.",
           "source": "USA Today via Yahoo Sports; Houston Texans",
           "date": "2026-12-19",
           "url": "https://sports.yahoo.com/nfl/articles/jawhar-jordan-elevated-week-15-215702554.html"
@@ -256,11 +256,11 @@
           "url": "https://www.tennis365.com/tennis-news/2027-australian-open-withdrawals-5-stars-out-jannik-sinner-joined-big-names"
         },
         {
-          "title": "Tennis: Kites beat Falcons 21–14 on Saturday at World Tennis League in Bengaluru",
-          "summary": "Belinda Bencic beat Ella Seidel 6–3 and also won the mixed doubles 6–4 and women's doubles 6–1. Dhakshineswar Suresh beat Yuki Bhambri 6–3 for the Falcons. The Kites end the league stage on 62 points and the Falcons, on 53, are out. The exhibition final is today, Dec 20.",
-          "source": "IANS",
-          "date": "2026-12-19",
-          "url": "https://ianslive.in/wtl-season-5-aussie-mavericks-kites-continue-unbeaten-run-in-pole-position-to-make-final--20261219221534"
+          "title": "Tennis: Kites beat Eagles 21–15 to retain World Tennis League title",
+          "summary": "In Sunday's exhibition final in Bengaluru, Alexander Bublik beat Sumit Nagal 6–4 to settle it. Maaya Rajeshwaran Revathi won her singles 6–3 and the women's doubles 6–2 with Belinda Bencic. The Kites are the first team to defend the title.",
+          "source": "Matrix News",
+          "date": "2026-12-20",
+          "url": "https://web.matrixnews.in/news/ypw63zyf7puro/aussie-mavericks-kites-defend-world-tennis-league-title"
         }
       ]
     }
