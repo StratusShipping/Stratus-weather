@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T06:00:56-06:00",
+  "updated": "2026-12-22T13:03:00-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
@@ -19,11 +19,11 @@
           "url": "https://www.indexbox.io/blog/tanker-freight-rates-product-and-crude-routes-move-unevenly/"
         },
         {
-          "title": "Mideast Gulf–China VLCC freight down about 18% on Dec 18 to $23.54/bbl",
-          "summary": "Kpler data put MEG–China at $23.54/bbl on Friday, down $5.04 from $28.58. Hormuz crude clearances averaged 7.5 million b/d in the week to Dec 12, against about 13.5 million b/d before the war, and the shuttle VLCC fleet has grown from about 30 ships in June to more than 100.",
-          "source": "Hellenic Shipping News, citing Kpler",
-          "date": "2026-12-18",
-          "url": "https://www.hellenicshippingnews.com/mideast-gulf-freight-a-correction-not-a-collapse/"
+          "title": "Great Eastern Shipping agrees to buy a 2013-built 49,999 dwt MR",
+          "summary": "The Mumbai-listed owner disclosed the purchase in a stock exchange filing and will pay from internal funds; vessel name, seller and price were not given. Delivery is expected between January and March. The company runs 43 ships of 3.46m dwt, including 16 product tankers, and earlier bought the MR Ardmore Engineer ($35.5m) and LR2 Seriana ($72m).",
+          "source": "Splash247",
+          "date": "2026-12-22",
+          "url": "https://splash247.com/great-eastern-back-in-the-market-for-mr-tonnage/"
         },
         {
           "title": "Chemical and LPG freight, week 50: 15,000 t at $86/t Rotterdam, $98/t Med, $53/t Ulsan",
@@ -66,11 +66,11 @@
           "url": "https://www.business-standard.com/world-news/lpg-tanker-with-5-indian-seafarers-hit-by-projectile-in-strait-of-hormuz-126122200507_1.html"
         },
         {
-          "title": "Tanker hit 8 nm north of Sohar, Oman; Jazan port pier struck in Saudi Arabia",
-          "summary": "A tanker was struck by a projectile off Sohar on Dec 21, one of several weekend incidents around Hormuz. Separately, Saudi state media said a projectile hit a pier at Jazan port, killing one worker and injuring two; the Saudi-led coalition blamed the Houthis.",
-          "source": "Global Oil Shock; Just Security (citing Reuters)",
-          "date": "2026-12-21",
-          "url": "https://globaloilshock.com/en/news/brent-90-61-close-tanker-hit-off-oman-21-december-2026/"
+          "title": "UKMTO: three more ships struck on Dec 22 — off Fao (Iraq), Khor Fakkan (UAE) and Jazan",
+          "summary": "Per Reuters, a projectile hit an LNG carrier near Khor Fakkan and started a fire that was brought under control; no casualties or pollution were reported from the tanker hit near Fao. At Saudi Arabia's Jazan oil terminal a tanker was hit while berthing on Dec 20, with one worker killed and two injured at the pier; operations continued. The IRGC separately claimed two tankers hit mines in the strait, which has not been confirmed.",
+          "source": "IranWire, citing UKMTO and Reuters",
+          "date": "2026-12-22",
+          "url": "https://iranwire.com/en/news/161929-attacks-on-ships-near-the-strait-of-hormuz-average-about-one-a-day/"
         },
         {
           "title": "Basra STS area: drone hits tanker SHT2, debris lands on OPHELIA1; no casualties",
@@ -80,11 +80,11 @@
           "url": "https://www.insurancejournal.com/news/international/2026/12/21/896639.htm"
         },
         {
-          "title": "Hormuz blockade data: 174 ships redirected, 596 US-escorted transits Nov 29–Dec 16",
-          "summary": "As of Dec 20, US forces had redirected 174 commercial vessels and disabled 7 trying to break the blockade of Iran; 122 were let through on humanitarian grounds. US-facilitated transits averaged about 33 a day. The IMO counts 173 incidents and 27 seafarer deaths in the region since the war began.",
-          "source": "United Against Nuclear Iran",
-          "date": "2026-12-21",
-          "url": "https://www.unitedagainstnucleariran.com/analysis/iran-shipping-update-december-21-2026"
+          "title": "At least 13 ships attacked around Hormuz and the Gulf in the week of Dec 14–20, the most since February",
+          "summary": "A BBC Verify count of UKMTO reports puts nine incidents around Hormuz and the Gulf of Oman and four off Iraq, at least three near Fujairah. About a fifth of the 174 tankers in the Gulf shuttle trade have been hit at least once, and some STS transfers have moved to Sohar. The US Navy has helped about 33 ships a day transit in December; crude flows through the strait over the past month are put at about 11.7 million b/d, roughly 68% of the pre-war average.",
+          "source": "Marine Insight, citing BBC Verify",
+          "date": "2026-12-22",
+          "url": "https://www.marineinsight.com/strait-of-hormuz-record-weekly-ship-attacks/"
         },
         {
           "title": "Red Sea: Bab el-Mandeb transits up 22% in November; Maersk and Hapag-Lloyd phasing in returns",
@@ -113,18 +113,25 @@
       "name": "Markets",
       "items": [
         {
-          "title": "Stocks (Mon Dec 21 close; today's session not yet open): S&P 500 7,349.16 (+0.7%), Dow 49,799.83 (+0.5%), Nasdaq 25,017.28 (+0.5%)",
+          "title": "Stocks (Mon Dec 21 close, latest completed session): S&P 500 7,349.16 (+0.7%), Dow 49,799.83 (+0.5%), Nasdaq 25,017.28 (+0.5%)",
           "summary": "The S&P 500 rose 47.83 points, the Dow 225.20 and the Nasdaq 129.10, a fourth straight gain led by AI-linked technology shares. AP said the S&P 500 is back within 6% of its record after being nearly 12% below it last week.",
           "source": "AP via WPTF",
           "date": "2026-12-21",
           "url": "https://www.wptf.com/2026/12/21/20158/"
         },
         {
-          "title": "Oil (Dec 21 settle): Brent $90.61 (+0.7%), WTI $81.67 (+1.2%)",
-          "summary": "February Brent rose $0.59, its fourth straight gain and highest settle since Dec 8; February WTI rose $0.98. Reported drivers were tanker attacks near Hormuz and Oman and the Jazan port strike, set against IEA forecasts of a 2027 surplus.",
-          "source": "Global Oil Shock",
-          "date": "2026-12-21",
-          "url": "https://globaloilshock.com/en/news/brent-90-61-close-tanker-hit-off-oman-21-december-2026/"
+          "title": "Tuesday's open (Dec 22): chip stocks lower after Congress passes AI-chip export bill; Nasdaq about −1.1%",
+          "summary": "Early in the session the S&P 500 was down about 0.5% and the Dow up about 0.2%, after four straight gains. Congress passed the Export Controls Modernization Act limiting advanced chip sales to China (House 331–0 on Monday), sending it to the President. Nvidia was down nearly 5%, Micron about 6% and AMD more than 7%. These are intraday figures, not closing levels.",
+          "source": "Oninvest; TipRanks",
+          "date": "2026-12-22",
+          "url": "https://en.oninvest.com/article/u-s-stocks-fell-for-the-first-time-after-four-days-of-gains-congress-dealt-a-blow-to-chipmakers"
+        },
+        {
+          "title": "Oil: Brent $92.20 (+1.8%), WTI $83.01 (+1.6%) on Tuesday morning after Monday's $90.61 / $81.67 settle",
+          "summary": "Prices at about 7:40 a.m. ET on Dec 22 for February contracts, as reported attacks on Gulf shipping continued. Saudi crude exports rose to 6.27 million b/d in October, an eight-month high and 16.5% above September.",
+          "source": "The Company Chronicle",
+          "date": "2026-12-22",
+          "url": "https://thecompanychronicle.com/story/oil-prices-rise-hormuz-tanker-risk-diesel-december-22-2026"
         },
         {
           "title": "US natural gas (Dec 21): January contract down 7 cents (2.0%) to $3.50/mmBtu",
@@ -134,38 +141,45 @@
           "url": "https://investrade.com/market-review-december-21-2026/"
         },
         {
-          "title": "10-year Treasury yield 5.01% (Dec 21), up from 4.98%; next Fed meeting Jan 26–27",
-          "summary": "The 2-year yield rose 5 basis points to 4.86%. The Fed raised its target range to 4.00%–4.25% earlier this month.",
-          "source": "AP via WPTF; Eurasia Business News",
-          "date": "2026-12-21",
-          "url": "https://eurasiabusinessnews.com/2026/12/22/stock-market-today-december-21-2026-dow-sp-500-and-nasdaq-extend-rally-to-four-straight-gains/"
+          "title": "Rates, FX and overseas (Dec 22, pre-open): 10-year at 5.02%; euro $1.0695, dollar ¥161.63",
+          "summary": "Asia was mixed: Nikkei −0.69%, Shanghai −0.59%, Hang Seng +0.07%. In Europe the DAX was up 194 points at 25,981 and the FTSE 100 up 26 at 10,780 before the US open. Gold was near $3,607.",
+          "source": "Investrade; TipRanks",
+          "date": "2026-12-22",
+          "url": "https://investrade.com/morning-preview-december-22-2026/"
         },
         {
-          "title": "Overseas and FX (Dec 21): Kospi +2.7%, Nikkei +1.6%, DAX +1.3%; euro at $1.0696",
-          "summary": "Indexes rose across much of Europe and Asia. The dollar was near 161.7 yen, and the dollar index slipped about 0.1% while staying near 21-month highs.",
-          "source": "AP via WPTF; Investrade",
-          "date": "2026-12-21",
-          "url": "https://investrade.com/market-review-december-21-2026/"
+          "title": "Company news (Dec 22): FMC suspends dividend and withdraws 2026 free-cash-flow guidance",
+          "summary": "The crop-chemicals maker suspended its quarterly dividend. Reuters reports Intel has commitments from ByteDance, Alibaba and Tencent for more than 2 million Crescent Island chips, potentially over $20 billion, though no firm orders yet. Paychex reported before the open and KB Home reports after the close.",
+          "source": "Investrade",
+          "date": "2026-12-22",
+          "url": "https://investrade.com/morning-preview-december-22-2026/"
         },
         {
-          "title": "Movers and deals (Dec 21): Capital One to buy Cars.com for $17 a share; GM up 7.4%",
-          "summary": "The all-cash Cars.com deal is valued at $993 million; its shares rose 32%. GM, newly added to the Nasdaq 100, was the S&P 500's top gainer, while Anthropic fell 4.2% in its first session in the index. Vistra rose 6.5% on a possible nuclear plant for Amazon at Shippingport, Pa.",
-          "source": "AP via WPTF",
-          "date": "2026-12-21",
-          "url": "https://www.wptf.com/2026/12/21/20158/"
-        },
-        {
-          "title": "Week ahead: PCE inflation Wednesday, Dec 23; early close Thursday, markets shut Friday",
-          "summary": "Core PCE and the updated GDP figures are due during the holiday-shortened week.",
-          "source": "Eurasia Business News; Investrade",
-          "date": "2026-12-21",
-          "url": "https://eurasiabusinessnews.com/2026/12/22/stock-market-today-december-21-2026-dow-sp-500-and-nasdaq-extend-rally-to-four-straight-gains/"
+          "title": "Calendar: consumer confidence today; PCE inflation Wednesday; early close Thursday, markets shut Friday",
+          "summary": "Today (Dec 22): Conference Board consumer confidence at 10:00 ET (estimate 102.0) and a $16 billion 20-year note auction. Wednesday, Dec 23: PCE inflation data and EIA weekly petroleum report. Markets close early Thursday and are shut Friday for Christmas.",
+          "source": "Investrade; The Company Chronicle",
+          "date": "2026-12-22",
+          "url": "https://investrade.com/morning-preview-december-22-2026/"
         }
       ]
     },
     {
       "name": "World",
       "items": [
+        {
+          "title": "Iran says it fired missiles at a US Patriot battery at Kuwait's Ali Al Salem air base",
+          "summary": "The IRGC described it as retaliation for what it called a failed US attack on positions near Jask in southern Iran. The claim had not been independently confirmed in the report.",
+          "source": "Anadolu Agency",
+          "date": "2026-12-22",
+          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714"
+        },
+        {
+          "title": "Iraq: strike on a vehicle on the Karbala–Basra road kills four, reportedly three Iranians and an Iraqi",
+          "summary": "AP reported the dead included a Kataib Hezbollah commander and three Iranian advisers. The US has not claimed the strike and CENTCOM declined comment; Iran called it a US attack and Iraqi PM Ali al-Zaidi condemned it. Iraq has opened an investigation.",
+          "source": "Democracy Now! via Havana Times; Anadolu Agency",
+          "date": "2026-12-22",
+          "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-22-2026/"
+        },
         {
           "title": "Israeli PM Eisenkot meets Trump at Mar-a-Lago today, Dec 22",
           "summary": "The meeting was moved up from January at Trump's request. Israel Hayom lists Iran, Saudi normalization (tied to F-35 sales) and the Gaza 20-point plan as the main agenda items.",
@@ -174,46 +188,32 @@
           "url": "https://www.israelhayom.com/2026/12/20/trump-eisenkot-meeting-mar-a-lago-iran-saudi-gaza/"
         },
         {
-          "title": "Ukraine strikes Krasnodar refinery; rail to Crimea halted after bridge strikes",
-          "summary": "Ukraine hit the Ilsky refinery, and rail traffic to Crimea was stopped after strikes on the Crimean bridge, with Russia arranging ferries for passengers, according to Reuters and BBC reports summarized by Just Security.",
-          "source": "Just Security (citing Reuters, BBC)",
-          "date": "2026-12-21",
-          "url": "https://www.justsecurity.org/180050/early-edition-december-21-2026/"
+          "title": "Ukraine war: Russian strikes on Zaporizhzhia kill six; rail over the Kerch bridge resumes",
+          "summary": "At least 17 were wounded in Zaporizhzhia. Russia restored train traffic to Crimea after weekend Ukrainian drone and missile strikes on the bridge. The Kremlin said it knew of no Ukrainian request to extend holiday ceasefires.",
+          "source": "Democracy Now! via Havana Times; Anadolu Agency",
+          "date": "2026-12-22",
+          "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-22-2026/"
         },
         {
-          "title": "Iran: vehicle explosion near Tehran kills two; Iranian media call it an assassination",
-          "summary": "A pickup truck exploded in a Tehran suburb on Dec 20. Iranian media described it as a targeted killing; no one has confirmed who was responsible.",
-          "source": "Democracy Now!",
-          "date": "2026-12-21",
-          "url": "https://www.democracynow.org/2026/12/21/headlines"
+          "title": "Serbia munitions-plant blast: EU sends experts as reports point to possible Russian role",
+          "summary": "The New York Times reported US intelligence believes Russian intelligence may have caused the explosion; Russia denies it. Reported death tolls differ between sources (16 to at least 20), with close to 1,800 injured.",
+          "source": "Democracy Now! via Havana Times; Euronews",
+          "date": "2026-12-22",
+          "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-22-2026/"
         },
         {
-          "title": "US to advance nearly $7 billion in arms sales to Israel",
-          "summary": "The State Department moved the sales forward over objections from congressional Democrats, the New York Times reported. Separately, a federal judge struck down the policy of holding migrants at Guantánamo Bay.",
-          "source": "Just Security (citing NYT)",
-          "date": "2026-12-21",
-          "url": "https://www.justsecurity.org/180050/early-edition-december-21-2026/"
+          "title": "UN Security Council recommends Catherine Pollard as caretaker Secretary-General for Jan–Feb 2027",
+          "summary": "The recommendation was adopted by acclamation, the Council presidency (Liberia) announced.",
+          "source": "Anadolu Agency",
+          "date": "2026-12-22",
+          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714"
         },
         {
-          "title": "Sudan: MSF says drone strike on Nyala camp killed at least 43, including 10 children",
-          "summary": "A Sudanese lawyers' group blamed the army for the strike in South Darfur; the claim is not independently confirmed.",
-          "source": "Democracy Now!",
-          "date": "2026-12-21",
-          "url": "https://www.democracynow.org/2026/12/21/headlines"
-        },
-        {
-          "title": "DR Congo Ebola outbreak passes 6,600 deaths; WHO calls for humanitarian truces",
-          "summary": "Health officials report more than 13,300 infections. WHO chief Tedros urged pauses in fighting so responders can reach affected areas.",
-          "source": "Democracy Now!",
-          "date": "2026-12-21",
-          "url": "https://www.democracynow.org/2026/12/21/headlines"
-        },
-        {
-          "title": "Caribbean: US strike on boat kills four, third strike since Thursday",
-          "summary": "The Pentagon confirmed the Dec 19 strike. Democracy Now counts at least 257 people killed in such strikes since September; three survivors of a Friday strike were rescued.",
-          "source": "Democracy Now!; Just Security",
-          "date": "2026-12-21",
-          "url": "https://www.democracynow.org/2026/12/21/headlines"
+          "title": "Gaza: strikes kill at least 11 on Monday; French foreign minister Barrot enters Gaza with aid",
+          "summary": "A UNRWA building was among the sites hit. Foreign Minister Barrot became the first foreign minister to enter Gaza since the war began, accompanying an aid delivery.",
+          "source": "Democracy Now! via Havana Times; Euronews",
+          "date": "2026-12-22",
+          "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-22-2026/"
         }
       ]
     },
