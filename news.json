@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T05:59:22-06:00",
+  "updated": "2026-12-23T12:58:28-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
@@ -59,11 +59,18 @@
       "name": "Shipping, Ports & Security",
       "items": [
         {
-          "title": "IRGC says two tankers hit mines near Musandam on Dec 23 (unverified)",
-          "summary": "According to an IRGC statement, one tanker struck a mine north of Khasab and another east of Musandam while using what Iran called unauthorized routes, and fires broke out. The claim has not been independently confirmed; vessel names were not given.",
-          "source": "Trend News Agency",
+          "title": "Hormuz: Iran says more tankers struck mines on Dec 23; counts differ and are unverified",
+          "summary": "Anadolu reported Iran's claim that two more oil tankers hit mines in the Strait of Hormuz, while a later CrispNG wrap put the number at four tankers on fire. The IRGC said US aircraft were escorting two of the ships and claimed it downed a US drone south of Qeshm Island. None of this has been independently confirmed.",
+          "source": "CrispNG / Anadolu",
           "date": "2026-12-23",
-          "url": "https://www.trend.az/iran/4260790.html"
+          "url": "https://crispng.com/global-evening-wrap-december-23-2026/"
+        },
+        {
+          "title": "Iraq: another tanker hit by an unidentified projectile at Basra; US forces disable a blockade runner",
+          "summary": "Anadolu reported a tanker struck at Iraq's Basra port, describing it as the third tanker attacked in Iraqi waters off Basra in one day. Separately, the US military said it disabled a cargo ship that tried to breach its blockade of Iran.",
+          "source": "Anadolu Agency",
+          "date": "2026-12-23",
+          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999"
         },
         {
           "title": "Khor Fakkan: LNG carrier set on fire and a cargo ship hit on Dec 22; crews safe",
@@ -87,11 +94,11 @@
           "url": "https://gcaptain.com/three-more-ships-attacked-as-gulf-shipping-security-crisis-deepens/"
         },
         {
-          "title": "UN reports progress with Iran on a Hormuz safe-passage proposal",
-          "summary": "UN task force leader Jorge Moreira da Silva reported progress in talks with Foreign Minister Abbas Araghchi; a UN spokesperson said the plan can be put into operation once agreed. No timetable was given.",
-          "source": "AP via Boston.com",
+          "title": "Congress sends 2026 water resources bill (WRDA) to the White House",
+          "summary": "The Senate passed the Water Resources Development Act unanimously on Dec 19. It authorizes 138 new feasibility studies and 34 project changes, including a $293m Long Beach deepening, Tampa Harbor to 47 ft and a Gulfport, Mississippi study to deepen from 36 to 46 ft. It is an authorization only; dredging still needs appropriations, and signature had not been reported.",
+          "source": "Seatrade Maritime",
           "date": "2026-12-22",
-          "url": "https://www.boston.com/news/politics/2026/12/22/trump-to-meet-israels-new-prime-minister-eisenkot-in-florida-and-other-mideast-news/"
+          "url": "https://www.seatrade-maritime.com/ports-logistics/congress-sends-port-channel-deepening-bill-to-white-house"
         },
         {
           "title": "Houston Ship Channel: record November containers; crude and product exports up 31% YTD",
@@ -113,11 +120,25 @@
           "url": "https://journalarta.com/en/2026/12/23/stock-market-today-nasdaq-and-sp-500-fall-after-congress-backs-chip-export-curbs/"
         },
         {
-          "title": "Consumer confidence falls to 92.2 in December from 102.4",
-          "summary": "The Conference Board index came in well below forecasts of roughly 101.6–103.7, a 10.2-point drop. The Expectations index was 73.8 and Present Situation 119.9.",
-          "source": "Vista Partners; BabyPips",
-          "date": "2026-12-22",
-          "url": "https://vistapglobal.com/wall-street-slips-as-chip-curbs-nvidia-downgrade-higher-oil-and-weak-confidence-end-four-day-rally-tuesday-december-22-2026-amrz-ant-cibr-eprx-hstxf-modd-nvda-ser-spcx-tenb-well/"
+          "title": "November PCE inflation 3.8% y/y, core 3.4%; final Q3 GDP growth 4.3%",
+          "summary": "Headline PCE prices rose 3.8% from a year earlier versus 3.7% expected in a Reuters poll; core PCE was 3.4%, in line. The monthly headline gain was reported at 0.1%, down from 0.3% in October. The third estimate of Q3 GDP showed 4.3% annualized growth, matching forecasts.",
+          "source": "Shattered (Reuters)",
+          "date": "2026-12-23",
+          "url": "https://shattered.io/pce-inflation-3-8-percent-wall-st-subdued-open-ai-worries-linger-dec-23/"
+        },
+        {
+          "title": "Wednesday morning: Brent down 3.5%, 10-year at 5.02%, dollar index 106.4",
+          "summary": "Brent fell about 3.5% in morning trade after President Trump said there were no immediate plans for military action against Iran; it remains on course for a 54% gain in 2026. The 10-year Treasury yield was 5.02% (5.011% late Tuesday), the dollar index stood at 106.4, up more than 8% this year, and spot gold was $3,584.89/oz, down 0.35%.",
+          "source": "Shattered (Reuters)",
+          "date": "2026-12-23",
+          "url": "https://shattered.io/pce-inflation-3-8-percent-wall-st-subdued-open-ai-worries-linger-dec-23/"
+        },
+        {
+          "title": "Midday Dec 23: indexes modestly higher; markets price about 85% odds of a January Fed hike",
+          "summary": "As of 11:31 am ET the S&P 500 was near 7,330 and the Dow near 49,851, with energy and industrials leading. The 10-year yield was 5.04%. Hub Group, the US freight logistics firm, fell roughly 16–18% after Ernst & Young said it would no longer audit its books and Raymond James downgraded the stock. US markets close early Thursday and are shut Friday.",
+          "source": "The Motley Fool",
+          "date": "2026-12-23",
+          "url": "https://fool.com/coverage/stock-market-today/2026/12/23/stock-market-midday-dec-23-markets-edge-higher-disney-sets-new-52-week-high"
         },
         {
           "title": "Oil (Dec 22 settle): Brent $93.90 (+$3.29, +3.6%), WTI $84.34 (+$2.67, +3.3%)",
@@ -134,25 +155,11 @@
           "url": "https://www.oilpriceapi.com/live/natural-gas-price"
         },
         {
-          "title": "Rates and FX (Dec 22): 10-year Treasury 5.01–5.02%, euro $1.0704, dollar ¥161.67",
-          "summary": "The 10-year yield was flat on the day; the 2-year was 4.85% and the 30-year about 5.41%. The dollar index was little changed near 106.1, sterling was at $1.2795 (+0.17%), and gold eased about 0.6% to near $3,613.",
-          "source": "BabyPips; Journalarta",
-          "date": "2026-12-22",
-          "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-22"
-        },
-        {
-          "title": "Overseas (Dec 22): Europe higher, Asia mostly lower; Kospi −2.2%",
-          "summary": "DAX 25,939.93 (+0.59%), FTSE 100 10,802.32 (+0.45%), CAC 40 8,267.09 (+0.55%). Nikkei 61,014 (−0.69%), Shanghai Composite 3,603.06 (−0.58%), Hang Seng 22,231 (+0.07%); Korea's Kospi fell about 2.2% on chip stocks.",
-          "source": "Journalarta; Vista Partners",
-          "date": "2026-12-22",
-          "url": "https://journalarta.com/en/2026/12/23/stock-market-today-nasdaq-and-sp-500-fall-after-congress-backs-chip-export-curbs/"
-        },
-        {
-          "title": "Today (Dec 23, 8:30 am ET): PCE inflation, final Q3 GDP, durable goods; EIA oil stocks at 10:30",
-          "summary": "Forecasts: core PCE about 3.4% year on year, Q3 GDP 4.3%. A Reuters poll expects a crude stock draw of about 300,000 barrels. The Fed raised rates 25 bp in December and markets widely expect another hike in January.",
-          "source": "BabyPips; Global Oil Shock; Vista Partners",
-          "date": "2026-12-22",
-          "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-22"
+          "title": "Overseas Dec 23: Taiwan's Taiex −3.6%, Nikkei lower, Hang Seng higher",
+          "summary": "Overnight in Asia, Taiwan's Taiex fell 3.6% and the Nikkei declined while the Hang Seng rose. In Europe the STOXX 600 was up about 0.25% during early US trading, per Reuters.",
+          "source": "Unusual Whales",
+          "date": "2026-12-23",
+          "url": "https://unusual-whales.ghost.io/unusual_blog/post/premarket-brief-stocks-pce-inflation-oil-2026-12-23/"
         }
       ]
     },
@@ -160,25 +167,32 @@
       "name": "World",
       "items": [
         {
-          "title": "Trump, after meeting Israeli PM Eisenkot, says no immediate plans to renew strikes on Iran",
-          "summary": "Trump said a decision on next steps would come in January and that Iran should \"behave.\" Eisenkot called it a good meeting. Trump also said he had agreed with Netanyahu to end US military aid to Israel; Eisenkot has not stated a position on that.",
-          "source": "The Hill",
-          "date": "2026-12-22",
-          "url": "https://thehill.com/policy/defense/6298586-trump-eisenkot-meeting-iran-plans/amp/"
+          "title": "Ukraine: overnight Russian drone and missile attack kills at least 19",
+          "summary": "Zelenskyy said Russia launched six waves with more than 240 drones plus missiles. A missile hit Kyiv's Podilskyi Bridge and the capital lost power; seven died in Zaporizhzhia. The death toll rose through the day from at least seven to at least 19.",
+          "source": "CrispNG",
+          "date": "2026-12-23",
+          "url": "https://crispng.com/global-evening-wrap-december-23-2026/"
         },
         {
-          "title": "Iran says it attacked military bases in Kuwait; Kuwait reports interceptions, no damage",
-          "summary": "Kuwait's military said it intercepted missile and drone threats with no casualties or damage. Iran said the strike was retaliation for an alleged US strike near Jask, which Washington has not confirmed. Gulf Cooperation Council states condemned the attacks.",
-          "source": "AP via Boston.com; AND Magazine",
-          "date": "2026-12-22",
-          "url": "https://www.boston.com/news/politics/2026/12/22/trump-to-meet-israels-new-prime-minister-eisenkot-in-florida-and-other-mideast-news/"
+          "title": "Trump says no immediate plan on Iran after meeting Israel's new PM Eisenkot",
+          "summary": "After the Mar-a-Lago meeting, Trump said Washington could decide later if Tehran does not effectively surrender, and said Iran has about another week of oil left. He said future US military aid to Israel would be discussed with Eisenkot.",
+          "source": "Anadolu Agency",
+          "date": "2026-12-23",
+          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999"
         },
         {
-          "title": "Yemen and Saudi Arabia: Houthis claim strikes on Saudi energy sites; 17 killed at a camp near Sanaa",
-          "summary": "The Houthis claimed attacks on Jazan, the Uthmaniyah gas plant and Aramco sites in Riyadh; these claims were not independently confirmed. The Houthi-run health ministry said at least 17 people died in an attack on a camp north of Sanaa and blamed Saudi Arabia, which did not comment.",
-          "source": "AP via Boston.com; AND Magazine",
-          "date": "2026-12-22",
-          "url": "https://www.boston.com/news/politics/2026/12/22/trump-to-meet-israels-new-prime-minister-eisenkot-in-florida-and-other-mideast-news/"
+          "title": "Iraq: Iran condemns US strike that killed four in southern Iraq",
+          "summary": "Three of the four killed were Iranian nationals; Iranian official Mohsen Rezaei warned of retaliation. Kuwait reported missile and drone attacks, and Iraqi PM Ali al-Zaidi said Iraq will not allow its territory to be used for attacks on neighbours.",
+          "source": "10 Things Global News",
+          "date": "2026-12-23",
+          "url": "https://www.10things.news/p/10-things-global-news-23rd-december"
+        },
+        {
+          "title": "Russia expects next US–Russia–Ukraine talks after the New Year holidays",
+          "summary": "Kremlin spokesman Dmitry Peskov gave the timing; no date has been set and no ceasefire has been agreed. Zelenskyy said Kyiv expects a new delivery of US air-defence interceptors after a call with Trump, and Italy is to send 12 Eurofighter jets.",
+          "source": "Anadolu Agency",
+          "date": "2026-12-23",
+          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999"
         },
         {
           "title": "Sudan: drone strike on a market in Nyala kills 43, MSF says",
@@ -188,25 +202,18 @@
           "url": "https://www.boston.com/news/politics/2026/12/22/trump-to-meet-israels-new-prime-minister-eisenkot-in-florida-and-other-mideast-news/"
         },
         {
-          "title": "Ukraine: US ties post-war security guarantees to a Europe–Russia framework",
-          "summary": "Jared Kushner told POLITICO the US will consider guarantees only after Europe and Russia agree a continent-wide security framework. Zelenskyy said Ukraine carried out a successful strike with a domestic FP-7 ballistic missile (not independently verified); Russia said it hit a bridge in Zaporizhzhia and cargo ships near Chornomorsk.",
-          "source": "AND Magazine, citing POLITICO, AP",
-          "date": "2026-12-22",
-          "url": "https://andmagazine.substack.com/p/morning-brief-22-december-2026"
+          "title": "Philippines: Congress endorses Senator Vicente Sotto as vice president",
+          "summary": "Both chambers backed Sotto, 78, six days after Sara Duterte was removed from office; he will serve out the term to June 2028.",
+          "source": "CrispNG",
+          "date": "2026-12-23",
+          "url": "https://crispng.com/global-evening-wrap-december-23-2026/"
         },
         {
-          "title": "Lebanon: UN renews call for a monitoring force as UNIFIL mandate ends Dec 31",
-          "summary": "The 7,500-strong UN peacekeeping mission's mandate expires at year-end, and the UN is urging an international monitoring presence in southern Lebanon to follow it.",
-          "source": "AP via Boston.com",
-          "date": "2026-12-22",
-          "url": "https://www.boston.com/news/politics/2026/12/22/trump-to-meet-israels-new-prime-minister-eisenkot-in-florida-and-other-mideast-news/"
-        },
-        {
-          "title": "US approves possible $12 billion sale to Saudi Arabia of missile-warning and satellite systems",
-          "summary": "The State Department cleared the ballistic-missile warning and satellite communications package; Congress was notified on Dec 18.",
-          "source": "Times of Israel",
-          "date": "2026-12-22",
-          "url": "https://www.timesofisrael.com/liveblog-december-22-2026/"
+          "title": "SpaceX's 16th Starship flight: tower catches both booster and ship at Starbase, Texas",
+          "summary": "The Super Heavy booster was caught by the launch tower and the Starship upper stage about 22 hours later. Musk said both stages were in good condition.",
+          "source": "Anadolu Agency",
+          "date": "2026-12-23",
+          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999"
         }
       ]
     },
@@ -235,25 +242,25 @@
           "url": "https://www.si.com/betting/bills-vs-broncos-prediction-odds-spread-injuries-trends-for-christmas-day-in-nfl-week-16-2026"
         },
         {
-          "title": "Tennis: Sabalenka's 2026 in numbers — 48–13, three titles, two Slam finals",
-          "summary": "She won Brisbane, Indian Wells and Miami (24 career titles) and lost the Australian Open and US Open finals to Elena Rybakina, who ended her 99-week run at No. 1. Sabalenka will defend her Brisbane title in January.",
-          "source": "Tennishead",
+          "title": "Tennis: Dimitrov, Draper, Stephens and Kenin entered in Australian Open 2027 qualifying",
+          "summary": "The qualifying entry lists were released on Dec 22; each must win three matches to reach the main draw, which starts Jan 17. Nick Kyrgios is not on the list.",
+          "source": "Tennis Majors",
           "date": "2026-12-22",
-          "url": "https://tennishead.net/what-aryna-sabalenka-did-so-much-better-than-any-other-wta-player-in-2026"
+          "url": "https://www.tennismajors.com/atp/dimitrov-draper-stephens-and-kenin-in-australian-open-2027-qualifying-kyrgios-not-on-the-list-868463.html"
         },
         {
-          "title": "Tennis: reports that Sinner could miss 2027 remain unconfirmed",
-          "summary": "Sinner, recovering from knee surgery, posted a 2026 season video; online claims that he will miss next season trace to a social-media post, and his team has neither confirmed nor denied them.",
-          "source": "The Big Lead via Yahoo Sports",
+          "title": "Tennis: Djokovic and coach Viktor Troicki reported to have split",
+          "summary": "The partnership began in May and ended after the Paris Masters, according to the report. Djokovic plays the Six Kings Slam exhibition in Riyadh before opening 2027 in Adelaide.",
+          "source": "Tennis Majors",
+          "date": "2026-12-22",
+          "url": "https://www.tennismajors.com/atp/novak-djokovic-and-viktor-troicki-part-ways-after-the-paris-masters-report-868453.html"
+        },
+        {
+          "title": "Tennis: report says Sinner's return not expected before the 2027 clay season",
+          "summary": "An Italian report says doctor Zangrillo has left Sinner's medical team after a disagreement over treatment. Sinner's team has not confirmed the timeline, so this remains unverified.",
+          "source": "Tennis Majors",
           "date": "2026-12-21",
-          "url": "https://sports.yahoo.com/tennis/articles/jannik-sinner-posts-2026-retrospective-185850519.html"
-        },
-        {
-          "title": "Tennis: ATP performance ratings put Sinner's Madrid final win over Zverev top for 2026",
-          "summary": "Sinner's 6-1 6-2 Madrid final scored 9.79, ahead of Alcaraz's 6-2 6-1 Doha final win over Arthur Fils (9.68). Sinner also held 3rd and 4th places. The next events are the Six Kings Slam exhibition from Dec 26 and Brisbane from Jan 2.",
-          "source": "Tennis Temple, citing ATP data",
-          "date": "2026-12-23",
-          "url": "https://en.tennistemple.com/actu/sinner-alcaraz-lead-atps-2026-performance-ratings/e7z2S"
+          "url": "https://www.tennismajors.com/atp/zangrillo-has-left-sinners-medical-team-and-a-return-is-not-expected-before-even-later-in-2027-report-868433.html"
         }
       ]
     }
