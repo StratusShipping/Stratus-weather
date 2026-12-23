@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T13:03:00-06:00",
+  "updated": "2026-12-23T05:59:22-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
@@ -19,39 +19,39 @@
           "url": "https://www.indexbox.io/blog/tanker-freight-rates-product-and-crude-routes-move-unevenly/"
         },
         {
-          "title": "Great Eastern Shipping agrees to buy a 2013-built 49,999 dwt MR",
-          "summary": "The Mumbai-listed owner disclosed the purchase in a stock exchange filing and will pay from internal funds; vessel name, seller and price were not given. Delivery is expected between January and March. The company runs 43 ships of 3.46m dwt, including 16 product tankers, and earlier bought the MR Ardmore Engineer ($35.5m) and LR2 Seriana ($72m).",
+          "title": "VLCC MEG–China at WS 700 on Dec 21, about ten times the 2025 average",
+          "summary": "SSY data cited by Reuters put the benchmark at WS 700 versus a 2025 average of WS 73; the 2026 peak was WS 1,423 in October. Vortexa and Kpler analysts say war risk, rather than fleet supply and demand, has set freight levels this year, with Gulf exports near pre-war volumes via STS relays.",
+          "source": "gCaptain (Reuters)",
+          "date": "2026-12-22",
+          "url": "https://gcaptain.com/supertanker-rates-likely-to-stay-elevated-after-soaring-in-2026/"
+        },
+        {
+          "title": "Great Eastern sells 2007-built MR Jag Pushpa (47,400 dwt)",
+          "summary": "The Mumbai-listed owner has agreed to sell the STX Jinhae-built MR to an undisclosed buyer for delivery between January and March; price not disclosed. The sale follows its agreement to buy a 2013-built 49,999 dwt MR. Fleet stands at 43 owned ships, including 16 product tankers.",
           "source": "Splash247",
           "date": "2026-12-22",
-          "url": "https://splash247.com/great-eastern-back-in-the-market-for-mr-tonnage/"
+          "url": "https://splash247.com/great-eastern-offloads-ageing-mr-in-tanker-fleet-reshuffle/"
         },
         {
-          "title": "Chemical and LPG freight, week 50: 15,000 t at $86/t Rotterdam, $98/t Med, $53/t Ulsan",
-          "summary": "These chemical rates were steady while the Houston–Ulsan assessment fell about 31% on the week; 10,000 t to West Coast India held at $32/t. On LPG, Houston–Chiba (BLPG3) rose $17 to $329/t, about $205,000/day TCE. Spot assessments are dated Dec 11; the report says Hormuz security concerns slowed eastbound chemical traffic.",
-          "source": "ETI TMWO, citing Baltic Exchange",
-          "date": "2026-12-18",
-          "url": "https://etint.substack.com/p/eti-tmwo-week-50-2026-delayed-report"
+          "title": "Jiangsu Zhiyuan wins RMB167.3m order for a 9,800 dwt stainless-steel chemical tanker",
+          "summary": "The Lianyungang yard, set up in 2024, won the tender (about $25m) from Zhejiang Xinyihai Chemical Transportation, under the owner's RMB177m budget. Xinyihai operates five tankers totalling about 32,000 dwt; delivery date not disclosed.",
+          "source": "Splash247",
+          "date": "2026-12-23",
+          "url": "https://splash247.com/jiangsu-zhiyuan-breaks-into-chemical-tanker-market/"
         },
         {
-          "title": "US sanctions 12 companies and an LPG carrier over Iranian product and petrochemical trade",
-          "summary": "The Dec 18 OFAC action covers firms in Iran, Turkey, India, China, Pakistan, Oman and the UAE, plus four individuals and the Barbados-flagged Gas Concept. Nine Liberian-flagged tankers and six companies, including Dubai-based Babylon Navigation, were removed from the list.",
-          "source": "Iran International",
-          "date": "2026-12-18",
-          "url": "https://www.iranintl.com/en/202612182730"
+          "title": "Central Group (Pistiolis) orders four 50,000 dwt MR product tankers in China",
+          "summary": "Signed Dec 15 with Guangzhou Shipyard International and China Shipbuilding Trading; construction at the CSSC Ganghang JV yard starts in 2028, with all four due by 2030. The group ordered 10 MRs at GSI earlier this year in a deal near $500m.",
+          "source": "Splash247",
+          "date": "2026-12-22",
+          "url": "https://splash247.com/pistiolis-hands-chinese-shipyard-venture-its-first-tanker-order/"
         },
         {
-          "title": "EU adds 74 vessels to its Russia list and will bar services to Russian-insured tankers",
-          "summary": "The 22nd package, adopted Dec 17, takes the vessel list to 735. From March 19, 2027, crude, product and LNG tankers with P&I cover from insurers established in Russia lose access to EU ports, chartering, bunkering, towage and STS services, whether or not the ship is listed.",
-          "source": "Baird Maritime",
-          "date": "2026-12-18",
-          "url": "https://bairdmaritime.com/security/incidents/piracy/eu-russia-sanctions-add-vessels"
-        },
-        {
-          "title": "LyondellBasell Channelview: ethylene unit down after Dec 16 fire, cause not yet known",
-          "summary": "Olefins Plant 1, with capacity of 930,000 tonnes a year, was taken offline on Dec 16 and the fire was out the same afternoon. Traders put US spot ethylene at 33 cents/lb, up from 30 cents the day before. No injuries were reported, and the reports reviewed give no restart date.",
-          "source": "ChemAnalyst; Seeking Alpha via TradingView",
-          "date": "2026-12-18",
-          "url": "https://www.chemanalyst.com/NewsAndDeals/NewsDetails/lyondellbasell-shuts-930000-ton-channelview-olefins-plant-46003"
+          "title": "Knutsen NYK raises offer to take KNOT Offshore Partners private to $12.50 per unit",
+          "summary": "The non-binding cash proposal is 25% above last October's $10 offer. Activist 683 Capital and others agreed to sell just over 4m units to Knutsen NYK and withdraw two board nominees ahead of the Dec 29 annual meeting.",
+          "source": "Splash247",
+          "date": "2026-12-22",
+          "url": "https://splash247.com/knutsen-nyk-sweetens-bid-to-take-knot-offshore-partners-private/"
         }
       ]
     },
@@ -59,53 +59,46 @@
       "name": "Shipping, Ports & Security",
       "items": [
         {
-          "title": "LPG carrier Sheng Hai Long struck by projectile in Strait of Hormuz; crew safe",
-          "summary": "The Marshall Islands-flagged LPG tanker was hit on Dec 21 while transiting the strait. India's shipping minister said the whole crew, including five Indian nationals, was safe with no injuries. The report does not name the attacker.",
-          "source": "Business Standard (PTI)",
-          "date": "2026-12-22",
-          "url": "https://www.business-standard.com/world-news/lpg-tanker-with-5-indian-seafarers-hit-by-projectile-in-strait-of-hormuz-126122200507_1.html"
+          "title": "IRGC says two tankers hit mines near Musandam on Dec 23 (unverified)",
+          "summary": "According to an IRGC statement, one tanker struck a mine north of Khasab and another east of Musandam while using what Iran called unauthorized routes, and fires broke out. The claim has not been independently confirmed; vessel names were not given.",
+          "source": "Trend News Agency",
+          "date": "2026-12-23",
+          "url": "https://www.trend.az/iran/4260790.html"
         },
         {
-          "title": "UKMTO: three more ships struck on Dec 22 — off Fao (Iraq), Khor Fakkan (UAE) and Jazan",
-          "summary": "Per Reuters, a projectile hit an LNG carrier near Khor Fakkan and started a fire that was brought under control; no casualties or pollution were reported from the tanker hit near Fao. At Saudi Arabia's Jazan oil terminal a tanker was hit while berthing on Dec 20, with one worker killed and two injured at the pier; operations continued. The IRGC separately claimed two tankers hit mines in the strait, which has not been confirmed.",
-          "source": "IranWire, citing UKMTO and Reuters",
+          "title": "Khor Fakkan: LNG carrier set on fire and a cargo ship hit on Dec 22; crews safe",
+          "summary": "The LNG carrier's fire was put out and all crew were accounted for; a separate cargo ship was also struck. Seven vessels have been reported hit across the region since Dec 20. JMIC counts 233 confirmed incidents since March 1 and 12 ships struck in Hormuz since Dec 1.",
+          "source": "gCaptain",
           "date": "2026-12-22",
-          "url": "https://iranwire.com/en/news/161929-attacks-on-ships-near-the-strait-of-hormuz-average-about-one-a-day/"
+          "url": "https://gcaptain.com/lng-tanker-set-ablaze-as-fresh-attacks-rock-middle-east-shipping/"
         },
         {
-          "title": "Basra STS area: drone hits tanker SHT2, debris lands on OPHELIA1; no casualties",
-          "summary": "The Dec 20 strike hit the SHT2's funnel during a ship-to-ship transfer about 22.5 nm south of Al Faw. It follows a projectile strike on a tanker at Basra on Dec 16 and minor bow damage to the Pure Point the day before.",
-          "source": "Insurance Journal (Bloomberg)",
+          "title": "Red Sea: tanker hit at Saudi Arabia's Jazan oil terminal; pier attack kills one worker",
+          "summary": "UKMTO reported a tanker struck by an unidentified projectile alongside the Jazan terminal on Dec 20. Saudi Arabia's Energy Ministry said a separate attack on a Jazan port pier killed one worker and injured two; the Saudi-led coalition blamed the Houthis.",
+          "source": "AP via Boston.com",
+          "date": "2026-12-22",
+          "url": "https://www.boston.com/news/politics/2026/12/22/trump-to-meet-israels-new-prime-minister-eisenkot-in-florida-and-other-mideast-news/"
+        },
+        {
+          "title": "Hormuz: US-escorted transits about 33 a day; JMIC keeps threat level at Severe",
+          "summary": "US data showed about 33 US-facilitated transits per day on Dec 17–19, up from 32 on Dec 13–16. Two tankers and a bulk carrier were struck in Hormuz and the Gulf of Oman on Dec 20–21, including one off Sohar; no casualties were reported.",
+          "source": "gCaptain",
           "date": "2026-12-21",
-          "url": "https://www.insurancejournal.com/news/international/2026/12/21/896639.htm"
+          "url": "https://gcaptain.com/three-more-ships-attacked-as-gulf-shipping-security-crisis-deepens/"
         },
         {
-          "title": "At least 13 ships attacked around Hormuz and the Gulf in the week of Dec 14–20, the most since February",
-          "summary": "A BBC Verify count of UKMTO reports puts nine incidents around Hormuz and the Gulf of Oman and four off Iraq, at least three near Fujairah. About a fifth of the 174 tankers in the Gulf shuttle trade have been hit at least once, and some STS transfers have moved to Sohar. The US Navy has helped about 33 ships a day transit in December; crude flows through the strait over the past month are put at about 11.7 million b/d, roughly 68% of the pre-war average.",
-          "source": "Marine Insight, citing BBC Verify",
+          "title": "UN reports progress with Iran on a Hormuz safe-passage proposal",
+          "summary": "UN task force leader Jorge Moreira da Silva reported progress in talks with Foreign Minister Abbas Araghchi; a UN spokesperson said the plan can be put into operation once agreed. No timetable was given.",
+          "source": "AP via Boston.com",
           "date": "2026-12-22",
-          "url": "https://www.marineinsight.com/strait-of-hormuz-record-weekly-ship-attacks/"
+          "url": "https://www.boston.com/news/politics/2026/12/22/trump-to-meet-israels-new-prime-minister-eisenkot-in-florida-and-other-mideast-news/"
         },
         {
-          "title": "Red Sea: Bab el-Mandeb transits up 22% in November; Maersk and Hapag-Lloyd phasing in returns",
-          "summary": "Preliminary Lloyd's List data show 1,380 transits in November 2026 against 1,128 a year earlier, with nearly a quarter sailing with AIS off. Maersk and Hapag-Lloyd plan to move three more Asia–Europe services back through Suez between December and January.",
-          "source": "In On Africa, citing Lloyd's List",
-          "date": "2026-12-15",
-          "url": "https://www.inonafrica.com/2026/12/15/the-red-sea-reopens-to-shipping-but-the-corridors-security-remains-fragile/"
-        },
-        {
-          "title": "Panama Canal to cut Neopanamax draft limit to 49 ft from Dec 27",
-          "summary": "The canal's administrator said transits may be reduced to 32 a day in January or February.",
-          "source": "ICIS",
-          "date": "2026-12-15",
-          "url": "https://www.icis.com/explore/resources/news/2026/12/15/11245762/outlook-27-us-chem-tanker-freight-rates-to-remain-strong-while-asia-us-container-rates-should-fall-but-volatility-remains/"
-        },
-        {
-          "title": "New Orleans: riverboat salvage aims to finish by mid-February; main channel stays open",
-          "summary": "The American Heritage capsized after a Nov 13 collision with the tanker Atlantic Asphalt. A safety zone covers Lower Mississippi miles 95.5–96.5 along the left bank, with two-way traffic outside it under draft and tow limits. A preliminary NTSB report cites a steering failure on the tanker.",
-          "source": "Waterways Journal",
-          "date": "2026-12-18",
-          "url": "https://waterwaysjournal.net/2026/12/18/boat-salvage-plan-keeps-commerce-moving"
+          "title": "Houston Ship Channel: record November containers; crude and product exports up 31% YTD",
+          "summary": "Port Houston handled 379,407 TEU in November (+13%), with loaded imports up 28%. Through October, Houston crude and refined product exports each rose 31%, versus 13% and 21% nationally. Deep-draft transits were 1,543 in November (+9%) and barge transits 17,565 (+3%).",
+          "source": "MarineLink",
+          "date": "2026-12-21",
+          "url": "https://www.marinelink.com/news/houston-ship-channel-records-high-exports-545254"
         }
       ]
     },
@@ -113,53 +106,53 @@
       "name": "Markets",
       "items": [
         {
-          "title": "Stocks (Mon Dec 21 close, latest completed session): S&P 500 7,349.16 (+0.7%), Dow 49,799.83 (+0.5%), Nasdaq 25,017.28 (+0.5%)",
-          "summary": "The S&P 500 rose 47.83 points, the Dow 225.20 and the Nasdaq 129.10, a fourth straight gain led by AI-linked technology shares. AP said the S&P 500 is back within 6% of its record after being nearly 12% below it last week.",
-          "source": "AP via WPTF",
-          "date": "2026-12-21",
-          "url": "https://www.wptf.com/2026/12/21/20158/"
-        },
-        {
-          "title": "Tuesday's open (Dec 22): chip stocks lower after Congress passes AI-chip export bill; Nasdaq about −1.1%",
-          "summary": "Early in the session the S&P 500 was down about 0.5% and the Dow up about 0.2%, after four straight gains. Congress passed the Export Controls Modernization Act limiting advanced chip sales to China (House 331–0 on Monday), sending it to the President. Nvidia was down nearly 5%, Micron about 6% and AMD more than 7%. These are intraday figures, not closing levels.",
-          "source": "Oninvest; TipRanks",
+          "title": "Stocks (Tue Dec 22 close, latest completed session): S&P 500 7,318.07 (−0.42%), Dow 49,781.23 (−0.04%), Nasdaq 24,745.98 (−1.08%)",
+          "summary": "Chip stocks led the decline after Congress passed AI-chip export curbs aimed at China and S&P Global Ratings cut Nvidia to AA-; Nvidia closed down 4.6% at $134.93. Energy shares rose with oil. The move ended a four-day gain.",
+          "source": "Journalarta; Vista Partners",
           "date": "2026-12-22",
-          "url": "https://en.oninvest.com/article/u-s-stocks-fell-for-the-first-time-after-four-days-of-gains-congress-dealt-a-blow-to-chipmakers"
+          "url": "https://journalarta.com/en/2026/12/23/stock-market-today-nasdaq-and-sp-500-fall-after-congress-backs-chip-export-curbs/"
         },
         {
-          "title": "Oil: Brent $92.20 (+1.8%), WTI $83.01 (+1.6%) on Tuesday morning after Monday's $90.61 / $81.67 settle",
-          "summary": "Prices at about 7:40 a.m. ET on Dec 22 for February contracts, as reported attacks on Gulf shipping continued. Saudi crude exports rose to 6.27 million b/d in October, an eight-month high and 16.5% above September.",
-          "source": "The Company Chronicle",
+          "title": "Consumer confidence falls to 92.2 in December from 102.4",
+          "summary": "The Conference Board index came in well below forecasts of roughly 101.6–103.7, a 10.2-point drop. The Expectations index was 73.8 and Present Situation 119.9.",
+          "source": "Vista Partners; BabyPips",
           "date": "2026-12-22",
-          "url": "https://thecompanychronicle.com/story/oil-prices-rise-hormuz-tanker-risk-diesel-december-22-2026"
+          "url": "https://vistapglobal.com/wall-street-slips-as-chip-curbs-nvidia-downgrade-higher-oil-and-weak-confidence-end-four-day-rally-tuesday-december-22-2026-amrz-ant-cibr-eprx-hstxf-modd-nvda-ser-spcx-tenb-well/"
         },
         {
-          "title": "US natural gas (Dec 21): January contract down 7 cents (2.0%) to $3.50/mmBtu",
-          "summary": "Gold fell $42.00, or 1.1%, to $3,635.90 an ounce on the same day.",
-          "source": "Investrade",
-          "date": "2026-12-21",
-          "url": "https://investrade.com/market-review-december-21-2026/"
-        },
-        {
-          "title": "Rates, FX and overseas (Dec 22, pre-open): 10-year at 5.02%; euro $1.0695, dollar ¥161.63",
-          "summary": "Asia was mixed: Nikkei −0.69%, Shanghai −0.59%, Hang Seng +0.07%. In Europe the DAX was up 194 points at 25,981 and the FTSE 100 up 26 at 10,780 before the US open. Gold was near $3,607.",
-          "source": "Investrade; TipRanks",
+          "title": "Oil (Dec 22 settle): Brent $93.90 (+$3.29, +3.6%), WTI $84.34 (+$2.67, +3.3%)",
+          "summary": "Prices rose on further tanker attacks off Iraq and the UAE and Houthi claims of strikes on Saudi energy sites, which had not been independently confirmed. January heating oil settled at $3.4213/gal (+2.9%) and RBOB at $2.5033/gal (+1.3%).",
+          "source": "Global Oil Shock; Nation Thailand",
           "date": "2026-12-22",
-          "url": "https://investrade.com/morning-preview-december-22-2026/"
+          "url": "https://globaloilshock.com/en/news/brent-crude-price-tankers-hit-iraq-uae-22-december-2026/"
         },
         {
-          "title": "Company news (Dec 22): FMC suspends dividend and withdraws 2026 free-cash-flow guidance",
-          "summary": "The crop-chemicals maker suspended its quarterly dividend. Reuters reports Intel has commitments from ByteDance, Alibaba and Tencent for more than 2 million Crescent Island chips, potentially over $20 billion, though no firm orders yet. Paychex reported before the open and KB Home reports after the close.",
-          "source": "Investrade",
+          "title": "US natural gas about $3.56/mmBtu on Dec 22, up 6 cents (aggregated quote)",
+          "summary": "OilPriceAPI's daily series shows front-month Henry Hub at $3.56 on Dec 22 versus $3.50 on Dec 21, and $3.54 early Dec 23. This is an aggregated figure, not the official NYMEX settlement.",
+          "source": "OilPriceAPI",
           "date": "2026-12-22",
-          "url": "https://investrade.com/morning-preview-december-22-2026/"
+          "url": "https://www.oilpriceapi.com/live/natural-gas-price"
         },
         {
-          "title": "Calendar: consumer confidence today; PCE inflation Wednesday; early close Thursday, markets shut Friday",
-          "summary": "Today (Dec 22): Conference Board consumer confidence at 10:00 ET (estimate 102.0) and a $16 billion 20-year note auction. Wednesday, Dec 23: PCE inflation data and EIA weekly petroleum report. Markets close early Thursday and are shut Friday for Christmas.",
-          "source": "Investrade; The Company Chronicle",
+          "title": "Rates and FX (Dec 22): 10-year Treasury 5.01–5.02%, euro $1.0704, dollar ¥161.67",
+          "summary": "The 10-year yield was flat on the day; the 2-year was 4.85% and the 30-year about 5.41%. The dollar index was little changed near 106.1, sterling was at $1.2795 (+0.17%), and gold eased about 0.6% to near $3,613.",
+          "source": "BabyPips; Journalarta",
           "date": "2026-12-22",
-          "url": "https://investrade.com/morning-preview-december-22-2026/"
+          "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-22"
+        },
+        {
+          "title": "Overseas (Dec 22): Europe higher, Asia mostly lower; Kospi −2.2%",
+          "summary": "DAX 25,939.93 (+0.59%), FTSE 100 10,802.32 (+0.45%), CAC 40 8,267.09 (+0.55%). Nikkei 61,014 (−0.69%), Shanghai Composite 3,603.06 (−0.58%), Hang Seng 22,231 (+0.07%); Korea's Kospi fell about 2.2% on chip stocks.",
+          "source": "Journalarta; Vista Partners",
+          "date": "2026-12-22",
+          "url": "https://journalarta.com/en/2026/12/23/stock-market-today-nasdaq-and-sp-500-fall-after-congress-backs-chip-export-curbs/"
+        },
+        {
+          "title": "Today (Dec 23, 8:30 am ET): PCE inflation, final Q3 GDP, durable goods; EIA oil stocks at 10:30",
+          "summary": "Forecasts: core PCE about 3.4% year on year, Q3 GDP 4.3%. A Reuters poll expects a crude stock draw of about 300,000 barrels. The Fed raised rates 25 bp in December and markets widely expect another hike in January.",
+          "source": "BabyPips; Global Oil Shock; Vista Partners",
+          "date": "2026-12-22",
+          "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-22"
         }
       ]
     },
@@ -167,53 +160,53 @@
       "name": "World",
       "items": [
         {
-          "title": "Iran says it fired missiles at a US Patriot battery at Kuwait's Ali Al Salem air base",
-          "summary": "The IRGC described it as retaliation for what it called a failed US attack on positions near Jask in southern Iran. The claim had not been independently confirmed in the report.",
-          "source": "Anadolu Agency",
+          "title": "Trump, after meeting Israeli PM Eisenkot, says no immediate plans to renew strikes on Iran",
+          "summary": "Trump said a decision on next steps would come in January and that Iran should \"behave.\" Eisenkot called it a good meeting. Trump also said he had agreed with Netanyahu to end US military aid to Israel; Eisenkot has not stated a position on that.",
+          "source": "The Hill",
           "date": "2026-12-22",
-          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714"
+          "url": "https://thehill.com/policy/defense/6298586-trump-eisenkot-meeting-iran-plans/amp/"
         },
         {
-          "title": "Iraq: strike on a vehicle on the Karbala–Basra road kills four, reportedly three Iranians and an Iraqi",
-          "summary": "AP reported the dead included a Kataib Hezbollah commander and three Iranian advisers. The US has not claimed the strike and CENTCOM declined comment; Iran called it a US attack and Iraqi PM Ali al-Zaidi condemned it. Iraq has opened an investigation.",
-          "source": "Democracy Now! via Havana Times; Anadolu Agency",
+          "title": "Iran says it attacked military bases in Kuwait; Kuwait reports interceptions, no damage",
+          "summary": "Kuwait's military said it intercepted missile and drone threats with no casualties or damage. Iran said the strike was retaliation for an alleged US strike near Jask, which Washington has not confirmed. Gulf Cooperation Council states condemned the attacks.",
+          "source": "AP via Boston.com; AND Magazine",
           "date": "2026-12-22",
-          "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-22-2026/"
+          "url": "https://www.boston.com/news/politics/2026/12/22/trump-to-meet-israels-new-prime-minister-eisenkot-in-florida-and-other-mideast-news/"
         },
         {
-          "title": "Israeli PM Eisenkot meets Trump at Mar-a-Lago today, Dec 22",
-          "summary": "The meeting was moved up from January at Trump's request. Israel Hayom lists Iran, Saudi normalization (tied to F-35 sales) and the Gaza 20-point plan as the main agenda items.",
-          "source": "Israel Hayom",
-          "date": "2026-12-20",
-          "url": "https://www.israelhayom.com/2026/12/20/trump-eisenkot-meeting-mar-a-lago-iran-saudi-gaza/"
+          "title": "Yemen and Saudi Arabia: Houthis claim strikes on Saudi energy sites; 17 killed at a camp near Sanaa",
+          "summary": "The Houthis claimed attacks on Jazan, the Uthmaniyah gas plant and Aramco sites in Riyadh; these claims were not independently confirmed. The Houthi-run health ministry said at least 17 people died in an attack on a camp north of Sanaa and blamed Saudi Arabia, which did not comment.",
+          "source": "AP via Boston.com; AND Magazine",
+          "date": "2026-12-22",
+          "url": "https://www.boston.com/news/politics/2026/12/22/trump-to-meet-israels-new-prime-minister-eisenkot-in-florida-and-other-mideast-news/"
         },
         {
-          "title": "Ukraine war: Russian strikes on Zaporizhzhia kill six; rail over the Kerch bridge resumes",
-          "summary": "At least 17 were wounded in Zaporizhzhia. Russia restored train traffic to Crimea after weekend Ukrainian drone and missile strikes on the bridge. The Kremlin said it knew of no Ukrainian request to extend holiday ceasefires.",
-          "source": "Democracy Now! via Havana Times; Anadolu Agency",
+          "title": "Sudan: drone strike on a market in Nyala kills 43, MSF says",
+          "summary": "Médecins Sans Frontières said the attack in South Darfur on Saturday killed 43 people, including 10 children, and injured more than 150.",
+          "source": "AP via Boston.com",
           "date": "2026-12-22",
-          "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-22-2026/"
+          "url": "https://www.boston.com/news/politics/2026/12/22/trump-to-meet-israels-new-prime-minister-eisenkot-in-florida-and-other-mideast-news/"
         },
         {
-          "title": "Serbia munitions-plant blast: EU sends experts as reports point to possible Russian role",
-          "summary": "The New York Times reported US intelligence believes Russian intelligence may have caused the explosion; Russia denies it. Reported death tolls differ between sources (16 to at least 20), with close to 1,800 injured.",
-          "source": "Democracy Now! via Havana Times; Euronews",
+          "title": "Ukraine: US ties post-war security guarantees to a Europe–Russia framework",
+          "summary": "Jared Kushner told POLITICO the US will consider guarantees only after Europe and Russia agree a continent-wide security framework. Zelenskyy said Ukraine carried out a successful strike with a domestic FP-7 ballistic missile (not independently verified); Russia said it hit a bridge in Zaporizhzhia and cargo ships near Chornomorsk.",
+          "source": "AND Magazine, citing POLITICO, AP",
           "date": "2026-12-22",
-          "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-22-2026/"
+          "url": "https://andmagazine.substack.com/p/morning-brief-22-december-2026"
         },
         {
-          "title": "UN Security Council recommends Catherine Pollard as caretaker Secretary-General for Jan–Feb 2027",
-          "summary": "The recommendation was adopted by acclamation, the Council presidency (Liberia) announced.",
-          "source": "Anadolu Agency",
+          "title": "Lebanon: UN renews call for a monitoring force as UNIFIL mandate ends Dec 31",
+          "summary": "The 7,500-strong UN peacekeeping mission's mandate expires at year-end, and the UN is urging an international monitoring presence in southern Lebanon to follow it.",
+          "source": "AP via Boston.com",
           "date": "2026-12-22",
-          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714"
+          "url": "https://www.boston.com/news/politics/2026/12/22/trump-to-meet-israels-new-prime-minister-eisenkot-in-florida-and-other-mideast-news/"
         },
         {
-          "title": "Gaza: strikes kill at least 11 on Monday; French foreign minister Barrot enters Gaza with aid",
-          "summary": "A UNRWA building was among the sites hit. Foreign Minister Barrot became the first foreign minister to enter Gaza since the war began, accompanying an aid delivery.",
-          "source": "Democracy Now! via Havana Times; Euronews",
+          "title": "US approves possible $12 billion sale to Saudi Arabia of missile-warning and satellite systems",
+          "summary": "The State Department cleared the ballistic-missile warning and satellite communications package; Congress was notified on Dec 18.",
+          "source": "Times of Israel",
           "date": "2026-12-22",
-          "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-22-2026/"
+          "url": "https://www.timesofisrael.com/liveblog-december-22-2026/"
         }
       ]
     },
@@ -221,46 +214,46 @@
       "name": "Sports",
       "items": [
         {
-          "title": "Jaguars 16, Texans 10 (Dec 20): Houston falls to 5–9, Jacksonville wins AFC South",
-          "summary": "C.J. Stroud was 27 of 45 for 235 yards, with a 27-yard touchdown to Marvin Harrison Jr. and two interceptions. Houston converted 1 of 13 third downs and had three turnovers. Ka'imi Fairbairn made a 59-yard field goal.",
-          "source": "ESPN; PlayoffBlitz",
-          "date": "2026-12-20",
-          "url": "https://www.espn.com/nfl/game/_/gameId/401873132/jaguars-texans"
+          "title": "Texans (5–9) at Eagles (4–10) tomorrow, Thursday Dec 24, 7:15 pm CT on Prime Video",
+          "summary": "Houston has lost three straight; Philadelphia was eliminated from playoff contention Saturday. Tanner McKee is expected to start at quarterback for the Eagles with Jalen Hurts on injured reserve; not yet officially confirmed.",
+          "source": "SI; PhillyVoice",
+          "date": "2026-12-21",
+          "url": "https://www.si.com/betting/texans-vs-eagles-prediction-odds-spread-injuries-trends-for-christmas-eve-in-nfl-week-16-2026"
         },
         {
-          "title": "Texans next: at Eagles (4–10), Thursday, Dec 24, 7:15 pm CT, Prime Video",
-          "summary": "Houston is 5–9 and second in the AFC South, which Jacksonville has clinched. NFL.com gives the Texans under a 1% chance of making the playoffs, but they are not yet formally eliminated.",
-          "source": "NFL.com; TeamRankings",
+          "title": "Texans injury report: four listed questionable; C.J. Stroud not listed",
+          "summary": "Henry To'oTo'o, Dominique Robinson, Logan Hall and Jake Hansen are questionable, and David Montgomery is on injured reserve. Check Thursday's final report before kickoff.",
+          "source": "SI",
+          "date": "2026-12-21",
+          "url": "https://www.si.com/betting/texans-vs-eagles-prediction-odds-spread-injuries-trends-for-christmas-eve-in-nfl-week-16-2026"
+        },
+        {
+          "title": "Broncos (11–3, AFC No. 2 seed) host Bills (12–2) on Christmas Day, 3:30 pm CT on Netflix",
+          "summary": "The game at Empower Field pits the AFC's top two teams. Denver lists LB Alex Singleton (ankle, injured in Week 15), RT Mike McGlinchey and S Jonathan Cooper as questionable per SI; Jonah Elliss is on injured reserve.",
+          "source": "SI; BuffaloBills.com",
+          "date": "2026-12-21",
+          "url": "https://www.si.com/betting/bills-vs-broncos-prediction-odds-spread-injuries-trends-for-christmas-day-in-nfl-week-16-2026"
+        },
+        {
+          "title": "Tennis: Sabalenka's 2026 in numbers — 48–13, three titles, two Slam finals",
+          "summary": "She won Brisbane, Indian Wells and Miami (24 career titles) and lost the Australian Open and US Open finals to Elena Rybakina, who ended her 99-week run at No. 1. Sabalenka will defend her Brisbane title in January.",
+          "source": "Tennishead",
           "date": "2026-12-22",
-          "url": "https://www.nfl.com/games/texans-at-eagles-2026-reg-16?tab=overview"
+          "url": "https://tennishead.net/what-aryna-sabalenka-did-so-much-better-than-any-other-wta-player-in-2026"
         },
         {
-          "title": "Broncos 31, Raiders 30 (Dec 20): Denver improves to 11–3",
-          "summary": "Bo Nix threw a 14-yard touchdown to Troy Franklin with 40 seconds left, and Riley Moss intercepted Fernando Mendoza to end the Raiders' last drive. Nix was 30 of 42 for 326 yards, three touchdowns and two interceptions. Las Vegas is 5–9.",
-          "source": "ESPN; Respect My Region",
-          "date": "2026-12-20",
-          "url": "https://www.espn.com/nfl/recap?gameId=401873137"
+          "title": "Tennis: reports that Sinner could miss 2027 remain unconfirmed",
+          "summary": "Sinner, recovering from knee surgery, posted a 2026 season video; online claims that he will miss next season trace to a social-media post, and his team has neither confirmed nor denied them.",
+          "source": "The Big Lead via Yahoo Sports",
+          "date": "2026-12-21",
+          "url": "https://sports.yahoo.com/tennis/articles/jannik-sinner-posts-2026-retrospective-185850519.html"
         },
         {
-          "title": "Broncos (11–3, 1st AFC West) host Bills (12–2) Friday, Dec 25, 3:30 pm CT",
-          "summary": "Buffalo clinched the AFC East on Dec 19. Bills pass rusher Greg Rousseau (knee, 12 sacks) has missed two games and his status is not confirmed.",
-          "source": "FingerLakes1; NFL.com",
-          "date": "2026-12-20",
-          "url": "https://www.fingerlakes1.com/2026/12/20/bills-hope-to-get-greg-rousseau-back-for-christmas-day-game-in-denver/"
-        },
-        {
-          "title": "Tennis: Brisbane International draws seven of the WTA top 10 for early January",
-          "summary": "Rybakina (No. 1), Andreeva (No. 2) and two-time defending champion Sabalenka (No. 3) lead the 48-player field, with Pegula, Muchova, Swiatek and Kostyuk also entered. The article gives Jan 3–10 as dates, though an embedded post says Jan 4–10.",
-          "source": "Tennis Uptodate",
-          "date": "2026-12-09",
-          "url": "https://tennisuptodate.com/wta/no-gentle-start-to-2027-sabalenka-swiatek-and-rybakina-headline-formidable-brisbane-field-with-seven-top-10-players"
-        },
-        {
-          "title": "Tennis: Dellavedova, Schoolkate, Inglis and Micic get Australian Open wild cards",
-          "summary": "The Dec 18 announcement fills all eight men's places and leaves one women's place open. Nick Kyrgios is not on the list; Tennis Australia's Paul Kilderry said he did not apply for a singles wild card. The main draw starts Jan 17.",
-          "source": "Australian Open; Tennis Majors",
-          "date": "2026-12-18",
-          "url": "https://ausopen.com/articles/news/ao-2027-wildcards-dellavedova-schoolkate-inglis-micic"
+          "title": "Tennis: ATP performance ratings put Sinner's Madrid final win over Zverev top for 2026",
+          "summary": "Sinner's 6-1 6-2 Madrid final scored 9.79, ahead of Alcaraz's 6-2 6-1 Doha final win over Arthur Fils (9.68). Sinner also held 3rd and 4th places. The next events are the Six Kings Slam exhibition from Dec 26 and Brisbane from Jan 2.",
+          "source": "Tennis Temple, citing ATP data",
+          "date": "2026-12-23",
+          "url": "https://en.tennistemple.com/actu/sinner-alcaraz-lead-atps-2026-performance-ratings/e7z2S"
         }
       ]
     }
