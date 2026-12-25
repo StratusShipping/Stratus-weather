@@ -1,57 +1,43 @@
 {
-  "updated": "2026-12-24T12:53:00-06:00",
+  "updated": "2026-12-25T05:58:00-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
       "items": [
         {
-          "title": "Baltic clean TCEs: USG–Caribbean MR at $165,000/day; MR Atlantic basket $105,600/day",
-          "summary": "The Baltic Exchange's weekly assessments put TC14 (USG–UKC, 38k) at $95,700/day, TC21 (USG–Caribbean) at $165,000/day and TC2 (UKC–USAC) at $20,200/day. East of Suez, TC1 (MEG–Japan, 75k) was WS1079 or $319,400/day and TC5 (55k) $228,000/day.",
-          "source": "IndexBox (Baltic Exchange)",
+          "title": "Baltic year-end report: VLCC TD3C eases about 15% on the week to just under WS686",
+          "summary": "In its final weekly report of 2026, the Baltic Exchange put the round-trip TCE for a standard VLCC on TD3C (MEG–China) at $717,388/day. TD34 (Gulf of Oman–China) was slightly lower at just over $254,500/day, while West Africa–China was about $193,600/day and US Gulf–China about $207,300/day.",
+          "source": "Seatrade Maritime (Baltic Exchange)",
           "date": "2026-12-21",
-          "url": "https://www.indexbox.io/blog/tanker-freight-rates-product-and-crude-routes-move-unevenly/"
+          "url": "https://www.seatrade-maritime.com/tankers/tanker-and-bulk-carrier-rates-ease-as-year-end-approaches"
         },
         {
-          "title": "Platts: global MR index more than doubled in December to over $87,000/day",
-          "summary": "S&P Global Platts' MR index rose from about $41,000/day on Dec 1 to over $87,000/day by Dec 18; its LR2 clean index neared $300,000/day, up 8% on the month but 7.5% under the late-October high above $321,000/day. Platts notes the spike may be seasonal and concentrated in the Atlantic, with US diesel exports and Latin American imports the main drivers.",
-          "source": "Hellenic Shipping News (S&P Global Platts)",
+          "title": "Crude freight cools into Christmas; TD3C about 51% below its October peak",
+          "summary": "TD3C stood near WS700 on Dec 21 against an October high of WS1,423 and a 2025 average of about WS73. The report attributes MR support to US diesel exports and LR2 support to Middle East naphtha exports, with Hormuz ship-to-ship and shuttle work (per Vortexa and Kpler) still tying up VLCCs.",
+          "source": "The Shipping Brief",
           "date": "2026-12-24",
-          "url": "https://www.hellenicshippingnews.com/clean-tanker-freight-remains-elevated-on-fragile-foundations/"
+          "url": "https://theshippingbrief.substack.com/p/tanker-freight-rates-are-cooling"
         },
         {
-          "title": "VLCC MEG–China near WS700, about ten times the 2025 average",
-          "summary": "SSY assessed the route at WS700 on Dec 21 versus a 2025 average of WS73 and an October peak of WS1,423; the Baltic's TD3C round-trip TCE was about $717,000/day. Kpler expects rates to stay above pre-war levels in 2027 but below 2026 peaks (analyst view).",
-          "source": "gCaptain (Reuters); Seatrade Maritime",
-          "date": "2026-12-22",
-          "url": "https://gcaptain.com/supertanker-rates-likely-to-stay-elevated-after-soaring-in-2026/"
-        },
-        {
-          "title": "Clarksons: sanctions now cover roughly a fifth of crude tanker capacity",
-          "summary": "About 5% of world tonnage is individually sanctioned, with the crude tanker share around four times that; Clarksons also counts nearly 500 ships attacked and damaged in 2026. The EU's 22nd package (Dec 17) added 74 vessels and removed 11, bringing its list to 735.",
-          "source": "Splash247 (Clarksons Research, Sanviz)",
+          "title": "Platts: LR2 clean index near $300,000/day as only 21 LR2s ballast toward the MEG",
+          "summary": "S&P Global's Clean Tanker Global Index was above $155,000/day in mid-December, roughly five times a year earlier. Only 21 LR2s were heading to the Middle East Gulf versus a five-year average of 50, more than 75% of LR2s were in dirty trades in week 50, and the Platts Aframax dirty index fell 41% from October to under $188,000/day.",
+          "source": "IndexBox (S&P Global Platts)",
           "date": "2026-12-24",
-          "url": "https://splash247.com/sanctions-now-cover-a-fifth-of-global-crude-tanker-capacity/"
+          "url": "https://www.indexbox.io/blog/refined-products-tanker-freight-ends-2026-on-a-firmer-but-uneven-footing/"
         },
         {
-          "title": "Jiangsu Zhiyuan wins bid for a 9,800 dwt stainless chemical tanker",
-          "summary": "The Lianyungang yard was named preferred bidder by Zhejiang Xinyihai Chemical Transportation at RMB167.3m ($25m), under the owner's RMB177m budget; no delivery date was given. This is a procurement award, not yet a confirmed signed contract.",
-          "source": "Splash247",
-          "date": "2026-12-23",
-          "url": "https://splash247.com/jiangsu-zhiyuan-breaks-into-chemical-tanker-market/"
-        },
-        {
-          "title": "Seong Ho adds a third 6,800 dwt stainless-steel chemical tanker at SK Oceanplant",
-          "summary": "The Busan owner exercised an option worth $24.9m, lifting the contract to KRW107.7bn ($74.8m). Construction of the three 119.5 m ships now runs to end-June 2029.",
-          "source": "Splash247",
+          "title": "Tanker S&P 2026: 646 sales, values roughly double to about $25bn; MR2 the most traded class",
+          "summary": "Xclusiv counts 646 tankers of 10,000 dwt and above sold in 2026 versus 432 a year earlier (+49.5%), totalling 76.7m dwt. MR2s led with 147 sales (about 23%), VLCC/ULCC sales rose to 136 from 53, and ships aged 16 years or more made up about 56% of deals. Greek owners were net sellers of 47 ships; South Korean buyers took 60.",
+          "source": "Hellenic Shipping News (Xclusiv)",
           "date": "2026-12-24",
-          "url": "https://splash247.com/seong-ho-ups-chemical-tanker-order-at-sk-oceanplant/"
+          "url": "https://www.hellenicshippingnews.com/tanker-sp-activity-soars-in-2026-as-transaction-values-more-than-double/"
         },
         {
-          "title": "Jones Act waiver: 103.2m barrels moved on foreign-flag ships through Dec 16",
-          "summary": "A Cato Institute review of MARAD data counts 377 voyages by 273 foreign-flagged vessels, about 98% energy products. The West Coast, Alaska and Hawaii received over 25m barrels from other US regions and Puerto Rico over 14m barrels. The current extension runs to Feb 14, 2027; the American Maritime Partnership opposes it.",
-          "source": "gCaptain",
-          "date": "2026-12-22",
-          "url": "https://gcaptain.com/jones-act-waiver-shipments-top-100-million-barrels-as-debate-intensifies/"
+          "title": "IMO MSC 112 approves circular consolidating LSA Code application dates for existing ships",
+          "summary": "The circular, approved at the Dec 14–18 session, sets out which life-saving appliance amendments apply to existing ships, up to resolution MSC.589(111), which enters into force Jan 1, 2028. It adds no new requirements; for replacement equipment the contractual delivery date governs. Example: new lifeboat ventilation rules apply to units installed on or after Jan 1, 2029.",
+          "source": "Hellenic Shipping News (BIMCO)",
+          "date": "2026-12-24",
+          "url": "https://www.hellenicshippingnews.com/new-imo-guidance-clarifies-which-life-saving-appliance-requirements-apply-to-existing-ships/"
         }
       ]
     },
@@ -59,53 +45,39 @@
       "name": "Shipping, Ports & Security",
       "items": [
         {
-          "title": "Oman: tanker at anchor north of Sohar hit by projectile, multiple casualties reported",
-          "summary": "UKMTO said the tanker was struck 22 nm north of Sohar on Dec 24 with no environmental impact. A second incident off Shinas was revised: a tug alongside a tanker was hit, not the tanker, and all crew are safe. The attacker has not been identified.",
-          "source": "gCaptain (Reuters, UKMTO)",
-          "date": "2026-12-24",
-          "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/"
+          "title": "UKMTO: tanker attacked 19 nm NE of Khasab on outbound Hormuz transit; crew safe",
+          "summary": "UKMTO classified the Dec 24 incident (1634 UTC) as an attack. The crew were reported safe and accounted for, no environmental impact was reported, and authorities are investigating. The vessel was not named.",
+          "source": "Gulf News (UKMTO)",
+          "date": "2026-12-25",
+          "url": "https://gulfnews.com/uae/300-days-of-usisrael-iran-war-what-happens-next-what-uae-residents-need-to-know-today-dec-25-2026-1.500795829"
         },
         {
-          "title": "Basra: Iraq confirms drone strikes on tankers Flora and Wildebeest on Dec 23",
-          "summary": "UKMTO issued three warnings for Dec 22–23; Iraqi authorities said the two tankers were hit south of Basra with no casualties, and an Iraqi committee says the attacks were not launched from Iraqi territory. US forces separately disabled the Panama-flagged Ken G off Sohar, Oman, the eighth ship stopped under the Iran blockade since July.",
-          "source": "gCaptain",
-          "date": "2026-12-23",
-          "url": "https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught/"
+          "title": "Tanker Al Tarf struck off Shinas, Oman: three Indian seafarers injured, two missing",
+          "summary": "The vessel was hit on Dec 24 off Shinas; Engine separately reports a tug attached to a tanker near Shinas being struck by an unknown projectile the same day. The IMO has recorded 183 incidents involving ships in the region and 30 seafarer casualties since March 1, counting only incidents it has confirmed.",
+          "source": "The National; Engine",
+          "date": "2026-12-25",
+          "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
         },
         {
-          "title": "Hormuz transits fell to 126 last week, down 41.4% week on week",
-          "summary": "Kpler and MarineTraffic data show 126 crossings versus a revised 215 the prior week; the figures predate the latest attacks. JMIC assesses deliberate hostile action in the strait as highly likely under current conditions.",
-          "source": "The National (Kpler, MarineTraffic)",
-          "date": "2026-12-24",
-          "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
+          "title": "Iran says two tankers hit mines north of Ghanam island early Dec 25 (unverified)",
+          "summary": "Iran's IRGC, via Tasnim, said two tankers caught fire after striking mines and accused them of carrying oil illegally; the Iranian Navy reported a similar mine strike on Dec 24. The claims, including Iran's tally of 12 ships set on fire by mines in recent days, have not been independently confirmed by UKMTO.",
+          "source": "Anadolu/aNews (DPA)",
+          "date": "2026-12-25",
+          "url": "https://www.anews.com.tr/middle-east/2026/12/25/two-tankers-strike-mines-in-strait-of-hormuz-iran-says"
         },
         {
-          "title": "LNG carriers struck near Hormuz; Q-Flex Al Shamal damaged",
-          "summary": "One LNG carrier was hit near Khor Fakkan, UAE, with a fire extinguished, and Qatar Transport's Al Shamal was damaged in the Gulf with no injuries. European gas futures rose up to 2.6% to €71.94/MWh; EU storage is under 56% full against a 74% five-year average.",
-          "source": "gCaptain (Bloomberg)",
-          "date": "2026-12-23",
-          "url": "https://gcaptain.com/two-lng-tanker-attacks-near-hormuz-jolt-european-gas-market/"
+          "title": "Hormuz oil flows averaged 11.9m b/d in the week to Dec 22, about 70% of pre-war levels",
+          "summary": "Kpler data put the seven-day average at 11.9 million barrels per day against a pre-war 17.1 million. US forces continue escorting vessels and maintaining a blockade of Iranian ports.",
+          "source": "The National (Kpler)",
+          "date": "2026-12-25",
+          "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
         },
         {
-          "title": "Red Sea: Saudi-led coalition intercepts a Houthi cruise missile and two drones",
-          "summary": "The interceptions were reported on Dec 23, a day after Houthi claims of an attack on Saudi Aramco in Riyadh; no damage figures were given.",
-          "source": "Global Oil Shock",
-          "date": "2026-12-23",
-          "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-tankers-basra-23-december-2026/"
-        },
-        {
-          "title": "Houston bunkers: VLSFO down $16/mt, LSMGO down $34/mt; lead times 7–12 days",
-          "summary": "Engine's Dec 24 update (09:00 GMT) shows Houston HSFO down $32/mt and the Hi5 spread at $263/mt. About 12 vessels were waiting to bunker at Gibraltar after rough weather halted inbound traffic.",
+          "title": "Gibraltar inbound traffic suspended by rough weather; about 12 ships waiting",
+          "summary": "Port agent MH Bland reported the suspension on Dec 24. Gibraltar LSMGO fell $79/mt after a small stem fixed at $1,060/mt, and the Houston Hi5 spread widened to $263/mt from $247/mt.",
           "source": "Engine",
           "date": "2026-12-24",
           "url": "https://www.engine.online/news/global-market-update-24-dec-85fe"
-        },
-        {
-          "title": "Cuba trade: Ambrey warns of growing US interdiction risk",
-          "summary": "US enforcement now extends to containerised fuel, not only tankers, after November listings of five Cuban tankers and firms in Cyprus, Panama and Havana. Ambrey sees limited direct risk to general Caribbean shipping; authorised humanitarian and agricultural trade may continue.",
-          "source": "Splash247",
-          "date": "2026-12-24",
-          "url": "https://splash247.com/cuba-bound-shipping-faces-mounting-us-enforcement-risks/"
         }
       ]
     },
@@ -113,39 +85,46 @@
       "name": "Markets",
       "items": [
         {
-          "title": "Stocks (Thu Dec 24 half-day close): S&P 500 7,430.93 (+0.7%), Dow 50,539.15 (+0.9%), Nasdaq 25,187.15 (+0.6%)",
-          "summary": "The S&P gained 52.49 points and the Dow 432.69 in the shortened session after the US–China trade truce was extended to July 10 from Jan 10. Year to date the S&P is up 8.6%, the Dow 5.2% and the Nasdaq 8.4%; the VIX eased to 14.86. Markets are closed Dec 25.",
-          "source": "The Company Chronicle (citing Reuters)",
+          "title": "Stocks (Thu Dec 24 half-day close): S&P 500 7,430.92 (+0.71%), Dow 50,539.15 (+0.86%), Nasdaq 25,187.15 (+0.63%)",
+          "summary": "The S&P gained 52.48 points, the Dow 432.69 and the Nasdaq 158.19 in light volume, helped by the US–China trade truce extension to July 10 announced by Treasury Secretary Bessent on Dec 23. For the week the S&P rose 1.78%, the Dow 1.95% and the Nasdaq 1.2%. US markets are closed Dec 25 and reopen Monday, Dec 28.",
+          "source": "N Globe (Reuters)",
+          "date": "2026-12-24",
+          "url": "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24"
+        },
+        {
+          "title": "Oil Dec 24: Brent $90.80 (+0.7%), WTI $80.93 (−0.44%); little changed on the week",
+          "summary": "Brent ended the week up 0.9% and WTI down 0.4% after President Trump ruled out immediate military action against Iran, partly unwinding the risk premium even as ship attacks continued. EIA data showed US commercial crude stocks up about 0.8m barrels to 423.3m in the week to Dec 18. Oil markets were closed Dec 25.",
+          "source": "The National",
+          "date": "2026-12-25",
+          "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
+        },
+        {
+          "title": "10-year Treasury steady near 5.03%; 30-year mortgage average at 7.21%",
+          "summary": "The 10-year yield was essentially unchanged from Wednesday at about 5.03%, and Freddie Mac's 30-year fixed average was 7.21%. The VIX eased to about 14.9 from 15.7, and the Russell 2000 closed at 2,701.40 (+0.5%). The next jobs report is due Jan 8.",
+          "source": "The Company Chronicle",
           "date": "2026-12-24",
           "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
         },
         {
-          "title": "Oil: Brent near $90.20, WTI near $81.10 on Dec 24 after Wednesday's 3.5% drop",
-          "summary": "Wednesday settles were Brent $90.65 (−3.5%) and WTI $81.29 (−3.6%) after President Trump said there were no immediate plans for new action against Iran. Thursday morning trade was about 0.5% lower for Brent; ICE Brent closed early and resumes Monday, Dec 28. No Dec 24 settlement was available at the time of writing.",
-          "source": "UkrMedia; EnergyNow (Reuters quotes)",
+          "title": "AI chip export bill: Trump's position unclear as China signals countermeasures",
+          "summary": "Congress passed the bill unanimously on Dec 21; it would tighten checks on exported advanced chips and further curb China's access to ASML equipment. Bloomberg reported on Dec 23 that Trump was leaning toward a veto, while NBC reported on Dec 24 that he would sign it. Beijing has threatened a response, possibly including rare-earth export limits; USA Rare Earth and MP Materials closed up about 4.7% and 3.7%.",
+          "source": "StockTitan; PBS NewsHour (AP); Bloomberg Law",
           "date": "2026-12-24",
-          "url": "https://ukrmedia.news/en/economics/global-oil-prices-december-24-2026/"
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
         },
         {
-          "title": "EIA weekly (to Dec 18): crude +828,000 bbl to 423.3m vs. an expected draw",
-          "summary": "Analysts had expected a 764,000 bbl draw. Gasoline rose 877,000 bbl, distillates about 1.7m bbl, and refinery utilization was 98.2%.",
-          "source": "EnergyNow",
-          "date": "2026-12-23",
-          "url": "https://energynow.com/2026/12/the-day-before-christmas-oil-prices-stabilize-in-christmas-eve-trading-after-sharp-selloff-as-middle-east-supply-risks-persist/"
+          "title": "Ares fund agrees to buy XPLR Infrastructure's public units for $11.00 cash",
+          "summary": "XPLR units rose 95.64% on Dec 24 after the deal was announced; NextEra will keep about a 30% stake and closing is expected in Q2 2027. Separately, Haveli Investments agreed to acquire Commerce.com for $4.15 a share.",
+          "source": "StockTitan",
+          "date": "2026-12-24",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
         },
         {
-          "title": "10-year Treasury at 5.03%; futures price about 83–85% odds of a January Fed hike",
-          "summary": "The Fed's target range is 4.00%–4.25% after hikes in September and December, and Chair Kevin Warsh says inflation is elevated but not worsening. The dollar was near a 21-month high against major currencies.",
-          "source": "Vista Partners; HDFC Sky",
-          "date": "2026-12-23",
-          "url": "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/"
-        },
-        {
-          "title": "November new home sales fall 11.1% to 562,000 annualized, lowest since Sept 2022",
-          "summary": "The result was well below the 650,000 expected and down 26% year on year; the median price was $411,800. October was revised to 632,000 from 701,000.",
-          "source": "Vista Partners",
-          "date": "2026-12-23",
-          "url": "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/"
+          "title": "All 11 S&P 500 sectors rise on Christmas Eve; communication services lead",
+          "summary": "Communication services gained 1.21%, real estate 1.19% and financials 1.04%, with technology up 0.45%. Twelve S&P stocks hit 52-week highs and none hit lows. The next US release is November's goods trade balance on Dec 28 (consensus deficit $145.8bn).",
+          "source": "WiseView",
+          "date": "2026-12-24",
+          "url": "https://wiseview.ai/news/stock-market-close-2026-12-24"
         }
       ]
     },
@@ -153,53 +132,39 @@
       "name": "World",
       "items": [
         {
-          "title": "Russia–Ukraine 48-hour Christmas truce in effect until late Dec 25",
-          "summary": "The US-brokered pause began at 11:01 pm Kyiv time on Dec 23, after a Russian missile and drone barrage that officials say killed 17. Russia accused Ukraine of breaches, which AP could not verify. It is the first of three planned pauses, with others set for Dec 31–Jan 2 and Jan 6–8.",
-          "source": "AP via KPRC Click2Houston",
-          "date": "2026-12-24",
-          "url": "https://www.click2houston.com/news/world/2026/12/24/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine/"
+          "title": "Iran conflict reaches day 300; Kuwait reports drone attacks on Dec 25",
+          "summary": "Kuwait said its air defences responded to hostile drones on Christmas Day. Iran claimed three US MQ-9 drones were downed or disabled, which the US has not confirmed, and Trump said late Dec 24 that the US 'controlled' Iran's oil and Hormuz; Gulf News notes these claims are not independently verified.",
+          "source": "Gulf News",
+          "date": "2026-12-25",
+          "url": "https://gulfnews.com/uae/300-days-of-usisrael-iran-war-what-happens-next-what-uae-residents-need-to-know-today-dec-25-2026-1.500795829"
         },
         {
-          "title": "European leaders seek a ceasefire through Jan 8; Moscow rejects an extension",
-          "summary": "France, Germany, Italy, Poland, the UK and EU leaders asked for a full ceasefire from Dec 24 to Jan 8; the Kyiv Independent reports Russia declined. Separately, the IMF approved a $1.6bn tranche for Ukraine.",
-          "source": "Rio Times (Europe brief)",
-          "date": "2026-12-24",
-          "url": "https://www.riotimesonline.com/europe-intelligence-brief-thursday-december-24-2026"
+          "title": "Russia–Ukraine: first 48-hour holiday ceasefire runs to 23:01 Kyiv time Dec 25; two more scheduled",
+          "summary": "Ukrainian negotiator Davyd Arakhamia set out three 48-hour windows: from 23:01 on Dec 23, Dec 30 and Jan 5 (Kyiv time). He said official talks on wider prisoner exchanges would follow after New Year.",
+          "source": "War History (Arakhamia statement)",
+          "date": "2026-12-23",
+          "url": "https://warhistory.org/maps/ukraine/2026-12-23/ukrainian-negotiator-arakhamia-sets-out-3-holiday-ceasefires-of-48-hours-agreed-with-russia-the-first-from-23-01-on-23-december-kyiv-time-then-from-30-december-and-5-january"
         },
         {
-          "title": "Finland shoots down an unidentified object from Russia near Pihtipudas",
-          "summary": "The Dec 23 interception caused no injuries. In Poland, President Nawrocki vetoed a Russia sanctions-enforcement bill on Dec 22.",
-          "source": "Rio Times (Europe brief)",
+          "title": "Pentagon agrees to fly immigration-enforcement flights, AP reports from memo",
+          "summary": "A memorandum obtained by AP approves 800 flight hours through September 2027 and up to nine flights a week, with DHS reimbursing flights outside the US (for example Harlingen, Texas to Honduras). A September memo had approved up to 5,000 National Guard troops for support at ICE facilities. The Pentagon declined to comment on the documents.",
+          "source": "AP via Yahoo News",
           "date": "2026-12-24",
-          "url": "https://www.riotimesonline.com/europe-intelligence-brief-thursday-december-24-2026"
+          "url": "https://www.yahoo.com/news/us/articles/us-military-support-immigration-enforcement-201619579.html"
         },
         {
-          "title": "Gaza: Israeli strikes kill at least five on Dec 23, Gaza Health Ministry says",
-          "summary": "Strikes hit Deir el-Balah, Khan Younis and Nuseirat. After meeting PM Eisenkot, President Trump said he would back Israeli action if Hamas refuses to disarm under the 20-point plan.",
-          "source": "Riverside Herald",
+          "title": "Christmas-week storm disrupts travel; Texas tornado kills at least one",
+          "summary": "The system could affect up to 35 states, with heavy rain in the Northeast and lake-effect snow near Buffalo; New Jersey declared a statewide emergency. More than 450 US flights were cancelled on Wednesday, and a Tuesday tornado in Jasper County, Texas killed at least one person and damaged over 100 homes. Most of the country clears on Christmas Day.",
+          "source": "Yahoo News (NWS, FlightAware)",
           "date": "2026-12-24",
-          "url": "https://riverside-herald.vercel.app/articles/world-briefing-2026-12-24-morning"
+          "url": "https://www.yahoo.com/news/weather-news/article/christmas-week-storm-threatens-travel-across-most-of-the-us-what-to-expect-day-by-day-102649398.html"
         },
         {
-          "title": "China runs a second maritime enforcement and rescue drill east of Taiwan",
-          "summary": "Taiwan's Defence Ministry tracked 23 Chinese military aircraft, 19 of which crossed the median line, plus six naval vessels and five official ships.",
-          "source": "Riverside Herald (citing CCTV, Taiwan MND)",
-          "date": "2026-12-24",
-          "url": "https://riverside-herald.vercel.app/articles/world-briefing-2026-12-24-morning"
-        },
-        {
-          "title": "Farm bill: five-year, ~$1.4 trillion package sent for signature",
-          "summary": "The bill passed 376–43 in the House and 88–9 in the Senate, the first five-year farm bill since 2018; it allows year-round E15 sales and raises farm loan limits. A signing was scheduled for Dec 23; final signing was not confirmed in the sources reviewed.",
-          "source": "Riverside Herald",
-          "date": "2026-12-24",
-          "url": "https://riverside-herald.vercel.app/articles/world-briefing-2026-12-24-morning"
-        },
-        {
-          "title": "Peru: landslide kills 61; rescuers search for about 60 missing",
-          "summary": "Euronews reported the toll on Dec 24; no further detail was given in the bulletin.",
-          "source": "Euronews",
-          "date": "2026-12-24",
-          "url": "https://www.euronews.com/video/2026/12/24/latest-news-bulletin-december-24th-2026-midday"
+          "title": "Medicaid work requirements begin Jan 1 in 12 states; Texas not affected",
+          "summary": "Covered adults must log 80 hours a month of work or community engagement, or earn at least $580 a month. Thirty states and DC took a six-month federal delay to July, while seven non-expansion states, including Texas, have no requirement. CBO estimates 18.5 million enrollees will need to show compliance.",
+          "source": "Yahoo News",
+          "date": "2026-12-23",
+          "url": "https://www.yahoo.com/news/politics/article/medicaid-work-requirements-are-coming-on-jan-1-heres-what-you-need-to-know-to-get-ready-183300767.html"
         }
       ]
     },
@@ -207,46 +172,46 @@
       "name": "Sports",
       "items": [
         {
-          "title": "Texans (5–9) at Eagles (4–10) tonight, Dec 24, 7:15 pm CT on Prime Video",
-          "summary": "Houston is second in the AFC South behind Jacksonville (10–4) and has lost three straight. C.J. Stroud starts; Tanner McKee is expected to start for Philadelphia.",
-          "source": "Fox Sports; SI",
+          "title": "Texans 17, Eagles 13: Stroud finds Marvin Harrison Jr. with 46 seconds left",
+          "summary": "Stroud's 29-yard touchdown pass decided the Christmas Eve game in Philadelphia; he finished 16 of 28 for 114 yards and two TDs. Houston (6–9) ended a three-game skid and sits second in the AFC South behind Jacksonville (10–4). Both teams were already out of playoff contention.",
+          "source": "ESPN (AP)",
           "date": "2026-12-24",
-          "url": "https://www.foxsports.com/nfl/week-16-houston-texans-vs-philadelphia-eagles-dec-24-2026-game-boxscore-11114"
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873140"
         },
         {
-          "title": "Texans: Ingram, Klein, To'oTo'o and Togiai out; Tank Dell questionable",
-          "summary": "Final statuses per Fox Sports. The Eagles are without Saquon Barkley (placed on IR, neck), J. Milton, Will Shipley, D. Cooper and Riq Woolen.",
-          "source": "Fox Sports",
+          "title": "Texans next: at Green Bay on Monday, Jan 4; Marks plays through ankle injury",
+          "summary": "RB Woody Marks (17 carries, 68 yards) played through an ankle injury, and T Braden Smith was hurt in the third quarter with no details given. Kickoff time for the Packers game has not been listed yet.",
+          "source": "ESPN; PhiladelphiaEagles.com",
           "date": "2026-12-24",
-          "url": "https://www.foxsports.com/nfl/week-16-houston-texans-vs-philadelphia-eagles-dec-24-2026-game-boxscore-11114"
+          "url": "https://www.philadelphiaeagles.com/news/game-recap-texans-vs-eagles-nfl-week-16-2026-thursday-night-football-christmas-eve"
         },
         {
-          "title": "Broncos (11–3, 1st AFC West) host Bills (12–2) on Christmas Day, 3:30 pm CT on Netflix",
-          "summary": "Denver leads Kansas City (9–5) by two games and has won three straight; the game is at Empower Field at Mile High.",
-          "source": "Fox Sports; SI",
-          "date": "2026-12-24",
-          "url": "https://www.foxsports.com/nfl/week-16-buffalo-bills-vs-denver-broncos-dec-25-2026-game-boxscore-11116"
+          "title": "Broncos (11–3) host Bills (12–2) today with the inside track to the AFC top seed at stake",
+          "summary": "The Christmas Day game at Empower Field streams on Netflix; Heavy lists kickoff at 4:25 pm ET (3:25 pm CT). Denver has won an NFL-record 18 straight one-score games, and Bo Nix has eight game-winning drives this season.",
+          "source": "Fox Sports (AP); Heavy",
+          "date": "2026-12-22",
+          "url": "https://www.foxsports.com/articles/soccer/christmas-rematch-in-denver-pits-broncos-vs-bills-with-the-afc-top-seed-hanging-in-the-balance"
         },
         {
-          "title": "Broncos practice report: Cooper and Singleton (ankles) sit again; McGlinchey limited",
-          "summary": "OLB Jonathon Cooper and ILB Alex Singleton missed a second straight day, while JL Skinner and Eyioma Uwazurike returned in full from illness. Official game statuses are due today, Dec 24.",
-          "source": "DenverBroncos.com",
+          "title": "Broncos: illness hits the defensive line before Bills game",
+          "summary": "D.J. Jones, Malcolm Roach and Tyler Onyedim missed Wednesday's practice with illness, and Mike McGlinchey was limited. JL Skinner and Eyioma Uwazurike returned Wednesday after missing Tuesday with the flu.",
+          "source": "Heavy (DNVR, Denver Gazette)",
           "date": "2026-12-23",
-          "url": "https://www.denverbroncos.com/news/injuryreport/injury-report-pair-of-broncos-return-to-practice-5-players-do-not-practice-ahead-of-week-16-game-vs-bills"
+          "url": "https://heavy.com/sports/nfl/denver-broncos/injury-update-illness-spreads-locker-room/"
         },
         {
-          "title": "Tennis: James Trotman named Great Britain's Davis Cup captain",
-          "summary": "He succeeds Leon Smith, who stepped down after the Finals in Bologna. Trotman coached Jack Draper to world No. 4.",
-          "source": "Tennis365",
+          "title": "Tennis: women's exhibition 'The Six' opens today in Incheon",
+          "summary": "Sabalenka plays Osaka and Swiatek plays Paolini on Dec 25, with Rybakina and Andreeva given semifinal byes; the final is Dec 27. Prize money is $1.1 million and no ranking points are awarded.",
+          "source": "EssentiallySports",
           "date": "2026-12-23",
-          "url": "https://www.tennis365.com/tennis-news/greg-rusedski-reacts-james-trotman-appointment-davis-cup"
+          "url": "https://www.essentiallysports.com/tennis-news-carlos-alcaraz-novak-djokovic-elena-rybakina-more-full-tennis-schedule-before-the-twenty-twenty-seven-season-begins/"
         },
         {
-          "title": "Tennis: ITIA hands Akira Santillan a seven-year anti-doping ban",
-          "summary": "The suspension, the longest the ITIA has issued for doping breaches, runs from Dec 12, 2026 to Dec 11, 2033 and covers 2019 violations including clenbuterol and tampering; results from Sept 2019 to Feb 2020 are forfeited.",
-          "source": "Tennis365",
+          "title": "Tennis: Six Kings Slam in Riyadh Dec 27–30 without Sinner; United Cup starts Jan 1",
+          "summary": "Alcaraz, Djokovic, Zverev, Medvedev, Ruud and Musetti are entered; Sinner is out recovering from knee surgery. The United Cup runs Jan 1–10 in Perth and Sydney, and the Australian Open main draw runs Jan 17–31.",
+          "source": "EssentiallySports",
           "date": "2026-12-23",
-          "url": "https://www.tennis365.com/tennis-news/jannik-sinner-suspension-drug-test-itia"
+          "url": "https://www.essentiallysports.com/tennis-news-carlos-alcaraz-novak-djokovic-elena-rybakina-more-full-tennis-schedule-before-the-twenty-twenty-seven-season-begins/"
         }
       ]
     }
