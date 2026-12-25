@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T05:58:00-06:00",
+  "updated": "2026-12-25T12:54:00-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
@@ -19,11 +19,11 @@
           "url": "https://theshippingbrief.substack.com/p/tanker-freight-rates-are-cooling"
         },
         {
-          "title": "Platts: LR2 clean index near $300,000/day as only 21 LR2s ballast toward the MEG",
-          "summary": "S&P Global's Clean Tanker Global Index was above $155,000/day in mid-December, roughly five times a year earlier. Only 21 LR2s were heading to the Middle East Gulf versus a five-year average of 50, more than 75% of LR2s were in dirty trades in week 50, and the Platts Aframax dirty index fell 41% from October to under $188,000/day.",
-          "source": "IndexBox (S&P Global Platts)",
-          "date": "2026-12-24",
-          "url": "https://www.indexbox.io/blog/refined-products-tanker-freight-ends-2026-on-a-firmer-but-uneven-footing/"
+          "title": "Platts MR index more than doubles in December to above $87,000/day; LR2 index near $300,000/day",
+          "summary": "S&P Global's Platts Global MR index rose from about $41,000/day on Dec 1 to over $87,000/day by Dec 18 (a year earlier it was about $25,100/day), helped by higher US diesel output, exports to Europe and Latin American demand, with longer transatlantic voyages slowing ships' return to the US Gulf. The LR2 index was close to $300,000/day, about 7.5% below its late-October peak, with only 21 LR2s ballasting to the MEG against a five-year average of 50. Brokers cited said the December MR spike may prove seasonal and Atlantic-focused.",
+          "source": "S&P Global Commodity Insights",
+          "date": "2026-12-22",
+          "url": "https://www.spglobal.com/energy/en/news-research/latest-news/shipping/122226-commodities-2027-clean-tanker-freight-remains-elevated-on-fragile-foundations"
         },
         {
           "title": "Tanker S&P 2026: 646 sales, values roughly double to about $25bn; MR2 the most traded class",
@@ -71,6 +71,13 @@
           "source": "The National (Kpler)",
           "date": "2026-12-25",
           "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
+        },
+        {
+          "title": "Iraq: tanker Golden Eagle reported struck near Basra port on Dec 24",
+          "summary": "Iraqi media reported that unidentified actors hit the oil tanker near Basra; the attacker has not been confirmed. The Critical Threats Project assesses that Iran or Iran-backed Iraqi groups have likely struck at least seven vessels in Iraqi waters since Dec 15.",
+          "source": "Critical Threats (ISW/AEI)",
+          "date": "2026-12-24",
+          "url": "https://www.criticalthreats.org/analysis/iran-update-december-24-2026"
         },
         {
           "title": "Gibraltar inbound traffic suspended by rough weather; about 12 ships waiting",
@@ -139,11 +146,25 @@
           "url": "https://gulfnews.com/uae/300-days-of-usisrael-iran-war-what-happens-next-what-uae-residents-need-to-know-today-dec-25-2026-1.500795829"
         },
         {
+          "title": "Houthis claim strikes on Saudi energy sites; Saudi Arabia reports interceptions over Riyadh",
+          "summary": "The Houthis claimed attacks on the Riyadh refinery, a Riyadh gas power plant and a Yanbu refinery unit on Dec 23 and the Shedgum gas plant on Dec 24; these claims are unverified. Saudi Arabia said it intercepted four drones over Riyadh and a ballistic missile over the Eastern Province on Dec 23. In Yemen, Houthi forces likely took Jabal Arous in Taiz governorate on Dec 24.",
+          "source": "Critical Threats (ISW/AEI)",
+          "date": "2026-12-24",
+          "url": "https://www.criticalthreats.org/analysis/iran-update-december-24-2026"
+        },
+        {
           "title": "Russia–Ukraine: first 48-hour holiday ceasefire runs to 23:01 Kyiv time Dec 25; two more scheduled",
           "summary": "Ukrainian negotiator Davyd Arakhamia set out three 48-hour windows: from 23:01 on Dec 23, Dec 30 and Jan 5 (Kyiv time). He said official talks on wider prisoner exchanges would follow after New Year.",
           "source": "War History (Arakhamia statement)",
           "date": "2026-12-23",
           "url": "https://warhistory.org/maps/ukraine/2026-12-23/ukrainian-negotiator-arakhamia-sets-out-3-holiday-ceasefires-of-48-hours-agreed-with-russia-the-first-from-23-01-on-23-december-kyiv-time-then-from-30-december-and-5-january"
+        },
+        {
+          "title": "Pope Leo XIV's Christmas message highlights children in Ukraine, Gaza and Sudan",
+          "summary": "In the Urbi et Orbi address from St. Peter's Square on Dec 25, the pope called for an 'awakening of conscience', citing civilian casualties in Ukraine, limited aid and recent rains in Gaza, and the long-running war in Sudan. In his homily he also referred to the challenges posed by artificial intelligence.",
+          "source": "PBS NewsHour (AP)",
+          "date": "2026-12-25",
+          "url": "https://www.pbs.org/newshour/world/pope-leo-xivs-christmas-message-decries-suffering-of-children-in-ukraine-gaza-and-sudan"
         },
         {
           "title": "Pentagon agrees to fly immigration-enforcement flights, AP reports from memo",
@@ -158,13 +179,6 @@
           "source": "Yahoo News (NWS, FlightAware)",
           "date": "2026-12-24",
           "url": "https://www.yahoo.com/news/weather-news/article/christmas-week-storm-threatens-travel-across-most-of-the-us-what-to-expect-day-by-day-102649398.html"
-        },
-        {
-          "title": "Medicaid work requirements begin Jan 1 in 12 states; Texas not affected",
-          "summary": "Covered adults must log 80 hours a month of work or community engagement, or earn at least $580 a month. Thirty states and DC took a six-month federal delay to July, while seven non-expansion states, including Texas, have no requirement. CBO estimates 18.5 million enrollees will need to show compliance.",
-          "source": "Yahoo News",
-          "date": "2026-12-23",
-          "url": "https://www.yahoo.com/news/politics/article/medicaid-work-requirements-are-coming-on-jan-1-heres-what-you-need-to-know-to-get-ready-183300767.html"
         }
       ]
     },
@@ -186,8 +200,8 @@
           "url": "https://www.philadelphiaeagles.com/news/game-recap-texans-vs-eagles-nfl-week-16-2026-thursday-night-football-christmas-eve"
         },
         {
-          "title": "Broncos (11–3) host Bills (12–2) today with the inside track to the AFC top seed at stake",
-          "summary": "The Christmas Day game at Empower Field streams on Netflix; Heavy lists kickoff at 4:25 pm ET (3:25 pm CT). Denver has won an NFL-record 18 straight one-score games, and Bo Nix has eight game-winning drives this season.",
+          "title": "Broncos (11–3) host Bills (12–2) this afternoon with the inside track to the AFC top seed at stake",
+          "summary": "The Christmas Day game at Empower Field streams on Netflix; Heavy lists kickoff at 4:25 pm ET (3:25 pm CT). Denver has won an NFL-record 18 straight one-score games, and Bo Nix has eight game-winning drives this season. Result to follow in the next update.",
           "source": "Fox Sports (AP); Heavy",
           "date": "2026-12-22",
           "url": "https://www.foxsports.com/articles/soccer/christmas-rematch-in-denver-pits-broncos-vs-bills-with-the-afc-top-seed-hanging-in-the-balance"
@@ -200,11 +214,11 @@
           "url": "https://heavy.com/sports/nfl/denver-broncos/injury-update-illness-spreads-locker-room/"
         },
         {
-          "title": "Tennis: women's exhibition 'The Six' opens today in Incheon",
-          "summary": "Sabalenka plays Osaka and Swiatek plays Paolini on Dec 25, with Rybakina and Andreeva given semifinal byes; the final is Dec 27. Prize money is $1.1 million and no ranking points are awarded.",
-          "source": "EssentiallySports",
-          "date": "2026-12-23",
-          "url": "https://www.essentiallysports.com/tennis-news-carlos-alcaraz-novak-djokovic-elena-rybakina-more-full-tennis-schedule-before-the-twenty-twenty-seven-season-begins/"
+          "title": "Tennis, The Six (Incheon exhibition): Sabalenka and Swiatek reach the semifinals",
+          "summary": "Sabalenka beat Osaka 6-3, 6-1 in 69 minutes and Swiatek beat Paolini 6-4, 7-5 in 1 hour 42 minutes on Dec 25. On Dec 26 Sabalenka plays Rybakina and Swiatek plays Andreeva; the final is Dec 27 ($500,000 to the winner, no ranking points).",
+          "source": "Tennis Temple",
+          "date": "2026-12-25",
+          "url": "https://en.tennistemple.com/actu/swiatek-beats-paolini-to-reach-the-six-semifinals/H5jv4"
         },
         {
           "title": "Tennis: Six Kings Slam in Riyadh Dec 27–30 without Sinner; United Cup starts Jan 1",
