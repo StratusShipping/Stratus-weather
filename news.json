@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T05:53:00-06:00",
+  "updated": "2026-12-26T12:54:00-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
@@ -26,6 +26,20 @@
           "url": "https://cyprus-mail.com/2026/12/22/eu-tightens-the-net-on-russian-tankers-as-shadow-fleet-sanctions-reach-735-vessels"
         },
         {
+          "title": "Abu Dhabi's EXG agrees to buy 51% of Dubai tanker owner Gulf Energy Maritime",
+          "summary": "The deal values GEM at $875m (enterprise value AED3.21bn) and is expected to close toward the end of Q1 2027, subject to approvals; terms for the stake were not disclosed. GEM runs 18 tankers (five LR1s and 13 chemical/product carriers) with 10 more on order, including six 50,000 dwt product tankers at HD Hyundai yards, and targets 28 ships by 2029.",
+          "source": "Splash247",
+          "date": "2026-12-24",
+          "url": "https://splash247.com/abu-dhabi-investor-swoops-for-control-of-gulf-energy-maritime"
+        },
+        {
+          "title": "Great Eastern Shipping orders two 50,000 dwt MR tankers for 2030 delivery",
+          "summary": "The Mumbai-listed owner disclosed the pair from an unnamed Far East yard, funded internally, with no price given. It is also buying a 2013-built MR and selling the 2007-built Jag Pushpa, both due to complete in Q1; its fleet stands at 43 ships of 3.46m dwt, including 16 product tankers.",
+          "source": "Splash247",
+          "date": "2026-12-24",
+          "url": "https://splash247.com/great-eastern-steps-up-tanker-expansion-with-mr-newbuild-pair"
+        },
+        {
           "title": "Seong Ho Shipping takes option for a third 6,800 dwt stainless chemical tanker at SK Oceanplant",
           "summary": "The option ship is priced at KRW35.9bn (about $24.9m) with delivery by June 30, 2029, lifting the series contract from $49.84m to $74.76m. The 119.5 m tankers were first ordered on July 31, 2026.",
           "source": "Baird Maritime",
@@ -45,18 +59,25 @@
       "name": "Shipping, Ports & Security",
       "items": [
         {
-          "title": "Iran says four tankers struck mines in and around Hormuz on Dec 25 (not independently confirmed)",
-          "summary": "The Iranian Navy said two tankers with navigation systems switched off hit mines and caught fire in the eastern strait late Friday, and the IRGC Navy said two more exploded west of the strait. No ships, owners or crew casualties have been named, and no outside authority has confirmed the incidents.",
-          "source": "Arabian Post; Tasnim",
+          "title": "Iran's navy reports more tanker fires around Hormuz on Dec 26; claims not independently confirmed",
+          "summary": "Iranian state media said a tanker caught fire after hitting a mine in the eastern Strait of Hormuz on Saturday morning, and Al Jazeera reports Iran's navy now counts five tankers set alight in two days. No ship names or casualties were given, and no independent confirmation has been published.",
+          "source": "Al Jazeera (Iranian Navy)",
           "date": "2026-12-26",
-          "url": "https://thearabianpost.com/irgc-puts-fridays-hormuz-tanker-mine-toll-at-four/"
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz"
         },
         {
-          "title": "Iranian Navy reports another tanker fire east of Hormuz on Dec 26 (unverified)",
-          "summary": "Via IRNA, the Navy said a further tanker struck a mine east of the strait, its third such report since Friday evening. Vessel name, cargo and casualties were not given and there is no UKMTO confirmation.",
-          "source": "Report.az (IRNA)",
+          "title": "US and shipping groups dispute Iran's mine account of tanker damage",
+          "summary": "US Treasury Secretary Bessent said on Dec 24 that Iran is not telling the truth about tankers hitting mines, in line with CENTCOM's position that main lanes were cleared earlier this year. BIMCO, Intertanko and the Lloyd's Market Association told AFP that ships are being hit by drones and anti-ship missiles; AFP counts more than 40 IRGC mine claims in three months.",
+          "source": "Stockcircle (AFP)",
           "date": "2026-12-26",
-          "url": "https://report.az/en/other-countries/iranian-navy-says-third-oil-tanker-catches-fire-near-strait-of-hormuz"
+          "url": "https://stockcircle.com/feed/iran-claims-new-tanker-mine-blasts-in-the-strait-of-hormuz-us-calls-it-a-lie-as-4657bee0"
+        },
+        {
+          "title": "Hormuz status, day 301: traffic restricted, about 25 verified transits a day",
+          "summary": "As of 17:00 UTC Dec 26 the tracker rates the strait as restricted, with UKMTO verifying at least 174 transits Dec 10–16 (about 20% of pre-war flow) and 33 AIS-visible ships holding position in the strait and Gulf. It notes most ships now sail with AIS off, so public counts understate traffic; two Indian seafarers were reported missing after a projectile hit a tanker in the Gulf of Oman on Dec 24.",
+          "source": "straits.live (UKMTO)",
+          "date": "2026-12-26",
+          "url": "https://straits.live/"
         },
         {
           "title": "UKMTO: tanker hit by unidentified projectile about 66 nm northeast of Jubail; fire out, crew safe",
@@ -66,18 +87,18 @@
           "url": "https://pgsa.io/incidents/2026-12-25-tanker-struck-by-projectile-and-set-alight-northeast-of-jubail-saudi-arabia"
         },
         {
-          "title": "Hormuz transits: UKMTO verified at least 174 passages Dec 10–16, about 25 a day",
-          "summary": "That is roughly 80% below pre-war traffic, with the strait listed as partially open on day 300 of the restrictions. The tracker notes TradeWinds reporting of four tankers targeted in the Gulf of Oman, with two seafarers missing and at least three injured.",
-          "source": "straits.live (UKMTO, TradeWinds)",
-          "date": "2026-12-25",
-          "url": "https://straits.live/"
-        },
-        {
           "title": "Yemen: air attack reported on a fuel vessel at Ras Isa port",
           "summary": "Houthi-run television said two people were killed; no independent casualty figure is available. Separately, Kataeb Hezbollah claimed a Dec 24 drone attack on a US base in Kuwait, which Kuwait said was launched from Iraq.",
           "source": "Globe TV (news roundup)",
           "date": "2026-12-26",
           "url": "https://globetv.app/news/world-news-24-hours-december-26-2026"
+        },
+        {
+          "title": "Ambrey warns owners in Cuban trade of rising US interdiction and sanctions risk",
+          "summary": "The security firm sees limited direct threat to Caribbean shipping overall but higher risk for vessels serving Cuba, with US enforcement now reaching containerised fuel as well as tankers. In November the US blacklisted five Cuban tankers and managers in Cyprus, Panama and Havana; Treasury guidance says authorised humanitarian and agricultural trade can continue.",
+          "source": "Splash247",
+          "date": "2026-12-24",
+          "url": "https://splash247.com/cuba-bound-shipping-faces-mounting-us-enforcement-risks"
         },
         {
           "title": "Port Houston sets November record at 379,407 TEU, up 13% year on year",
@@ -92,11 +113,11 @@
       "name": "Markets",
       "items": [
         {
-          "title": "Latest session (Thu Dec 24 half-day): S&P 500 7,430.92 (+52.48, +0.71%), Dow 50,539.15 (+432.69, +0.86%), Nasdaq 25,187.15 (+158.19, +0.63%)",
-          "summary": "The extended US–China trade truce supported buying in thin volume (10.42bn shares vs a 20-day average of 18.6bn). For the week the S&P 500 gained 1.78%, the Dow 1.95% and the Nasdaq 1.2%. US markets were closed Dec 25 and reopen Monday, Dec 28.",
-          "source": "N Globe",
+          "title": "Latest session (Thu Dec 24 half-day): S&P 500 7,430.93 (+0.71%), Dow 50,539.15 (+0.86%), Nasdaq 25,187.15 (+0.63%)",
+          "summary": "In the shortened session the S&P gained 52.49 points, the Dow 432.69 and the Nasdaq 158.19, led by communication services after the US–China trade truce was extended to July 10, 2027. For the four-day week the S&P rose 1.78%, the Dow 1.95% and the Nasdaq 1.2%; markets were closed Dec 25 and reopen Monday Dec 28.",
+          "source": "Kalkine Media",
           "date": "2026-12-24",
-          "url": "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24"
+          "url": "https://kalkine.com/news/general-news/why-did-the-sp-500-post-a-second-straight-weekly-gain-of-178-before-christmas"
         },
         {
           "title": "Oil settles Dec 24: Brent Feb $90.80 (+0.17%), WTI Feb $80.93 (−0.44%)",
@@ -104,6 +125,13 @@
           "source": "EnergyNow",
           "date": "2026-12-25",
           "url": "https://energynow.com/2026/12/the-day-before-christmas-oil-prices-stabilize-in-christmas-eve-trading-after-sharp-selloff-as-middle-east-supply-risks-persist/"
+        },
+        {
+          "title": "Rates and volatility Dec 24: 10-year Treasury near 5.03%; VIX 14.83; chip index −4.4% on week",
+          "summary": "The 10-year yield stood around 5.03%, the 2-year near 4.86% and the 30-year near 5.43%. The VIX fell 5.4% to 14.83, its lowest close since Sept 22, while the Philadelphia Semiconductor Index lost 4.4% over the week as Trump said he would sign the AI-chip export bill; the S&P remains about 5% below its Oct 6 record of 7,818.93.",
+          "source": "Kalkine Media",
+          "date": "2026-12-24",
+          "url": "https://kalkine.com/news/general-news/why-did-the-sp-500-post-a-second-straight-weekly-gain-of-178-before-christmas"
         },
         {
           "title": "Asia Dec 25: Nikkei 225 −0.6% to 60,245.04; Shanghai Composite −0.8% to 3,557.74",
@@ -125,6 +153,13 @@
           "source": "AP via AsiaOne; Globe TV",
           "date": "2026-12-26",
           "url": "https://www.asiaone.com/money/shares-fall-japan-and-china-after-us-stocks-finish-second-straight-winning-week"
+        },
+        {
+          "title": "Shipping equities, week to Dec 23: crude tankers +15.4%, product tankers +5.6%",
+          "summary": "Nortilus' weekly tracker shows crude tanker stocks up 108% year to date; LPG gained 7.6% and dry bulk 9.7% on the week. Spot VLCC earnings slipped 6% to about $253,400/day while one-year VLCC time charters held at $175,000/day.",
+          "source": "Nortilus",
+          "date": "2026-12-24",
+          "url": "https://nortilus.substack.com/p/weekly-market-update-week-52"
         }
       ]
     },
@@ -132,11 +167,11 @@
       "name": "World",
       "items": [
         {
-          "title": "Russia strikes Kyiv shortly after 48-hour Christmas ceasefire expires",
-          "summary": "Ballistic missiles hit the capital a little over an hour after the truce lapsed at 21:01 GMT on Dec 25, according to Mayor Vitali Klitschko, who reported explosions. Russia rejected calls to extend the pause; both sides accused each other of violations. Casualty figures were not yet available.",
-          "source": "Globe TV (news roundup)",
+          "title": "Russia strikes Ukraine hours after 48-hour Christmas ceasefire ends; at least 2 killed, 20 injured",
+          "summary": "Ukrainian authorities say ballistic missiles and 73 drones hit overnight after the US-brokered pause expired at 11:01 pm Kyiv time Friday, damaging power and water systems in Kyiv and striking an apartment block in Zaporizhzhia. Ukraine logged 7,383 truce violations, mostly on the front line; two more 48-hour pauses are planned for Dec 30–Jan 1 and Jan 5–7.",
+          "source": "ABC News",
           "date": "2026-12-26",
-          "url": "https://globetv.app/news/world-news-24-hours-december-26-2026"
+          "url": "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448"
         },
         {
           "title": "Finland shoots down object it says was very likely a Russian Kh-101 cruise missile",
