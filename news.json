@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T05:55:00-06:00",
+  "updated": "2026-12-27T12:53:00-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
@@ -10,6 +10,13 @@
           "source": "Hellenic Shipping News (S&P Global Commodity Insights)",
           "date": "2026-12-24",
           "url": "https://www.hellenicshippingnews.com/clean-tanker-freight-remains-elevated-on-fragile-foundations/"
+        },
+        {
+          "title": "Baltic weekly: MEG LR2 TCE about $319,400/day; USG–Caribbean MR at $165,000/day",
+          "summary": "In the latest weekly Baltic assessments, TC1 (75,000 t MEG–Japan) rose 4 points to WS1079 (TCE $319,400/day) and TC5 (55,000 t MEG–Japan) rose 65 points to WS1078 ($228,000/day). In the Atlantic, TC14 (38,000 t USG–UKC) gained 10 points to WS581 ($95,700/day), TC21 (USG–Caribbean) rose $78,600 to $3.21m ($165,000/day), TC2 (UKC–USAC) fell 44 points to WS212 ($20,200/day), and the MR Atlantic triangulation basket eased to $105,600/day.",
+          "source": "IndexBox (Baltic Exchange data)",
+          "date": "2026-12-21",
+          "url": "https://www.indexbox.io/blog/tanker-freight-rates-product-and-crude-routes-move-unevenly/"
         },
         {
           "title": "Clarksons: about a fifth of crude tanker capacity is now under sanctions listings",
@@ -45,13 +52,6 @@
           "source": "Baird Maritime",
           "date": "2026-12-24",
           "url": "https://bairdmaritime.com/shipping/tankers/seong-ho-third-chemical-tanker"
-        },
-        {
-          "title": "Jiangsu Zhiyuan wins first chemical tanker order: one 9,800 dwt stainless ship for $25m",
-          "summary": "The yard's RMB167.3m bid for Zhejiang Xinyihai Chemical Transportation came in under the owner's RMB177m budget; no delivery date was given. Xinyihai operates five tankers totalling just over 32,000 dwt.",
-          "source": "Splash247",
-          "date": "2026-12-23",
-          "url": "https://splash247.com/jiangsu-zhiyuan-breaks-into-chemical-tanker-market/"
         }
       ]
     },
@@ -59,18 +59,18 @@
       "name": "Shipping, Ports & Security",
       "items": [
         {
-          "title": "Iran says more tankers struck mines near Hormuz; US disputes the account",
-          "summary": "Iran's navy reported further tanker fires around the Strait of Hormuz on Dec 26, describing them as mine strikes. US officials and shipping groups contest Iran's version, and the claims have not been independently confirmed.",
-          "source": "Al Jazeera",
-          "date": "2026-12-26",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz"
+          "title": "Gulf attacks on shipping pass 250 confirmed incidents; two seafarers killed on tanker Al Tarf",
+          "summary": "JMIC's Dec 27 advisory confirmed six more attacks over Christmas, taking vessel-related incidents since March 1 to 251; IMO says two crew died and three were injured on the Nicaragua-flagged tanker Al Tarf, hit in the Gulf of Oman on Dec 24. JMIC counted 105 US-facilitated transits on Dec 24–26 (about 35 a day), while about 149 merchant ships were waiting at anchor east of the strait on Sunday.",
+          "source": "gCaptain",
+          "date": "2026-12-27",
+          "url": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/"
         },
         {
-          "title": "UKMTO: tanker hit by unidentified projectile about 66 nm northeast of Jubail; fire out, crew safe",
-          "summary": "UKMTO reported the Dec 25 strike in the Saudi sector of the Gulf. The resulting fire was extinguished and the crew was reported safe; the vessel was not named.",
-          "source": "PGSA (UKMTO)",
-          "date": "2026-12-25",
-          "url": "https://pgsa.io/incidents/2026-12-25-tanker-struck-by-projectile-and-set-alight-northeast-of-jubail-saudi-arabia"
+          "title": "Iran's navy says two more tankers hit mines east of Hormuz on Sunday; not confirmed",
+          "summary": "Iran reported the strikes early Dec 27; JMIC says Iran's recent mine claims remain uncorroborated and CENTCOM says the main shipping routes have been cleared of mines. UKMTO separately reported a tanker hit by a projectile about 69 nm northeast of Jubail, with an engine-room fire and all crew safe.",
+          "source": "Gulf News (UKMTO)",
+          "date": "2026-12-27",
+          "url": "https://gulfnews.com/world/mena/middle-east-war-10-key-updates-for-uae-residents-this-evening-december-27-1.500797551"
         },
         {
           "title": "Hormuz traffic: 6 AIS-visible crossings on Dec 26, about 9% of the pre-crisis rate",
@@ -87,18 +87,18 @@
           "url": "https://startupfortune.com/qatars-lng-ships-are-creeping-back-through-hormuz-despite-fresh-attacks/"
         },
         {
+          "title": "Chemical tanker and product tanker collide off Jindo, South Korea; about 422 kl of bunker fuel spilled",
+          "summary": "The 4,060-ton chemical tanker New Challenge (in ballast) struck the 7,333-ton product tanker DL Amber at about 4:20 am on Dec 25, rupturing a stern fuel tank; all 35 crew were unhurt. The Korea Coast Guard estimates about 422 kl of fuel oil escaped, issued a Level 3 pollution response, and has booked officers from both ships for failing to keep a safe distance.",
+          "source": "Marine Insight / SBS",
+          "date": "2026-12-26",
+          "url": "https://marineinsight.com/tankers-collide-south-korea-oil-spill"
+        },
+        {
           "title": "Red Sea: product tanker Lilac sank after a projectile strike off Djibouti",
           "summary": "Lloyd's List reports the Dominica-flagged product tanker Lilac sank after being hit off Djibouti on Dec 16, with four seafarers missing; Houthi involvement is assessed as likely but not confirmed. Shanghai far-month container futures for April–May 2027 rose more than 14%, while Premier Alliance carriers still plan to return to Suez routings in April–May 2027.",
           "source": "Lloyd's List via Kuehne+Nagel",
           "date": "2026-12-25",
           "url": "https://mykn.kuehne-nagel.com/news/article/red-sea-attack-lifts-container-futures-but"
-        },
-        {
-          "title": "Yemen: air attack reported on a fuel vessel at Ras Isa port",
-          "summary": "Houthi-run television said two people were killed; no independent casualty figure is available. Separately, Kataeb Hezbollah claimed a Dec 24 drone attack on a US base in Kuwait, which Kuwait said was launched from Iraq.",
-          "source": "Globe TV (news roundup)",
-          "date": "2026-12-26",
-          "url": "https://globetv.app/news/world-news-24-hours-december-26-2026"
         },
         {
           "title": "Port Houston sets November record at 379,407 TEU, up 13% year on year",
@@ -134,32 +134,25 @@
           "url": "https://edgeconsultancykw.com/weekly-commodities-summary-26-december-2026/"
         },
         {
-          "title": "Rates: 10-year Treasury about 5.03%; futures price an 85% chance of a January Fed hike",
-          "summary": "The 10-year yield ended Thursday's session near 5.03% and the 30-year near 5.43%. Schwab, citing CME FedWatch on Dec 24, said futures implied 85% odds of a rate increase in January and 63% for March.",
-          "source": "Charles Schwab / Morgan Downey Commodity News",
-          "date": "2026-12-24",
-          "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+          "title": "Treasuries Dec 24: 2-year 4.85%, 10-year 5.04%, 30-year 5.43%; Fed funds at 4.00–4.25%",
+          "summary": "The 10-year closed Thursday at 5.04%, up from 5.02% on Dec 22, after the Fed raised its target range to 4.00–4.25% at its Dec 8–9 meeting on a 12–0 vote. Prediction markets on Dec 26 priced about an 87% chance of another quarter-point increase in January; that is a market price, not Fed guidance.",
+          "source": "PreMarket Daily / The Company Chronicle",
+          "date": "2026-12-27",
+          "url": "https://premarketdaily.com/2026/12/27/week-ahead-fed-minutes-test-sp-500-at-7430-as-chip-bill-awaits-trump/"
         },
         {
-          "title": "Dollar index near 106.1; euro at $1.0704",
-          "summary": "The Dollar Index stood at about 106.06–106.12 at the Dec 24 close, roughly 0.3% lower on the week, with EUR/USD at $1.0704. European TTF gas fell 10.7% on the week, and EU gas storage was 54.7% full on Dec 24.",
-          "source": "Morgan Downey Commodity News",
-          "date": "2026-12-26",
-          "url": "https://commoditynews.morgandowney.com/news"
+          "title": "FX week to Dec 24: euro $1.0695, sterling $1.2775, dollar at ¥161.95",
+          "summary": "On ECB reference rates, EUR/USD eased 0.1% on the week, GBP/USD 0.2%, while USD/JPY rose 0.3%. On Dec 23 the US and China agreed to extend their trade truce by six months to July 10, 2027.",
+          "source": "Ouinex (ECB data)",
+          "date": "2026-12-27",
+          "url": "https://ouinex.com/en/blog/forex-finance-news/markets-week-in-review-27-december-2026"
         },
         {
-          "title": "Week ahead: Fed minutes Wednesday; US markets closed Jan 1",
-          "summary": "Tuesday brings the Conference Board consumer confidence index; on Wednesday, Dec 30, the minutes of the Dec 8–9 FOMC meeting are released at 1:00 pm CT, alongside the EIA weekly petroleum report, and Feb Brent expires. Weekly gas storage follows on Thursday, and US stock and bond markets are closed on Friday, Jan 1.",
-          "source": "StockMarketWatch / Edge Consultancy",
-          "date": "2026-12-26",
-          "url": "https://stockmarketwatch.com/indices/dowjones/reports/week-of-december-21-2026"
-        },
-        {
-          "title": "Asia Dec 25: Nikkei 225 −0.6% to 60,245.04; Shanghai Composite −0.8% to 3,557.74",
-          "summary": "Trading was quiet with most Western markets shut, and chip stocks weighed on Tokyo. AP also put the 10-year Treasury yield at 5.03%, unchanged.",
-          "source": "AP via WPXI",
-          "date": "2026-12-25",
-          "url": "https://www.wpxi.com/news/business/shares-fall-japan/TXQDGHM2ZMZQ7GE2XGI6LO6BY4/"
+          "title": "Week ahead: goods trade Monday, Fed minutes Wednesday, US markets shut Jan 1",
+          "summary": "Monday brings the advance goods trade balance and inventories; Wednesday, Dec 30, the minutes of the December FOMC meeting at 1:00 pm CT; Thursday, jobless claims (forecast 190,000 vs 181,000). US markets are closed Friday, Jan 1, and the December jobs report is due Jan 8 (forecast +70,000). Saudi Arabia's Tadawul index closed 0.66% lower on Sunday.",
+          "source": "The Company Chronicle",
+          "date": "2026-12-27",
+          "url": "https://thecompanychronicle.com/story/weekend-brief-december-27-2026"
         }
       ]
     },
@@ -167,18 +160,32 @@
       "name": "World",
       "items": [
         {
+          "title": "Hezbollah confirms its chief of staff was killed in Israeli strike near Beirut",
+          "summary": "Hezbollah on Dec 27 confirmed the death of Bilal Abu Issa in Saturday's strike at Dohat al-Hoss, about 11 miles from Beirut — the closest strike to the capital since the June ceasefire and the first on a senior Hezbollah figure since Gadi Eisenkot became Israel's prime minister on Dec 10. Lebanese President Joseph Aoun called it a dangerous escalation; Beirut airport flights were suspended Sunday morning during the funeral.",
+          "source": "ABC News / AP",
+          "date": "2026-12-27",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+        },
+        {
+          "title": "Israel: over 100 arrested after anti-government protest closes Tel Aviv highway",
+          "summary": "Tens of thousands blocked Tel Aviv's main highway for hours on Saturday night; police arrested more than 100 and rescue services took over 70 people to hospital, including 23 police officers. Prime Minister Eisenkot promised a firm response, while Netanyahu urged supporters to oppose the government.",
+          "source": "AP via Audacy",
+          "date": "2026-12-27",
+          "url": "https://audacy.com/kdawn/news/world/mideast-israel-gaza-yemen-saudi-iran-27-december-2026-06b9ffa293c44917b64384025629e09f"
+        },
+        {
+          "title": "Saudi Arabia: debris from intercepted missile kills two in Riyadh; Houthis blamed",
+          "summary": "Saudi Civil Defence said two women were killed and 24 people injured on Dec 26. The Saudi-led coalition also reported a transformer at a Jeddah transmission station hit and two drones intercepted over western Saudi Arabia.",
+          "source": "Morning Star / Gulf News",
+          "date": "2026-12-27",
+          "url": "https://morningstaronline.co.uk/article/world-brief-december-27"
+        },
+        {
           "title": "Russia strikes Ukraine hours after 48-hour Christmas ceasefire ends; at least 2 killed, 20 injured",
           "summary": "Ukrainian authorities say ballistic missiles and 73 drones hit overnight after the US-brokered pause expired at 11:01 pm Kyiv time Friday, damaging power and water systems in Kyiv and striking an apartment block in Zaporizhzhia. Ukraine logged 7,383 truce violations, mostly on the front line; two more 48-hour pauses are planned for Dec 30–Jan 1 and Jan 5–7.",
           "source": "ABC News",
           "date": "2026-12-26",
           "url": "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448"
-        },
-        {
-          "title": "Israel says it struck Hezbollah's chief of staff south of Beirut; death not confirmed",
-          "summary": "Israel said it targeted Bilal Abou Issa in an apartment strike in Dohat al-Hoss on Dec 26, the first strike near Beirut since June; neither Israel nor Hezbollah had confirmed his death by Saturday evening. Iraq raised its security alert, and Lebanese authorities say Israeli operations have killed more than 4,300 people in Lebanon since March.",
-          "source": "AFREEQUE (citing Al Jazeera, NNA)",
-          "date": "2026-12-27",
-          "url": "https://afreeque.com/en/news/israel-says-it-has-killed-hezbollah-s-chief-of-staff-iraq-on-high-alert"
         },
         {
           "title": "US warship filmed off Cuba as Trump weighs possible military action",
@@ -195,25 +202,11 @@
           "url": "https://www.euronews.com/2026/12/26/serbia-holds-presidential-elections-after-factory-blast-and-political-shift"
         },
         {
-          "title": "Finland shoots down object it says was very likely a Russian Kh-101 cruise missile",
-          "summary": "President Alexander Stubb said there was no sign it was deliberate; Finland summoned Russia's ambassador on Dec 25 and NATO's Mark Rutte expressed solidarity. The identification is Finland's assessment.",
-          "source": "Globe TV (news roundup)",
-          "date": "2026-12-26",
-          "url": "https://globetv.app/news/world-news-24-hours-december-26-2026"
-        },
-        {
-          "title": "US: winter storms leave about 150,000 without power and disrupt holiday travel",
-          "summary": "FlightAware counted more than 2,600 delays and 400 cancellations by Friday afternoon. A Delta aircraft slid off a taxiway at Minneapolis with no injuries reported.",
-          "source": "Globe TV (FlightAware)",
-          "date": "2026-12-26",
-          "url": "https://globetv.app/news/world-news-24-hours-december-26-2026"
-        },
-        {
-          "title": "Peru mudslide toll rises to 73 with about 60 missing; Ecuador landslides kill at least 17",
-          "summary": "Rescue work continues in Peru. Ecuador's figure was given by minister Roberto Luque.",
-          "source": "Globe TV (news roundup)",
-          "date": "2026-12-26",
-          "url": "https://globetv.app/news/world-news-24-hours-december-26-2026"
+          "title": "Nor'easter brings rain to the Mid-Atlantic and Northeast from today into Tuesday",
+          "summary": "FOX Weather expects 1–2 inches more rain for cities including New York and Philadelphia, coastal gusts of 40–50 mph into Monday with possible power cuts, and snow mainly in higher terrain of northern New England and upstate New York. Latest forecasts show the storm falling short of bomb-cyclone strength.",
+          "source": "FOX Weather",
+          "date": "2026-12-25",
+          "url": "https://www.foxweather.com/weather-news/going-out-bang-coastal-storm-could-bomb-out-ring-new-year-along-east-coast"
         }
       ]
     },
