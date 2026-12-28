@@ -1,57 +1,50 @@
 {
-  "updated": "2026-12-27T12:53:00-06:00",
+  "updated": "2026-12-28T05:54:11-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
       "items": [
         {
-          "title": "Platts: LR2s shift into dirty trades as clean LR2 earnings hold near $300,000/day",
-          "summary": "S&P Global reports more than 75% of LR2s were in dirty trades in week 50, leaving only 21 LR2 ballasters heading to the MEG against a five-year average of 50. Its Aframax dirty index fell 41% from above $317,000/day in October to under $188,000/day, putting the clean LR2 premium at about $110,000/day; the Platts MR index went from about $41,000/day on Dec 1 to above $87,000/day by Dec 18.",
-          "source": "Hellenic Shipping News (S&P Global Commodity Insights)",
+          "title": "ICIS: US chemical tanker rates expected to stay firm into 2027",
+          "summary": "ICIS expects US chemical tanker freight to remain strong into 2027 because the Hormuz closure has removed available tonnage and owners are reluctant to enter the strait, even though clean and chemical cargo volumes are well down year on year. Owners quoted say trade flows would need at least six months to normalise after any end to the conflict; that is the owners' view, not a forecast by ICIS.",
+          "source": "Hellenic Shipping News (ICIS)",
+          "date": "2026-12-28",
+          "url": "https://www.hellenicshippingnews.com/us-chem-tanker-freight-rates-to-remain-strong-while-asia-us-container-rates-should-fall-but-volatility-remains/"
+        },
+        {
+          "title": "Platts clean tanker index above $155,000/day, about five times a year ago",
+          "summary": "S&P Global's Platts Clean Tanker Global Index was above $155,000/day in mid-December versus about $30,000/day a year earlier. The Platts MR index reached more than $87,000/day on Dec 18 (about $25,100/day a year earlier), helped by higher US diesel exports to Europe and Latin America and longer transatlantic voyages; Singapore refining margins were around $2/bbl.",
+          "source": "IndexBox (S&P Global Platts data)",
           "date": "2026-12-24",
-          "url": "https://www.hellenicshippingnews.com/clean-tanker-freight-remains-elevated-on-fragile-foundations/"
+          "url": "https://www.indexbox.io/blog/refined-products-tanker-freight-ends-2026-on-a-firmer-but-uneven-footing/"
         },
         {
-          "title": "Baltic weekly: MEG LR2 TCE about $319,400/day; USG–Caribbean MR at $165,000/day",
-          "summary": "In the latest weekly Baltic assessments, TC1 (75,000 t MEG–Japan) rose 4 points to WS1079 (TCE $319,400/day) and TC5 (55,000 t MEG–Japan) rose 65 points to WS1078 ($228,000/day). In the Atlantic, TC14 (38,000 t USG–UKC) gained 10 points to WS581 ($95,700/day), TC21 (USG–Caribbean) rose $78,600 to $3.21m ($165,000/day), TC2 (UKC–USAC) fell 44 points to WS212 ($20,200/day), and the MR Atlantic triangulation basket eased to $105,600/day.",
-          "source": "IndexBox (Baltic Exchange data)",
-          "date": "2026-12-21",
-          "url": "https://www.indexbox.io/blog/tanker-freight-rates-product-and-crude-routes-move-unevenly/"
+          "title": "Week 52 crude tankers: spot VLCC down 6% to about $253,400/day; Suezmax down 39%",
+          "summary": "For Dec 17–23, Nortilus reports spot VLCC earnings eased 6% to about $253,400/day and Suezmax earnings fell 39%, while one-year VLCC time charters held at $175,000/day. UKMTO logged 16 attacks in the week of Dec 14 and nine more from Dec 21–24.",
+          "source": "Nortilus (weekly market update)",
+          "date": "2026-12-24",
+          "url": "https://nortilus.substack.com/p/weekly-market-update-week-52"
         },
         {
-          "title": "Clarksons: about a fifth of crude tanker capacity is now under sanctions listings",
-          "summary": "Around 5% of world tonnage is on individual sanctions lists, with the crude tanker share roughly four times higher. Sanviz data show sanctioned and Ukrainian-flagged ships carried 47% of the roughly 14m barrels loaded at Russian terminals in the week to Dec 20, down 6 points.",
+          "title": "ADNOC L&S buys four secondhand VLGCs for $525m",
+          "summary": "ADNOC Logistics & Services is acquiring four very large gas carriers for $525m, about $131m each, with the ships to be employed immediately on delivery; sellers and vessel details were not disclosed. Its disclosed VLGC spending since October now totals $849m for seven ships.",
           "source": "Splash247",
-          "date": "2026-12-24",
-          "url": "https://splash247.com/sanctions-now-cover-a-fifth-of-global-crude-tanker-capacity/"
+          "date": "2026-12-28",
+          "url": "https://splash247.com/adnoc-ls-splashes-525m-on-vlgc-quartet/"
         },
         {
-          "title": "EU 22nd package: shadow-fleet list reaches 735 ships; Russian P&I cover barred from March 19, 2027",
-          "summary": "Adopted Dec 17, the package adds 74 vessels and removes 11. From March 19, 2027, crude, product and LNG tankers insured by a Russia-established P&I club lose EU port access and maritime services, and the sanctions framework is extended to end-December 2029.",
-          "source": "Cyprus Mail",
-          "date": "2026-12-22",
-          "url": "https://cyprus-mail.com/2026/12/22/eu-tightens-the-net-on-russian-tankers-as-shadow-fleet-sanctions-reach-735-vessels"
-        },
-        {
-          "title": "Abu Dhabi's EXG agrees to buy 51% of Dubai tanker owner Gulf Energy Maritime",
-          "summary": "The deal values GEM at $875m (enterprise value AED3.21bn) and is expected to close toward the end of Q1 2027, subject to approvals; terms for the stake were not disclosed. GEM runs 18 tankers (five LR1s and 13 chemical/product carriers) with 10 more on order, including six 50,000 dwt product tankers at HD Hyundai yards, and targets 28 ships by 2029.",
+          "title": "South Korea widens newbuild financing for smaller owners",
+          "summary": "KOBC will offer loan-to-value of up to 80% and rate discounts of up to 20 bp for smaller owners ordering at domestic small and mid-sized yards. K-Sure will raise special refund guarantees from KRW735.6bn this year to more than KRW1trn ($748m) in 2027.",
           "source": "Splash247",
-          "date": "2026-12-24",
-          "url": "https://splash247.com/abu-dhabi-investor-swoops-for-control-of-gulf-energy-maritime"
+          "date": "2026-12-28",
+          "url": "https://splash247.com/south-korea-sweetens-newbuild-financing-for-smaller-shipowners/"
         },
         {
-          "title": "Great Eastern Shipping orders two 50,000 dwt MR tankers for 2030 delivery",
-          "summary": "The Mumbai-listed owner disclosed the pair from an unnamed Far East yard, funded internally, with no price given. It is also buying a 2013-built MR and selling the 2007-built Jag Pushpa, both due to complete in Q1; its fleet stands at 43 ships of 3.46m dwt, including 16 product tankers.",
+          "title": "Jiangsu Zhiyuan wins order for 9,800 dwt stainless chemical tanker",
+          "summary": "Lianyungang yard Jiangsu Zhiyuan Shipbuilding was named winning bidder for a 9,800 dwt stainless steel chemical tanker for Zhejiang Xinyihai Chemical Transportation at RMB167.3m ($25m), below the owner's RMB177m budget. No delivery date was given; Xinyihai operates five tankers totalling just over 32,000 dwt.",
           "source": "Splash247",
-          "date": "2026-12-24",
-          "url": "https://splash247.com/great-eastern-steps-up-tanker-expansion-with-mr-newbuild-pair"
-        },
-        {
-          "title": "Seong Ho Shipping takes option for a third 6,800 dwt stainless chemical tanker at SK Oceanplant",
-          "summary": "The option ship is priced at KRW35.9bn (about $24.9m) with delivery by June 30, 2029, lifting the series contract from $49.84m to $74.76m. The 119.5 m tankers were first ordered on July 31, 2026.",
-          "source": "Baird Maritime",
-          "date": "2026-12-24",
-          "url": "https://bairdmaritime.com/shipping/tankers/seong-ho-third-chemical-tanker"
+          "date": "2026-12-23",
+          "url": "https://splash247.com/jiangsu-zhiyuan-breaks-into-chemical-tanker-market/"
         }
       ]
     },
@@ -59,53 +52,46 @@
       "name": "Shipping, Ports & Security",
       "items": [
         {
-          "title": "Gulf attacks on shipping pass 250 confirmed incidents; two seafarers killed on tanker Al Tarf",
-          "summary": "JMIC's Dec 27 advisory confirmed six more attacks over Christmas, taking vessel-related incidents since March 1 to 251; IMO says two crew died and three were injured on the Nicaragua-flagged tanker Al Tarf, hit in the Gulf of Oman on Dec 24. JMIC counted 105 US-facilitated transits on Dec 24–26 (about 35 a day), while about 149 merchant ships were waiting at anchor east of the strait on Sunday.",
-          "source": "gCaptain",
-          "date": "2026-12-27",
-          "url": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/"
+          "title": "JMIC: 251 incidents since March; tanker hit 18 nm northeast of Khasab, crew safe",
+          "summary": "The Joint Maritime Information Centre counts 251 regional maritime security incidents since March 1, including six in the latest 79 hours, and 16 vessels struck in the Strait of Hormuz since Dec 1. UKMTO reported an unidentified projectile hit a tanker about 18 nm northeast of Khasab, Oman, on Dec 27 with all crew safe; JMIC keeps the threat level at 'severe'.",
+          "source": "Gulf News (JMIC/UKMTO)",
+          "date": "2026-12-28",
+          "url": "https://gulfnews.com/world/mena/251-maritime-incidents-jmic-warns-of-more-attacks-on-tankers-in-strait-of-hormuz-1.500797724"
         },
         {
-          "title": "Iran's navy says two more tankers hit mines east of Hormuz on Sunday; not confirmed",
-          "summary": "Iran reported the strikes early Dec 27; JMIC says Iran's recent mine claims remain uncorroborated and CENTCOM says the main shipping routes have been cleared of mines. UKMTO separately reported a tanker hit by a projectile about 69 nm northeast of Jubail, with an engine-room fire and all crew safe.",
-          "source": "Gulf News (UKMTO)",
-          "date": "2026-12-27",
-          "url": "https://gulfnews.com/world/mena/middle-east-war-10-key-updates-for-uae-residents-this-evening-december-27-1.500797551"
+          "title": "Iran's army claims three more tankers hit mines east of Hormuz; unverified",
+          "summary": "Iran's army said three more oil tankers caught fire and were disabled after hitting mines east of the strait between Sunday night and Monday morning, saying they had ignored warnings and switched off AIS. The IRGC had claimed four mine strikes on Sunday. Vessel names and damage have not been independently confirmed.",
+          "source": "Open Magazine (Anadolu)",
+          "date": "2026-12-28",
+          "url": "https://openthemagazine.com/world/strait-of-hormuz-iran-claims-three-more-tankers-caught-fire-after-hitting-naval-mines"
         },
         {
-          "title": "Hormuz traffic: 6 AIS-visible crossings on Dec 26, about 9% of the pre-crisis rate",
-          "summary": "Hormuz.now counted 6 crossings on Dec 26 (3 in, 3 out) and a 7-day average of 7.7 a day — 17 tankers and 37 cargo ships, no LNG or LPG carriers — against a pre-crisis baseline of 84.8 a day; its count covers ships of 80 m or more with AIS switched on. Separately, Kpler and MarineTraffic data cited by The National show weekly crossings falling to 126 from 215 in the week before Dec 24.",
-          "source": "Hormuz.now / The National",
-          "date": "2026-12-27",
+          "title": "JMIC: US forces escorted 105 Hormuz transits Dec 24–26; about 310 ships at anchor",
+          "summary": "According to JMIC, US forces facilitated 105 transits of the Strait of Hormuz from Dec 24 to 26, about 35 a day, and some 310 vessels were stationary at eight monitored anchorages on Dec 27. JMIC did not explain its counting method.",
+          "source": "Gulf News (JMIC)",
+          "date": "2026-12-28",
+          "url": "https://gulfnews.com/world/mena/us-facilitated-105-vessel-transits-through-hormuz-between-december-24-and-26-report-1.500797725"
+        },
+        {
+          "title": "Hormuz AIS count: 7-day average of 7.9 crossings a day, no LNG/LPG carriers",
+          "summary": "Hormuz.now counted 5 AIS-visible commercial crossings in the 24 hours to 05:37 UTC Dec 28 and a 7-day average of 7.9 a day, about 9% of its 84.8/day pre-crisis baseline. The past week's 55 crossings were 17 tankers and 38 cargo ships, with no LNG or LPG carriers; ships with AIS off are not counted, so actual traffic may be higher.",
+          "source": "Hormuz.now",
+          "date": "2026-12-28",
           "url": "https://hormuz.now/traffic"
         },
         {
-          "title": "Gulf LNG shipping running at about half its pre-crisis level",
-          "summary": "Citing Nikkei Asia and Bloomberg, the report puts Middle East LNG shipping near 50% of pre-crisis levels, with about 50 carriers serving Gulf exports against roughly 90 needed. The LNG carriers GasLog Greece and Al Shamal were hit on Dec 22; fires were put out and no crew injuries were reported. Qatar has extended force majeure on supplies to Italy's Edison until early May.",
-          "source": "Startup Fortune (citing Bloomberg, Nikkei, Kpler)",
+          "title": "Red Sea: Saudi-led coalition acts against four more ships accused of supplying Houthis",
+          "summary": "Coalition spokesman Maj. Gen. Turki Al-Malki said four vessels entered Yemeni waters without UNVIM clearance to supply the Houthis via Ras Isa; JMIC says they were reportedly struck, which is unconfirmed, and no ship names were given. Seven ships have now been targeted since Dec 19, and JMIC rates the southern Red Sea and Bab el-Mandeb threat as 'substantial'.",
+          "source": "gCaptain",
           "date": "2026-12-27",
-          "url": "https://startupfortune.com/qatars-lng-ships-are-creeping-back-through-hormuz-despite-fresh-attacks/"
+          "url": "https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis/"
         },
         {
-          "title": "Chemical tanker and product tanker collide off Jindo, South Korea; about 422 kl of bunker fuel spilled",
-          "summary": "The 4,060-ton chemical tanker New Challenge (in ballast) struck the 7,333-ton product tanker DL Amber at about 4:20 am on Dec 25, rupturing a stern fuel tank; all 35 crew were unhurt. The Korea Coast Guard estimates about 422 kl of fuel oil escaped, issued a Level 3 pollution response, and has booked officers from both ships for failing to keep a safe distance.",
-          "source": "Marine Insight / SBS",
-          "date": "2026-12-26",
-          "url": "https://marineinsight.com/tankers-collide-south-korea-oil-spill"
-        },
-        {
-          "title": "Red Sea: product tanker Lilac sank after a projectile strike off Djibouti",
-          "summary": "Lloyd's List reports the Dominica-flagged product tanker Lilac sank after being hit off Djibouti on Dec 16, with four seafarers missing; Houthi involvement is assessed as likely but not confirmed. Shanghai far-month container futures for April–May 2027 rose more than 14%, while Premier Alliance carriers still plan to return to Suez routings in April–May 2027.",
-          "source": "Lloyd's List via Kuehne+Nagel",
-          "date": "2026-12-25",
-          "url": "https://mykn.kuehne-nagel.com/news/article/red-sea-attack-lifts-container-futures-but"
-        },
-        {
-          "title": "Port Houston sets November record at 379,407 TEU, up 13% year on year",
-          "summary": "Loaded imports rose 28% to 183,817 TEU and loaded exports 5% to 139,630 TEU. Total tonnage was 5.06m tons (+21%), and year-to-date container volume reached 4.14m TEU (+4%).",
-          "source": "FreightWaves (Port Houston)",
-          "date": "2026-12-22",
-          "url": "https://www.freightwaves.com/news/texas-port-sets-november-container-record-as-imports-surge-28"
+          "title": "Panama Canal cuts Neopanamax draft to 49 ft from Dec 27",
+          "summary": "The maximum Neopanamax draft was reduced to 49 ft (14.94 m) from Dec 27; transits are running at 34 a day, with a possible reduction to 32 in January or February. The report puts the chance of a strong to very strong El Niño at 81%.",
+          "source": "Hellenic Shipping News (ICIS)",
+          "date": "2026-12-28",
+          "url": "https://www.hellenicshippingnews.com/us-chem-tanker-freight-rates-to-remain-strong-while-asia-us-container-rates-should-fall-but-volatility-remains/"
         }
       ]
     },
@@ -113,46 +99,39 @@
       "name": "Markets",
       "items": [
         {
-          "title": "Latest session (Thu Dec 24, half day): S&P 500 7,430.93 (+0.71%), Dow 50,539.15 (+0.86%), Nasdaq 25,187.15 (+0.63%)",
-          "summary": "In the shortened session the S&P gained 52.49 points, the Dow 432.69 and the Nasdaq 158.19, led by communication services after the US–China trade truce was extended to July 10, 2027. For the four-day week the S&P rose 1.78%, the Dow 1.95% and the Nasdaq 1.2%; markets were closed Dec 25 and reopen Monday Dec 28.",
-          "source": "Kalkine Media",
-          "date": "2026-12-24",
-          "url": "https://kalkine.com/news/general-news/why-did-the-sp-500-post-a-second-straight-weekly-gain-of-178-before-christmas"
+          "title": "Latest session (Thu Dec 24): S&P 500 7,430.93, Dow 50,539.15, Nasdaq 25,187.15",
+          "summary": "Before today's open, the latest close is Thursday's half day: the S&P 500 rose 52.49 points (+0.71%) to 7,430.93, the Dow 432.69 (+0.9%) to 50,539.15 and the Nasdaq 158.19 (+0.63%) to 25,187.15, finishing a holiday week up about 2%, 2% and 1.2%. Early Monday, futures were lower on chip-export concerns: Dow −0.2%, S&P 500 −0.4%, Nasdaq 100 −0.7%.",
+          "source": "Goodreturns",
+          "date": "2026-12-28",
+          "url": "https://www.goodreturns.in/news/us-stock-market-weekly-outlook-dec-28-jan-1-dow-jones-nasdaq-sp-500-futures-fall-chips-wall-street-1556697.html"
         },
         {
-          "title": "Oil, week to Dec 24: Brent Feb settled $90.80 (+0.87% on week), WTI Feb $80.93",
-          "summary": "Brent traded in a wide range over the week, from $93.90 on Dec 22 to $90.65 on Dec 23, before settling at $90.80 on Dec 24 (+0.17% on the day); WTI ended at $80.93 (−0.44%). The EIA reported US commercial crude stocks up about 0.8 million barrels to 423.3 million barrels.",
-          "source": "HDFC Sky",
-          "date": "2026-12-26",
-          "url": "https://hdfcsky.com/news/brent-settles-at-90-80-as-trumps-iran-reversal-erases-3-6percent-war-premium-mcx-crude-ends-week-0-87percent-higher"
+          "title": "Chip stocks lower premarket as China export-control bill set to become law unsigned",
+          "summary": "Trump said he will let the chip export-control bill become law without his signature, and Reuters reported Beijing is considering rare-earth export limits in response; the US also struck targets in Havana overnight. At 5:22 a.m. ET, Nasdaq 100 futures were −0.91% and S&P 500 futures −0.45%, with Nvidia −2.7%, Intel −2.8% and Micron −3.4% premarket.",
+          "source": "Reuters (via 104.9 The Wolf)",
+          "date": "2026-12-28",
+          "url": "https://www.1049thewolf.com/2026/12/28/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite/"
         },
         {
-          "title": "US natural gas and products, week to Dec 24: Henry Hub Jan $3.444 (−3.56%), heating oil −5.15%",
-          "summary": "January Henry Hub futures settled at $3.444/MMBtu, January RBOB gasoline at $2.4180/gal (−1.41%) and January heating oil at $3.1600/gal (−5.15%), the largest weekly energy move. Gold (Feb) slipped 0.85% to $3,646.70 while platinum rose 4.38%.",
-          "source": "Edge Consultancy",
-          "date": "2026-12-26",
-          "url": "https://edgeconsultancykw.com/weekly-commodities-summary-26-december-2026/"
+          "title": "Oil: Brent near $90.70 in Asia Monday after $90.80 Thursday settle",
+          "summary": "Brent February traded at $90.67 at 05:10 GMT Monday (−0.14% from Thursday's $90.80 settle) and WTI at $81.35 (+0.52% vs $80.93); futures did not trade Friday. Reports that the US proposed direct talks with Iran were weighed against new tanker attacks; Brent is up about 48% in 2026 per NDTV Profit, cited in the report.",
+          "source": "The Eastern Herald",
+          "date": "2026-12-28",
+          "url": "https://easternherald.com/market/oil-prices-today-brent-90-us-iran-talks-hormuz-attacks/"
         },
         {
-          "title": "Treasuries Dec 24: 2-year 4.85%, 10-year 5.04%, 30-year 5.43%; Fed funds at 4.00–4.25%",
-          "summary": "The 10-year closed Thursday at 5.04%, up from 5.02% on Dec 22, after the Fed raised its target range to 4.00–4.25% at its Dec 8–9 meeting on a 12–0 vote. Prediction markets on Dec 26 priced about an 87% chance of another quarter-point increase in January; that is a market price, not Fed guidance.",
-          "source": "PreMarket Daily / The Company Chronicle",
-          "date": "2026-12-27",
-          "url": "https://premarketdaily.com/2026/12/27/week-ahead-fed-minutes-test-sp-500-at-7430-as-chip-bill-awaits-trump/"
-        },
-        {
-          "title": "FX week to Dec 24: euro $1.0695, sterling $1.2775, dollar at ¥161.95",
-          "summary": "On ECB reference rates, EUR/USD eased 0.1% on the week, GBP/USD 0.2%, while USD/JPY rose 0.3%. On Dec 23 the US and China agreed to extend their trade truce by six months to July 10, 2027.",
-          "source": "Ouinex (ECB data)",
-          "date": "2026-12-27",
-          "url": "https://ouinex.com/en/blog/forex-finance-news/markets-week-in-review-27-december-2026"
-        },
-        {
-          "title": "Week ahead: goods trade Monday, Fed minutes Wednesday, US markets shut Jan 1",
-          "summary": "Monday brings the advance goods trade balance and inventories; Wednesday, Dec 30, the minutes of the December FOMC meeting at 1:00 pm CT; Thursday, jobless claims (forecast 190,000 vs 181,000). US markets are closed Friday, Jan 1, and the December jobs report is due Jan 8 (forecast +70,000). Saudi Arabia's Tadawul index closed 0.66% lower on Sunday.",
+          "title": "10-year Treasury at 5.04% on Dec 24; Fed minutes due Wednesday",
+          "summary": "The 10-year Treasury yield ended Thursday at 5.04%, up from 4.98% on Dec 18, and Freddie Mac's 30-year mortgage rate rose to 7.21%. The Philadelphia Semiconductor Index fell 4.4% over the same period. Minutes of the December FOMC meeting, which raised the funds rate to 4.00–4.25%, are due Wednesday Dec 30.",
           "source": "The Company Chronicle",
           "date": "2026-12-27",
           "url": "https://thecompanychronicle.com/story/weekend-brief-december-27-2026"
+        },
+        {
+          "title": "FX and Asia: euro $1.0698, yen 161.95; MSCI Asia set for fourth monthly drop",
+          "summary": "Early Monday in Asia the euro was down 0.1% at $1.0698, the dollar steady at ¥161.95 and offshore yuan at 6.6827; spot gold eased 0.2% to $3,631.70. MSCI's Asia index is heading for a fourth straight monthly decline, its longest run since early 2022.",
+          "source": "Bloomberg (via Swissinfo)",
+          "date": "2026-12-28",
+          "url": "https://www.swissinfo.ch/eng/us-stock-futures-dip-on-chip-concerns,-oil-slips:-markets-wrap/92602665"
         }
       ]
     },
@@ -160,53 +139,39 @@
       "name": "World",
       "items": [
         {
-          "title": "Hezbollah confirms its chief of staff was killed in Israeli strike near Beirut",
-          "summary": "Hezbollah on Dec 27 confirmed the death of Bilal Abu Issa in Saturday's strike at Dohat al-Hoss, about 11 miles from Beirut — the closest strike to the capital since the June ceasefire and the first on a senior Hezbollah figure since Gadi Eisenkot became Israel's prime minister on Dec 10. Lebanese President Joseph Aoun called it a dangerous escalation; Beirut airport flights were suspended Sunday morning during the funeral.",
-          "source": "ABC News / AP",
-          "date": "2026-12-27",
-          "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+          "title": "US carries out airstrikes on Havana; officials call it limited",
+          "summary": "US forces struck four warehouses in Havana from 2 a.m. ET Monday that officials say held Cuban military drones; Defense Secretary Hegseth said F-35s flew the mission. US officials described the operation as limited with no further strikes planned. President Díaz-Canel called it unjustified and said one person was injured; US claims about the drones have not been independently verified.",
+          "source": "CBS News",
+          "date": "2026-12-28",
+          "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
         },
         {
-          "title": "Israel: over 100 arrested after anti-government protest closes Tel Aviv highway",
-          "summary": "Tens of thousands blocked Tel Aviv's main highway for hours on Saturday night; police arrested more than 100 and rescue services took over 70 people to hospital, including 23 police officers. Prime Minister Eisenkot promised a firm response, while Netanyahu urged supporters to oppose the government.",
-          "source": "AP via Audacy",
-          "date": "2026-12-27",
-          "url": "https://audacy.com/kdawn/news/world/mideast-israel-gaza-yemen-saudi-iran-27-december-2026-06b9ffa293c44917b64384025629e09f"
+          "title": "Serbia: student-backed Radomir Saicic wins presidency with 84.7%",
+          "summary": "A near-complete early count shows chemistry professor Radomir Saicic of the Students' List won Sunday's vote with 84.7%, ahead of Socialist leader Ivica Dacic at 8.5%. Turnout was about 33% of 6.4 million voters, with Vucic's Progressive Party boycotting; final results are pending.",
+          "source": "AP (via KSAT)",
+          "date": "2026-12-28",
+          "url": "https://www.ksat.com/news/world/2026/12/28/early-official-tally-confirms-student-candidate-saicic-won-serbia-presidency/"
         },
         {
-          "title": "Saudi Arabia: debris from intercepted missile kills two in Riyadh; Houthis blamed",
-          "summary": "Saudi Civil Defence said two women were killed and 24 people injured on Dec 26. The Saudi-led coalition also reported a transformer at a Jeddah transmission station hit and two drones intercepted over western Saudi Arabia.",
-          "source": "Morning Star / Gulf News",
+          "title": "Iranian official: US proposed direct talks; Tehran has not replied",
+          "summary": "A senior Iranian official told Reuters that Vice President Vance invited Iran to direct talks earlier this month, a message Axios reports Treasury Secretary Bessent also signed. Iran says it will not ease Hormuz restrictions or resume talks until seven conditions are met, including lifting the US naval blockade and oil sanctions; the White House did not comment.",
+          "source": "Reuters (via Al-Monitor)",
+          "date": "2026-12-27",
+          "url": "https://www.al-monitor.com/originals/2026/12/us-asked-iran-direct-talks-says-senior-iranian-official"
+        },
+        {
+          "title": "Russian drone strikes on Kyiv kill one after Christmas truce",
+          "summary": "Russian drone attacks on Kyiv killed one person on Dec 27, with Kyiv's mayor reporting six injured, and four deaths were reported in other regions, following the end of the 48-hour Christmas ceasefire.",
+          "source": "The Spokesman-Review (Reuters)",
+          "date": "2026-12-27",
+          "url": "https://www.spokesman.com/stories/2026/dec/27/russian-drone-strikes-on-ukraines-kyiv-kill-one-fo/"
+        },
+        {
+          "title": "Chad: army says 56 soldiers killed in Boko Haram attack near Lake Chad",
+          "summary": "Chad's army said a Christmas Eve Boko Haram attack in the Lake Chad region killed 56 soldiers and wounded 145, and that more than 200 militants were killed; these are army figures. In Nigeria, a stampede at a food handout in Bauchi killed at least 20 people, according to the state governor and police.",
+          "source": "Morning Star",
           "date": "2026-12-27",
           "url": "https://morningstaronline.co.uk/article/world-brief-december-27"
-        },
-        {
-          "title": "Russia strikes Ukraine hours after 48-hour Christmas ceasefire ends; at least 2 killed, 20 injured",
-          "summary": "Ukrainian authorities say ballistic missiles and 73 drones hit overnight after the US-brokered pause expired at 11:01 pm Kyiv time Friday, damaging power and water systems in Kyiv and striking an apartment block in Zaporizhzhia. Ukraine logged 7,383 truce violations, mostly on the front line; two more 48-hour pauses are planned for Dec 30–Jan 1 and Jan 5–7.",
-          "source": "ABC News",
-          "date": "2026-12-26",
-          "url": "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448"
-        },
-        {
-          "title": "US warship filmed off Cuba as Trump weighs possible military action",
-          "summary": "The USS Hershel \"Woody\" Williams was filmed from a cruise ship on Dec 24 off Cuba's north coast with helicopters on deck. Trump said he would decide within the next couple of weeks whether military action is needed; Trinidad and Tobago withdrew its diplomats from Havana, and China, Russia, Mexico and the UN Secretary-General voiced concern.",
-          "source": "Al Jazeera",
-          "date": "2026-12-26",
-          "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far"
-        },
-        {
-          "title": "Serbia votes for president today; results expected tonight",
-          "summary": "Serbians vote on Dec 27 to choose among Radomir Saičić (Students' List, seen as the front-runner), Socialist leader Ivica Dačić and Bogoljub Karić; Vučić's SNS is not taking part. Polls close at 8:00 pm local time (1:00 pm CT), and a runoff would be held Jan 10 if no one wins more than 50%.",
-          "source": "Euronews / CRTA",
-          "date": "2026-12-27",
-          "url": "https://www.euronews.com/2026/12/26/serbia-holds-presidential-elections-after-factory-blast-and-political-shift"
-        },
-        {
-          "title": "Nor'easter brings rain to the Mid-Atlantic and Northeast from today into Tuesday",
-          "summary": "FOX Weather expects 1–2 inches more rain for cities including New York and Philadelphia, coastal gusts of 40–50 mph into Monday with possible power cuts, and snow mainly in higher terrain of northern New England and upstate New York. Latest forecasts show the storm falling short of bomb-cyclone strength.",
-          "source": "FOX Weather",
-          "date": "2026-12-25",
-          "url": "https://www.foxweather.com/weather-news/going-out-bang-coastal-storm-could-bomb-out-ring-new-year-along-east-coast"
         }
       ]
     },
@@ -214,18 +179,11 @@
       "name": "Sports",
       "items": [
         {
-          "title": "Bills 24, Broncos 20: Allen-to-Moore 46-yard TD with 1:10 left decides Christmas game",
-          "summary": "Denver led 20-17 after a Wil Lutz 32-yard field goal, but Buffalo answered and a Pat Bryant fumble ended the final drive. Bo Nix threw for 311 yards and a TD; Bryant had 10 catches for 131 yards. The loss ended Denver's NFL-record 18-game run of one-score wins.",
-          "source": "Athlon Sports",
-          "date": "2026-12-25",
-          "url": "https://athlonsports.com/nfl/denver-broncos/denver-broncos-bo-nix-pat-bryant-fumble-buffalo-bills-josh-allen-christmas"
-        },
-        {
-          "title": "Broncos 11-4, first in AFC West and No. 2 seed; at Patriots Sun Jan 3, 7:20 pm CT (NBC)",
-          "summary": "Denver leads Kansas City (9-5) by two games and can clinch the division in Week 17; Buffalo (13-2) holds the tiebreaker for the No. 1 seed. The New England game was flexed to Sunday Night Football.",
-          "source": "Yahoo Sports; Patriots.com",
-          "date": "2026-12-26",
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-bills-win-005408833.html"
+          "title": "Broncos 11-4, first in AFC West; at Patriots Sun Jan 3, 7:20 pm CT (NBC)",
+          "summary": "After the 24-20 Christmas loss to Buffalo, Denver is 11-4 (4-1 in the division) and leads Kansas City (10-5) in the AFC West. The Broncos play at New England (8-7) on Sunday Jan 3 at 7:20 pm CT on NBC; CB Riley Moss is listed questionable with a migraine, and LBs Alex Singleton and Jonathon Cooper have ankle injuries.",
+          "source": "CBS Sports",
+          "date": "2026-12-28",
+          "url": "https://www.cbssports.com/nfl/teams/page/DEN/denver-broncos"
         },
         {
           "title": "Texans 6-9, second in AFC South after 17-13 win at Philadelphia; at Packers Mon Jan 4, 7:15 pm CT (ESPN)",
