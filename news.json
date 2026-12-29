@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T05:59:52-06:00",
+  "updated": "2026-12-29T12:58:32-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
@@ -12,18 +12,18 @@
           "url": "https://www.indexbox.io/blog/refined-products-tanker-freight-ends-2026-on-a-firmer-but-uneven-footing/"
         },
         {
-          "title": "Eitzen hands Christiania Shipping (28 chemical tankers) to next generation from Jan 1",
-          "summary": "Christopher Eitzen takes over the shipping arm Eitzen Avanti / Christiania Shipping on Jan 1, succeeding Fridtjof Eitzen, while Nicolai Eitzen becomes CEO of parent Eitzen AS; Axel Eitzen stays working chairman. Christiania operates 28 chemical tankers and 18 gas carriers, with two more on order.",
-          "source": "Splash247",
-          "date": "2026-12-28",
-          "url": "https://splash247.com/norways-eitzen-hands-shipping-reins-to-next-generation/"
+          "title": "Platts Global MR index more than doubles in December to over $87,000/day",
+          "summary": "S&P Global's Global MR index rose from about $41,000/day on Dec 1 to above $87,000/day by Dec 18, a gain of about 114%, versus $25,100/day a year earlier. The Platts Global LR2 Clean index neared $300,000/day, 7.5% below its late-October peak of over $321,000/day; only 21 LR2s were ballasting toward the Middle East Gulf against a five-year average of 50.",
+          "source": "Hellenic Shipping News (S&P Global Platts)",
+          "date": "2026-12-24",
+          "url": "https://www.hellenicshippingnews.com/clean-tanker-freight-remains-elevated-on-fragile-foundations/"
         },
         {
-          "title": "Top Ships sells its only suezmax for $70m and leans further toward MRs",
-          "summary": "Charterer Central Tankers Chartering exercised its purchase option on the 2022-built, 157,000 dwt Eco Oceano CA in a $70m related-party deal; delivery is set for March. About $39m repays vessel debt, leaving Top Ships roughly $31m, and the ship earns $30,000/day (up from $24,500/day) until closing.",
-          "source": "Splash247",
-          "date": "2026-12-28",
-          "url": "https://splash247.com/top-ships-cashes-in-on-sole-suezmax/"
+          "title": "Iraq's SOMO moves crude sales to delivery at Iraqi ports, leaving Hormuz shipping to buyers",
+          "summary": "Iraq's oil ministry said SOMO now sells crude for loading at Iraqi ports, so buyers must arrange and insure the voyage through Hormuz and absorb the added freight and insurance cost. The ministry said Basrah Medium and Basrah Heavy are offered at considerable discounts but gave no figures.",
+          "source": "Iraqi News (INA)",
+          "date": "2026-12-29",
+          "url": "https://www.iraqinews.com/iraq/iraq-shifts-strait-of-hormuz-shipping-risks-to-oil-buyers/"
         },
         {
           "title": "Iraq moves a second trucked crude cargo out through Syria to avoid Hormuz",
@@ -38,6 +38,20 @@
           "source": "Gulf News",
           "date": "2026-12-29",
           "url": "https://gulfnews.com/uae/usisrael-iran-war-9-things-uae-residents-need-to-know-today-dec-29-2026-1.500799113"
+        },
+        {
+          "title": "Eitzen hands Christiania Shipping (28 chemical tankers) to next generation from Jan 1",
+          "summary": "Christopher Eitzen takes over the shipping arm Eitzen Avanti / Christiania Shipping on Jan 1, succeeding Fridtjof Eitzen, while Nicolai Eitzen becomes CEO of parent Eitzen AS; Axel Eitzen stays working chairman. Christiania operates 28 chemical tankers and 18 gas carriers, with two more on order.",
+          "source": "Splash247",
+          "date": "2026-12-28",
+          "url": "https://splash247.com/norways-eitzen-hands-shipping-reins-to-next-generation/"
+        },
+        {
+          "title": "Top Ships sells its only suezmax for $70m and leans further toward MRs",
+          "summary": "Charterer Central Tankers Chartering exercised its purchase option on the 2022-built, 157,000 dwt Eco Oceano CA in a $70m related-party deal; delivery is set for March. About $39m repays vessel debt, leaving Top Ships roughly $31m, and the ship earns $30,000/day (up from $24,500/day) until closing.",
+          "source": "Splash247",
+          "date": "2026-12-28",
+          "url": "https://splash247.com/top-ships-cashes-in-on-sole-suezmax/"
         }
       ]
     },
@@ -59,11 +73,11 @@
           "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz"
         },
         {
-          "title": "CENTCOM: about 35 Hormuz transits a day Dec 24–26 versus 138 before the war",
-          "summary": "CENTCOM counted 105 transits over Dec 24–26, with about 310 vessels stationary at monitored anchorages on Dec 27. Iran separately claimed four tankers hit naval mines; that claim is unverified.",
-          "source": "Gulf News",
+          "title": "JMIC: 16 ships struck in Hormuz in December; about 310 vessels idle at Gulf anchorages",
+          "summary": "JMIC Update 126 (Dec 27) counted 105 US-facilitated Hormuz transits Dec 24–26, about 35 a day against a 2025 baseline near 138, and 251 confirmed incidents since March 1. Around 310 commercial ships were stationary at eight anchorages on Dec 27, and Bab el-Mandeb saw 72 transits (about 24 a day) over the same three days. Separate Iranian claims that tankers hit mines have not been confirmed by maritime authorities.",
+          "source": "Trend & Ticker (JMIC / CENTCOM data)",
           "date": "2026-12-29",
-          "url": "https://gulfnews.com/uae/usisrael-iran-war-9-things-uae-residents-need-to-know-today-dec-29-2026-1.500799113"
+          "url": "https://trendandticker.com/news/markets/transport/2026-12-29/strait-of-hormuz-transits-quarter-of-2025-pace-16-ships-struck"
         },
         {
           "title": "Red Sea: Saudi-led coalition says it targeted four more ships supplying the Houthis",
@@ -92,11 +106,11 @@
       "name": "Markets",
       "items": [
         {
-          "title": "Mon Dec 28 close: S&P 500 7,418.97 (−0.16%), Dow 50,481.92 (−0.11%), Nasdaq 25,090.63 (−0.38%)",
-          "summary": "The S&P 500 fell 11.96 points, the Dow 57.23 and the Nasdaq 96.52; the Russell 2000 lost 0.34% to 2,692.19. Big Tech eased on new US export curbs on advanced AI chips to China, and travel stocks slipped after the US strike on Cuba. Futures for Tuesday's session were not yet reported.",
-          "source": "AP via Yahoo Finance",
+          "title": "Mon Dec 28 close: S&P 500 7,418.96 (−11.97, −0.16%), Dow 50,482.13 (−57.02, −0.11%), Nasdaq 25,090.63 (−96.52, −0.38%)",
+          "summary": "US stocks eased in light holiday volume after the US military strike on Cuba and a chip export-control bill that the President said he would let become law; the Russell 2000 fell 0.53% to 2,687.11. This is the latest completed session — Tuesday's session was still under way (major indexes about 0.2–0.3% lower in late morning ET).",
+          "source": "HDFC Sky / StockTitan",
           "date": "2026-12-28",
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
+          "url": "https://hdfcsky.com/news/nasdaq-falls-0-38percent-as-us-strike-on-cuba-and-chip-export-bill-weigh-on-closing-us-markets-dec-29-2026"
         },
         {
           "title": "Oil settles lower Dec 28: Brent $90.15 (−0.7%), WTI $79.89 (−1.3%)",
@@ -106,18 +120,18 @@
           "url": "https://www.rigzone.com/news/wire/crude_falls_as_stronger_dollar_limits_gains-28-dec-2026-185416-article/"
         },
         {
-          "title": "US natural gas drops 14% to $2.96/MMBtu on warmer forecasts",
-          "summary": "January Henry Hub futures had their weakest day since February as milder weather cut heating demand. EIA put storage at 3,655 Bcf on Dec 18, 6.6% above the five-year average; the SPR stands at 255.7m bbl.",
-          "source": "Gotrade (CNBC, EIA data)",
-          "date": "2026-12-29",
-          "url": "https://heygotrade.com/en/news/oil-price-cuba-strike-natural-gas-drop"
+          "title": "US natural gas settles at $2.987/MMBtu, down 13.3% on Dec 28",
+          "summary": "The January Henry Hub contract posted its largest one-day drop since February as forecasts turned warmer through Jan 11 and storage stood above the five-year average.",
+          "source": "HDFC Sky",
+          "date": "2026-12-28",
+          "url": "https://hdfcsky.com/news/nasdaq-falls-0-38percent-as-us-strike-on-cuba-and-chip-export-bill-weigh-on-closing-us-markets-dec-29-2026"
         },
         {
-          "title": "10-year Treasury at 5.04%; FOMC minutes due Wednesday Dec 30",
-          "summary": "The 10-year yield edged up about one basis point to 5.04% on Dec 28. Minutes of the December Fed meeting are released Dec 30 at 2:00 pm ET; the October Case-Shiller home price index is out today.",
-          "source": "Motley Fool / Babypips",
-          "date": "2026-12-28",
-          "url": "https://fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech"
+          "title": "10-year Treasury yield at 5.06% Tuesday after soft 2- and 5-year auctions; Fed minutes due Dec 30",
+          "summary": "The 10-year yield was 5.06% late Tuesday morning (Monday close 5.036%), touching 5.105% earlier, after Monday's $69bn 2-year and $70bn 5-year auctions cleared at higher-than-expected yields. A $44bn 7-year auction was scheduled for 1:00 p.m. ET Dec 29, with FOMC minutes from the December meeting (which lifted the target range to 4.00%–4.25%) due Wednesday.",
+          "source": "StockTitan",
+          "date": "2026-12-29",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
         },
         {
           "title": "Dollar index 106.44 (+0.27%); yen weakens to 162.71 per dollar, gold about $3,600",
@@ -134,11 +148,11 @@
           "url": "https://babypips.com/news/daily-financial-forex-market-recap-2026-12-28"
         },
         {
-          "title": "New Fortress Energy up 26.65% as FLNG 1 resumes LNG output",
-          "summary": "New Fortress closed at $5.56 on Dec 28 after its floating LNG unit restarted production. MicroStrategy fell 3.49% after pausing bitcoin purchases, and rare-earth producers rose on possible Chinese retaliation to the chip curbs.",
-          "source": "Motley Fool",
-          "date": "2026-12-28",
-          "url": "https://fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech"
+          "title": "NGL Energy Partners to exit crude logistics, including sale of Grand Mesa Pipeline",
+          "summary": "NGL Energy announced it will leave the crude oil logistics business, with asset sales including the Grand Mesa Pipeline totaling about $500m; its units were up 8.4% in Tuesday morning trading.",
+          "source": "StockTitan",
+          "date": "2026-12-29",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
         }
       ]
     },
@@ -146,18 +160,18 @@
       "name": "World",
       "items": [
         {
+          "title": "US strikes a military site in Havana early Monday; EU calls for de-escalation",
+          "summary": "US forces struck a military base in Havana in the early hours of Dec 28, with images showing damage at a naval shipyard; casualty figures were not given in the report. Washington described the action as preventive, citing alleged Cuban drone and missile capabilities; the EU urged rapid de-escalation, and Slovakia blocked a joint EU-27 statement calling for restraint.",
+          "source": "Euronews",
+          "date": "2026-12-29",
+          "url": "https://www.euronews.com/2026/12/29/us-bombing-of-havana-seen-as-anaconda-plan-to-force-cuba-into-deal-analyst-says"
+        },
+        {
           "title": "Cuba breaks diplomatic ties with US; UN Security Council meets in emergency session",
           "summary": "Cuba said it is severing relations after the Dec 28 US strikes on Havana, vowing to respond to further attacks while trying to avoid escalation. President Trump called the strikes a 'first phase' and warned against retaliation. The Security Council met at the request of China and Russia.",
           "source": "SBS News",
           "date": "2026-12-29",
           "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008914312"
-        },
-        {
-          "title": "Gaza health ministry puts war death toll at 75,000",
-          "summary": "The Hamas-run health ministry's count of Palestinians killed in the Israel-Hamas war reached 75,000, with Israeli operations continuing despite a fragile ceasefire.",
-          "source": "AP via Yahoo News",
-          "date": "2026-12-28",
-          "url": "https://ca.news.yahoo.com/ap-top-stories-december-28-223153674.html"
         },
         {
           "title": "Israeli strikes hit Beirut's southern suburbs after reported killing of Hezbollah commander",
@@ -172,6 +186,13 @@
           "source": "Gulf News",
           "date": "2026-12-29",
           "url": "https://gulfnews.com/uae/usisrael-iran-war-9-things-uae-residents-need-to-know-today-dec-29-2026-1.500799113"
+        },
+        {
+          "title": "Gaza health ministry puts war death toll at 75,000",
+          "summary": "The Hamas-run health ministry's count of Palestinians killed in the Israel-Hamas war reached 75,000, with Israeli operations continuing despite a fragile ceasefire.",
+          "source": "AP via Yahoo News",
+          "date": "2026-12-28",
+          "url": "https://ca.news.yahoo.com/ap-top-stories-december-28-223153674.html"
         },
         {
           "title": "Russia's announced New Year truce window opens Dec 30 evening",
