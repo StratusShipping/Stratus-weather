@@ -1,16 +1,9 @@
 {
-  "updated": "2026-12-30T05:55:00-06:00",
+  "updated": "2026-12-30T12:55:00-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
       "items": [
-        {
-          "title": "Baltic clean rates mid-December: TC14 USG–UKC at WS581, about $95,700/day",
-          "summary": "Baltic Exchange assessments for the week to Dec 18: MR TC14 US Gulf–UK Continent rose 10 points to WS581 (TCE about $95,700/day) and TC21 USG–Caribbean was $3.21m ($165,000/day), while TC2 ARA–USAC fell 44 points to WS212 ($20,200/day). LR2 TC1 MEG–Japan was WS1079 ($319,400/day) and LR1 TC5 MEG–Japan WS1078 ($228,000/day).",
-          "source": "The Edge Malaysia (Baltic Exchange)",
-          "date": "2026-12-18",
-          "url": "https://theedgemalaysia.com/node/830384"
-        },
         {
           "title": "Platts: MR index more than doubles in December to above $87,000/day",
           "summary": "S&P Global's Global MR index went from about $41,000/day on Dec 1 to over $87,000/day on Dec 18, versus $25,100/day a year earlier. Platts cites US diesel exports to Europe, Latin American import demand and longer transatlantic voyages from the US Gulf; it describes the strength as resting on fragile foundations.",
@@ -26,6 +19,13 @@
           "url": "https://www.hellenicshippingnews.com/clean-tanker-freight-remains-elevated-on-fragile-foundations/"
         },
         {
+          "title": "Baltic final 2026 report: crude tanker rates ease, still at high levels",
+          "summary": "In the Baltic Exchange's last market report of 2026, VLCC TD3C Middle East Gulf–China fell about 15% on the week to just under WS686, a round-trip TCE of about $717,400/day; TD34 Gulf of Oman–China was about $254,500/day and US Gulf–China about $207,300/day. Dirty Aframax and Suezmax rates mostly eased but remained above $100,000/day.",
+          "source": "Seatrade Maritime (Baltic Exchange)",
+          "date": "2026-12-21",
+          "url": "https://www.seatrade-maritime.com/tankers/tanker-and-bulk-carrier-rates-ease-as-year-end-approaches"
+        },
+        {
           "title": "UANI: 175 vessels turned back under US blockade since July; 53 laden tankers off Iran",
           "summary": "The US advocacy group's Dec 29 update says the reinstated blockade has redirected 175 vessels and disabled 8, with at least 53 tankers carrying Iranian oil held along Iran's coast and no laden crude tanker tracked leaving the Gulf of Oman since July 12. It also lists about 20 empty Iran-flagged tankers off Sri Lanka and at least 24 near Malaysia's EOPL. Figures are the group's own tracking.",
           "source": "United Against Nuclear Iran",
@@ -33,18 +33,25 @@
           "url": "https://www.unitedagainstnucleariran.com/analysis/iran-shipping-update-december-29-2026"
         },
         {
+          "title": "Top Ships sells suezmax Eco Oceano CA to charterer for $70m",
+          "summary": "Central Tankers Chartering exercised its purchase option on the 2022-built, 157,000 dwt suezmax in a $70m related-party deal; Top Ships expects about $31m after about $39m of vessel debt is repaid. The ship stays on charter at $30,000/day until closing, scheduled for March 2027.",
+          "source": "Splash247",
+          "date": "2026-12-29",
+          "url": "https://splash247.com/top-ships-cashes-in-on-sole-suezmax/"
+        },
+        {
+          "title": "Great Eastern Shipping buys a 2013-built 49,999 dwt MR",
+          "summary": "The Mumbai-listed owner disclosed the secondhand MR purchase without naming the vessel, seller or price; delivery is expected between January and March 2027, funded internally. Its fleet stands at 43 vessels of 3.46m dwt, including 16 product tankers.",
+          "source": "Splash247",
+          "date": "2026-12-22",
+          "url": "https://splash247.com/great-eastern-back-in-the-market-for-mr-tonnage/"
+        },
+        {
           "title": "Chemical tanker and product tanker collide off Jindo, South Korea; fuel spill under assessment",
           "summary": "A 4,060-ton chemical tanker struck a 7,333-ton product tanker about 3.7 km south of Donggeocha Island at around 4:20 am on Dec 25. No crew were hurt, but a port-side bunker tank on the product tanker, reported to hold about 648 kl of heavy fuel oil, ruptured; Mokpo Coast Guard was still determining the volume spilled.",
           "source": "Korea Herald (Yonhap)",
           "date": "2026-12-25",
           "url": "https://www.koreaherald.com/article/10980296"
-        },
-        {
-          "title": "d'Amico fixes two MR2s on period charters; 44% of 2027 days covered at $25,549/day",
-          "summary": "d'Amico Tankers chartered out two MR2s, one for about 12 months and one for about two years, to separate counterparties at undisclosed rates. The company now has 44% of its 2027 days covered at an average TCE of $25,549/day and about 8% of 2028 at $25,393/day.",
-          "source": "Splash247",
-          "date": "2026-12-10",
-          "url": "https://splash247.com/damico-fixes-tanker-pair-on-bumper-rates/"
         }
       ]
     },
@@ -52,11 +59,11 @@
       "name": "Shipping, Ports & Security",
       "items": [
         {
-          "title": "UKMTO: tanker hit by projectile on inbound Hormuz transit Dec 29; crew safe",
-          "summary": "UKMTO alert 279-26, issued at 0030 Gulf time on Dec 30, reported a tanker struck by an unknown projectile while inbound through the Strait, with all crew safe and no pollution. The vessel and attacker were not identified. Gulf News counts 11 UKMTO tanker reports on seven dates in December, including two off Oman on Dec 28.",
+          "title": "UKMTO: tanker hit by projectile on inbound Hormuz transit; crew safe",
+          "summary": "UKMTO alert 279-26, issued at 20:30 UTC on Dec 29 (2:30 pm CT), reported a tanker struck by an unknown projectile while entering the Strait of Hormuz. The crew was reported safe with no environmental impact.",
           "source": "Gulf News (UKMTO)",
           "date": "2026-12-30",
-          "url": "https://gulfnews.com/business/energy/another-tanker-hit-in-hormuz-ukmto-issues-fresh-warning-as-gulf-shipping-risks-mount-1.500800033"
+          "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
         },
         {
           "title": "Red Sea: tanker struck near Saudi Arabia's Jazan refinery early Dec 30",
@@ -80,18 +87,25 @@
           "url": "https://www.tribuneindia.com/news/centcom-operations/iran-claims-tankers-hit-mines-and-caught-fire-near-strait-of-hormuz-warns-shipping-firms"
         },
         {
-          "title": "Hormuz traffic: UKMTO verified at least 176 transits Dec 17–23, about 80% below pre-war",
-          "summary": "The open-source Straits monitor lists the Strait as restricted on Dec 30. UKMTO's verified minimum of 176 transits for Dec 17–23 undercounts ships running dark, and 39 AIS-visible vessels were holding position in the Strait and Gulf watch box at 0830 UTC.",
-          "source": "Straits (Hormuz monitor)",
-          "date": "2026-12-30",
-          "url": "https://straits.live/briefs/2026-12-30"
+          "title": "JMIC: 105 Hormuz transits Dec 24–26 with US forces facilitating; about 310 ships at anchor",
+          "summary": "The Joint Maritime Information Centre counted 105 transits over Dec 24–26, an average of 35 a day, against roughly 138 a day before the conflict in 2025. About 310 vessels were stationary across eight monitored anchorages on Dec 27, and JMIC has logged 251 regional maritime security incidents since March 1. UKMTO's Dec 27 advisory kept the threat level at \"severe\".",
+          "source": "Gulf News (JMIC)",
+          "date": "2026-12-28",
+          "url": "https://gulfnews.com/world/mena/us-facilitated-105-vessel-transits-through-hormuz-between-december-24-and-26-report-1.500797725"
         },
         {
-          "title": "Yemen: Houthi-run media report Saudi strike on Red Sea port of Mocha, 15 killed",
-          "summary": "Saba, the Houthi-run news agency, said at least 15 people died in a Saudi attack on Mocha on Dec 28, a day after the Houthis claimed a strike on a Jeddah power station. Both accounts come from the parties and were not independently verified.",
-          "source": "MarineLink (Reuters)",
+          "title": "Port Houston: November container volume a record 379,407 TEU; product exports up 31%",
+          "summary": "Port Houston's public terminals handled 379,407 TEU in November, up 13% and a record for the month. Crude and refined product exports along the Houston Ship Channel were each up 31% through October, and barge movements were up 6% year-to-date through November.",
+          "source": "Container News",
+          "date": "2026-12-24",
+          "url": "https://container-news.com/port-houston-posts-record-november-container-volumes/"
+        },
+        {
+          "title": "Russia sends Arc7 LNG carrier east through the winter Arctic ahead of EU ban",
+          "summary": "The sanctioned Christophe de Margerie left Arctic LNG 2 on Dec 27 heading east along the Russian Arctic coast, with tracking showing arrival around Jan 10; it is the first midwinter attempt to deliver Arctic LNG 2 cargo to Asia by that route. The EU ban on Russian LNG under long-term contracts starts Jan 1.",
+          "source": "gCaptain",
           "date": "2026-12-29",
-          "url": "https://www.marinelink.com/news/gulf-markets-rise-despite-increased-545392"
+          "url": "https://gcaptain.com/russia-sends-lng-tanker-on-risky-midwinter-arctic-crossing-as-eu-import-ban-looms/"
         }
       ]
     },
@@ -100,10 +114,10 @@
       "items": [
         {
           "title": "Tue Dec 29 close: S&P 500 7,393.40 (−25.57, −0.3%), Dow 50,455.94 (−25.98, −0.1%), Nasdaq 24,936.33 (−154.30, −0.6%)",
-          "summary": "Stocks fell for a second session as large technology shares pulled back again and Treasury yields rose; about 58% of S&P 500 members closed lower. The Russell 2000 slipped 5.86 to 2,686.33. This is the latest completed session as of Wednesday's pre-open.",
-          "source": "Yahoo Finance (AP)",
+          "summary": "Latest completed session (Tuesday Dec 29; Wednesday trading is still open). Stocks fell for a second day as large technology shares pulled back: Micron −4.5%, Alphabet −1.6%, Nvidia −1.2%, while Moderna gained 6.9%. The S&P 500 is about 5.5% below its October record and up about 8% for 2026.",
+          "source": "Pittsburgh Post-Gazette (AP)",
           "date": "2026-12-29",
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
+          "url": "https://www.post-gazette.com/business/economy/stock-markets-today-december-29-2026-V27NEM334B3E5T2WCBUPFT24R4/"
         },
         {
           "title": "Oil settles lower Dec 29: Brent $89.37 (−0.87%), WTI $78.93 (−1.2%)",
@@ -113,11 +127,25 @@
           "url": "https://www.nationthailand.com/news/world/40075221"
         },
         {
-          "title": "10-year Treasury closes at 5.07% Dec 29; Fed minutes due today at 1:00 pm CT",
-          "summary": "The 10-year was near 5.08% early Wednesday, with the 2-year near 4.87% and 30-year near 5.47%. The report cites CNBC that futures price about an 85% chance of a 25 bp hike in January. Minutes of the Dec 8–9 FOMC meeting are released at 2:00 pm ET, after the Chicago PMI (8:45 am CT) and EIA inventories (9:30 am CT).",
-          "source": "PremarketDaily",
+          "title": "Fed minutes of Dec 8–9 meeting due today at 1:00 pm CT",
+          "summary": "The minutes cover the meeting where the Fed raised its target range 25bp to 4.00–4.25% in a unanimous vote. The median projection for end-2027 is 4.625%, implying two more 25bp hikes; as of Dec 24, markets priced about an 85% chance of a hike in January (meeting Jan 26–27).",
+          "source": "Newsquawk",
           "date": "2026-12-30",
-          "url": "https://premarketdaily.com/2026/12/30/benchmark-treasury-yield-above-5-sets-the-bar-for-stocks-before-fed-minutes/"
+          "url": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est"
+        },
+        {
+          "title": "10-year Treasury yield 5.06% on Dec 29; weak 7-year auction",
+          "summary": "The 10-year yield closed Dec 29 near 5.06%, up from 5.04% on Dec 28, after touching 5.10% intraday; the 30-year was about 5.51%. The $44bn 7-year note sale cleared at 4.985% with a bid-to-cover of 2.30, the lowest for a 7-year auction since December 2021.",
+          "source": "StockTitan",
+          "date": "2026-12-29",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+        },
+        {
+          "title": "EIA: US crude, gasoline and distillate stocks rose in week to Dec 18; refinery use 98.2%",
+          "summary": "Commercial crude rose 828,000 bbl to 423.3m (a draw had been expected), gasoline rose 877,000 bbl to 227.2m and distillate rose 1.7m bbl to 115m. Refinery utilization rose 1.3 points to 98.2% and crude exports fell 323,000 b/d to 3.96m b/d. The next weekly report is scheduled for Dec 30.",
+          "source": "BOE Report (Reuters)",
+          "date": "2026-12-23",
+          "url": "https://boereport.com/2026/12/23/eia-says-us-crude-stocks-gasoline-and-distillate-inventories-rise/"
         },
         {
           "title": "US Strategic Petroleum Reserve falls to 255.7m barrels, lowest since 1982",
@@ -125,13 +153,6 @@
           "source": "The Price Futures Group (Energy Report)",
           "date": "2026-12-29",
           "url": "https://blog.pricegroup.com/2026/12/29/the-bottom-of-the-strategic-barrell-the-energy-report-12-29-2026/"
-        },
-        {
-          "title": "European stocks close higher Dec 28: STOXX 600 661.52 (+0.44%), DAX 26,454.58 (+0.57%)",
-          "summary": "The CAC 40 rose 0.23% to 8,401.16 and Italy's FTSE MIB 0.4% to 51,396.54; London was closed. Germany and Italy hold their final 2026 sessions on Dec 30, and European exchanges are closed on Jan 1.",
-          "source": "Anadolu Agency",
-          "date": "2026-12-28",
-          "url": "https://aa.com.tr/en/europe/european-stocks-close-higher-despite-mounting-geopolitical-tensions/4173950"
         },
         {
           "title": "Gulf stock markets mostly higher Dec 29 despite tanker attacks",
@@ -145,6 +166,13 @@
     {
       "name": "World",
       "items": [
+        {
+          "title": "Cuba: Trump says he wants a free Cuba; US and Cuban envoys clash at the UN",
+          "summary": "AP reports President Trump said he wants a free Cuba after US strikes on the island, while US and Cuban representatives exchanged accusations at the United Nations. AP also reports concern about Americans who may be unable to leave Cuba.",
+          "source": "AP via Yahoo News",
+          "date": "2026-12-30",
+          "url": "https://www.yahoo.com/news/videos/ap-top-stories-december-30-113228652.html"
+        },
         {
           "title": "Cuba crisis: UN chief says US strike on Havana breaches the UN Charter; allies criticize",
           "summary": "After the Dec 28 US strike on the Port of Havana and Cuba's break in diplomatic relations, Secretary-General Guterres called for de-escalation at an emergency Security Council session requested by China, Russia and Cuba. The UK, France and Brazil voiced opposition, and House Democratic leader Hakeem Jeffries said a Cuba war powers resolution will be brought forward next week.",
@@ -160,11 +188,11 @@
           "url": "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-30-2026-as-tanker-attacks-spread-1.500800225"
         },
         {
-          "title": "Russia and Ukraine to exchange 700 prisoners of war each on Dec 30–31",
-          "summary": "Kremlin aide Vladimir Medinsky said the swap follows agreements reached in Abu Dhabi in November. Russian drone and missile strikes killed at least eight people in 24 hours and left parts of nine Ukrainian regions without power.",
-          "source": "Morning Star",
-          "date": "2026-12-29",
-          "url": "https://morningstaronline.co.uk/article/world-brief-wednesday-december-30"
+          "title": "Russia and Ukraine swap 350 POWs each; 48-hour New Year pause starts today",
+          "summary": "Russia said each side released 350 prisoners on Dec 30, with a further exchange set for Dec 31, part of a US-brokered swap. A 48-hour New Year pause, the second of three US-brokered holiday ceasefires, begins at 21:01 GMT (3:01 pm CT) on Dec 30; the swap followed an overnight Russian missile strike on a residential area of Kyiv.",
+          "source": "Euronews",
+          "date": "2026-12-30",
+          "url": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce"
         },
         {
           "title": "Putin calls Russian cruise missile over Finland a technical malfunction",
@@ -174,18 +202,11 @@
           "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-29-2026/"
         },
         {
-          "title": "Storm on US East Coast: at least 3 dead and about 700,000 without power",
-          "summary": "A Euronews bulletin on Dec 29 listed the deadly East Coast storm, described as a bomb cyclone, among its top stories; only headline details were available.",
-          "source": "Euronews via Yahoo",
-          "date": "2026-12-29",
-          "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-29th-170026003.html"
-        },
-        {
-          "title": "Spain: King nominates PP leader Feijóo to form a government",
-          "summary": "The Popular Party holds 132 of 350 seats and is expected to govern with Vox's 52, which would bring the far right into a national government for the first time since Franco. An investiture vote is expected in January.",
-          "source": "Morning Star",
-          "date": "2026-12-29",
-          "url": "https://morningstaronline.co.uk/article/world-brief-wednesday-december-30"
+          "title": "US weather: East Coast storm leaves at least 3 dead; California braces for winter storm",
+          "summary": "AP reports the East Coast storm has caused at least three deaths and left about 700,000 customers without power, and a large winter storm is forecast to affect California over the New Year holiday.",
+          "source": "AP via Yahoo News",
+          "date": "2026-12-30",
+          "url": "https://www.yahoo.com/news/videos/ap-top-stories-december-30-113228652.html"
         },
         {
           "title": "DR Congo Ebola outbreak passes 14,000 confirmed cases",
@@ -200,25 +221,25 @@
       "name": "Sports",
       "items": [
         {
-          "title": "Broncos 11-4 and leading the AFC West after 24-20 Christmas loss to Buffalo",
-          "summary": "Denver lost 24-20 to the Bills at home on Dec 25, ending its bid for the AFC's No. 1 seed but keeping a path to No. 2. ILB Alex Singleton (ankle surgery) and OLB Jonathon Cooper (ankle) missed the game. Next: at New England, Sun Jan 3, 7:20 pm CT on NBC.",
-          "source": "Fox Sports (AP) / ESPN",
-          "date": "2026-12-26",
-          "url": "https://www.foxsports.com/articles/nfl/broncos-stay-upbeat-after-2420-christmas-loss-to-buffalo-but-2-streaks-quietly-vanish-at-home"
+          "title": "Broncos 11-4, first in AFC West; at Patriots Sunday Jan 3, 7:20 pm CT",
+          "summary": "Denver lost 24-20 to Buffalo on Dec 25 and leads the AFC West at 11-4, ahead of Kansas City at 9-5. Next: at New England, Sunday Jan 3, 7:20 pm CT on NBC; the regular season ends at home against the Chargers on Jan 9 or 10 (time to be set).",
+          "source": "Wikipedia / CBS Sports schedule",
+          "date": "2026-12-30",
+          "url": "https://en.wikipedia.org/wiki/2026_Denver_Broncos_season"
         },
         {
-          "title": "Texans beat Eagles 17-13 on Christmas Eve; 6-9 and out of playoff contention",
-          "summary": "C.J. Stroud hit Marvin Harrison Jr. for a 29-yard touchdown with 46 seconds left in Philadelphia, ending a three-game skid. Houston was eliminated on Dec 21 and Jacksonville has clinched the AFC South. Next: at Green Bay, Mon Jan 4, 7:15 pm CT on ESPN.",
-          "source": "ABC13 (AP) / ESPN",
-          "date": "2026-12-25",
-          "url": "https://abc13.com/post/stroud-connects-harrison-rally-texans-past-eagles-17-13-rainy-philly/20194626/"
+          "title": "Texans 6-9 after 17-13 win in Philadelphia; at Packers Monday Jan 4, 7:15 pm CT",
+          "summary": "Houston beat the Eagles 17-13 on Christmas Eve to reach 6-9. Next: at Green Bay on Monday Jan 4, 7:15 pm CT on ESPN, then home against Tennessee in Week 18 (date and time to be set).",
+          "source": "NFL.com",
+          "date": "2026-12-30",
+          "url": "https://www.nfl.com/schedules/2026/by-team/houston-texans"
         },
         {
-          "title": "Six Kings Slam final today in Riyadh: Djokovic vs Musetti",
-          "summary": "In the semifinals of the Saudi exhibition, Novak Djokovic beat Alexander Zverev 6-3, 6-4 and Lorenzo Musetti beat Carlos Alcaraz 6-4, 7-5. The final is set for Dec 30; Jannik Sinner is absent injured and no ranking points are at stake.",
-          "source": "Tennis365",
+          "title": "Six Kings Slam final in Riyadh today: Djokovic vs Musetti",
+          "summary": "In Monday's semifinals, Musetti beat Alcaraz 6-4, 7-5 and Djokovic beat world No. 1 Zverev 6-3, 6-4. The final was scheduled for noon CT today on Netflix, after the third-place match at 10:30 am CT; no result was available at the time of this update. It is an exhibition event, with no ranking points.",
+          "source": "Bleacher Report",
           "date": "2026-12-28",
-          "url": "https://www.tennis365.com/tennis-news/novak-djokovic-warning-rivals-six-kings-slam-win-zverev-unusual-request-injury-scare"
+          "url": "https://bleacherreport.com/articles/25549880-six-kings-slam-2026-semis-scores-bracket-results-highlights-and-final-schedule"
         },
         {
           "title": "United Cup starts Jan 1 in Perth and Sydney; USA led by Gauff and Shelton",
