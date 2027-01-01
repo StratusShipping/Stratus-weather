@@ -1,29 +1,15 @@
 {
-  "updated": "2026-12-31T13:05:00-06:00",
+  "updated": "2027-01-01T05:50:00-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
       "items": [
         {
-          "title": "Platts: LR2 clean index near $300,000/day, global clean index above $155,000/day",
-          "summary": "Platts' Clean Tanker Global Index stood above $155,000/day in mid-December, roughly five times the year-earlier level of about $30,000/day. The Global LR2 Clean index was near $300,000/day, 7.5% under its late-October peak, with only 21 LR2s ballasting toward the MEG against a five-year average of 50. The Global MR index rose from about $41,000/day on Dec 1 to over $87,000/day by Dec 18; the article notes the MR gain may be seasonal.",
-          "source": "IndexBox (S&P Global Platts)",
+          "title": "Clarksons: sanctions now cover about one-fifth of crude tanker capacity",
+          "summary": "Clarksons Research estimates 5% of world shipping tonnage is on individual sanctions lists, with the crude tanker share four times higher. Sanviz data show sanctioned or flagged tankers carried 47% of about 14m barrels loaded at Russian terminals in the week to Dec 20, down six points. The EU's 22nd package, adopted Dec 17, added 74 ships and removed 11, taking its list to 735 vessels.",
+          "source": "Splash247",
           "date": "2026-12-24",
-          "url": "https://www.indexbox.io/blog/refined-products-tanker-freight-ends-2026-on-a-firmer-but-uneven-footing/"
-        },
-        {
-          "title": "Kpler: USG–UKC MR (TC14) at $16.16/bbl on record PADD 3 loadings",
-          "summary": "In the week to Dec 11, TC14 rose $4.42/bbl to $16.16/bbl, a level last seen in March, as US Gulf Coast MR loadings reached a record 2.6 mb/d. TC2 (UKC–USAC) rose to $4.80/bbl, a seven-month high, while MEG–Japan LR2 (TC1) reached $27.27/bbl.",
-          "source": "Kpler",
-          "date": "2026-12-11",
-          "url": "https://www.kpler.com/blog/vlcc-rates-search-for-a-floor-as-mrs-surge"
-        },
-        {
-          "title": "ICIS 2027 outlook: US Gulf chemical tanker rates expected to stay firm",
-          "summary": "ICIS expects liquid chemical tanker rates out of the US Gulf to remain strong through 2027, citing few prompt vessels and owners declining to enter Hormuz. Clean and chemical cargo volumes are down significantly year on year; owners estimate trade flows would need at least six months to normalise after the conflict ends.",
-          "source": "ICIS",
-          "date": "2026-12-15",
-          "url": "https://www.icis.com/explore/resources/news/2026/12/15/11245762/outlook-27-us-chem-tanker-freight-rates-to-remain-strong-while-asia-us-container-rates-should-fall-but-volatility-remains/"
+          "url": "https://splash247.com/sanctions-now-cover-a-fifth-of-global-crude-tanker-capacity/"
         },
         {
           "title": "Gulf ship-to-ship transfers move from Fujairah to Sohar and India",
@@ -33,25 +19,32 @@
           "url": "https://gcaptain.com/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks/"
         },
         {
-          "title": "d'Amico fixes two MR2s on period; 44% of 2027 days covered at $25,549/day",
-          "summary": "d'Amico Tankers chartered out two MR2s, one for about 12 months and one for about two years, to undisclosed counterparties. Its 2027 cover rises to 44% of available days at an average TCE of $25,549/day, with about 8% of 2028 covered at $25,393/day.",
+          "title": "Top Ships to sell its only suezmax, Eco Oceano CA, for about $31m net",
+          "summary": "Charterer Central Tankers Chartering exercised a purchase option on the 2022-built, 157,000 dwt Eco Oceano CA in a $70m related-party deal; about $39m repays debt, leaving roughly $31m before costs. The ship earns $30,000/day (up from $24,500) until closing, scheduled for March 2027. Top Ships will then operate two VLCCs, one MR and half-stakes in two product tankers.",
           "source": "Splash247",
-          "date": "2026-12-10",
-          "url": "https://splash247.com/damico-fixes-tanker-pair-on-bumper-rates/"
+          "date": "2026-12-29",
+          "url": "https://splash247.com/top-ships-cashes-in-on-sole-suezmax/"
         },
         {
-          "title": "Stainless Tankers sells two 2007-built stainless chemical tankers for $31.7m",
-          "summary": "The Oslo-listed company agreed terms to sell Lavraki (20,810 dwt, Usuki) and City Island (19,996 dwt, Fukuoka) for a combined $31.7m, about 1.6% above end-September valuations; MOAs are not yet signed and deliveries are due in January and March 2027. The fleet drops to four ships, and the company plans to sell the rest within 18 months.",
-          "source": "Splash247",
-          "date": "2026-12-14",
-          "url": "https://splash247.com/stainless-tankers-lines-up-double-disposal/"
+          "title": "Platts: LR2 clean index near $300,000/day, global clean index above $155,000/day",
+          "summary": "Platts' Clean Tanker Global Index stood above $155,000/day in mid-December, roughly five times the year-earlier level of about $30,000/day. The Global LR2 Clean index was near $300,000/day, 7.5% under its late-October peak, with only 21 LR2s ballasting toward the MEG against a five-year average of 50. The Global MR index rose from about $41,000/day on Dec 1 to over $87,000/day by Dec 18; the article notes the MR gain may be seasonal.",
+          "source": "IndexBox (S&P Global Platts)",
+          "date": "2026-12-24",
+          "url": "https://www.indexbox.io/blog/refined-products-tanker-freight-ends-2026-on-a-firmer-but-uneven-footing/"
         },
         {
-          "title": "Great Eastern sells 2007-built MR Jag Pushpa, buys a 2013-built MR",
-          "summary": "Great Eastern Shipping will deliver the 47,400 dwt Jag Pushpa to an undisclosed buyer between January and March 2027, price not disclosed. In the same window it is acquiring a 2013-built 49,999 dwt MR.",
-          "source": "Splash247",
-          "date": "2026-12-22",
-          "url": "https://splash247.com/great-eastern-offloads-ageing-mr-in-tanker-fleet-reshuffle/"
+          "title": "Product tanker owners report MR earnings near $100,000/day in some trades",
+          "summary": "At a Dec 9 Capital Link webinar, Hafnia said MRs were earning about $100,000/day in certain markets and Scorpio said single US Gulf MR fixtures reached about $150,000/day. Hafnia put the fall in vetted clean fleet deadweight at about 5% this year, with 109 LR2s having moved into dirty trades. d'Amico has 44% of 2027 days covered.",
+          "source": "Capital Link",
+          "date": "2026-12-15",
+          "url": "https://capitallink.substack.com/p/product-tanker-market-enters-2027"
+        },
+        {
+          "title": "ICIS 2027 outlook: US Gulf chemical tanker rates expected to stay firm",
+          "summary": "ICIS expects liquid chemical tanker rates out of the US Gulf to remain strong through 2027, citing few prompt vessels and owners declining to enter Hormuz. Clean and chemical cargo volumes are down significantly year on year; owners estimate trade flows would need at least six months to normalise after the conflict ends.",
+          "source": "ICIS",
+          "date": "2026-12-15",
+          "url": "https://www.icis.com/explore/resources/news/2026/12/15/11245762/outlook-27-us-chem-tanker-freight-rates-to-remain-strong-while-asia-us-container-rates-should-fall-but-volatility-remains/"
         }
       ]
     },
@@ -59,25 +52,32 @@
       "name": "Shipping, Ports & Security",
       "items": [
         {
-          "title": "JMIC: 22 ships struck in Hormuz in December; threat level kept at severe",
-          "summary": "Five tankers and a bulk carrier were hit by projectiles between Dec 26 and 29; one crew member on the bulker Ocean Freedom died, according to India's shipping minister. US forces facilitated 157 transits on Dec 27–30, about 39 a day, and roughly 406 ships were at anchor across eight anchorages on Dec 31. Iran's army says 13 ships hit mines east of the strait over two nights; the JMIC says no authority has confirmed any mine strikes and official reports cite projectiles.",
-          "source": "The Defense Post (JMIC)",
-          "date": "2026-12-31",
-          "url": "https://thedefensepost.com/2026/12/31/hormuz-ships-struck-december/"
+          "title": "Iran's 24-month Hormuz ban on ships that call at Israeli ports starts Jan 1",
+          "summary": "Iran's Persian Gulf Strait Authority said vessels of any flag that call at Israeli ports from January 2027 will be barred from transiting Hormuz for two years, in addition to the existing ban on Israel-linked ships. The authority has not said how it will identify or enforce this. Israel and the US had not commented when the notice was reported.",
+          "source": "Marine Insight",
+          "date": "2026-12-12",
+          "url": "https://www.marineinsight.com/hormuz-ban-israeli-ports/"
         },
         {
-          "title": "Houthis tell shipping to avoid seven Saudi Red Sea ports",
-          "summary": "The Houthis warned companies to cancel calls at Saudi ports including Jeddah, Yanbu, Jazan and NEOM, and claimed strikes on Saudi energy sites; Saudi Arabia had not confirmed the claims. UKMTO separately reported a projectile exploding near a tanker 42 nm south of Al Faw, Iraq, on Dec 29.",
-          "source": "Eastern Herald (Reuters, Xinhua)",
+          "title": "Iran's army says seven ships hit mines near Hormuz; JMIC says mine accounts unconfirmed",
+          "summary": "Iran's army said, per AFP, that seven ships struck naval mines overnight Dec 30–31 after entering a zone without coordinating with its forces; the ships were not named and the claim is unverified. The Joint Maritime Information Center said official reports on December's earlier incidents pointed to projectiles, and that Iranian mine-strike accounts were unconfirmed.",
+          "source": "StockTitan (AFP, Iran International)",
+          "date": "2026-12-31",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+        },
+        {
+          "title": "Tanker moored at Aramco's Jazan refinery hit by projectile; crew safe",
+          "summary": "UKMTO reported an unidentified projectile struck a tanker at the Jazan refinery (400,000 b/d) early on Dec 30; crew were safe and no pollution was reported. The vessel was not named. It followed a Houthi notice demanding evacuation of seven Saudi Red Sea ports; Saudi authorities have not confirmed the Houthi attack claims.",
+          "source": "The Defense Post",
           "date": "2026-12-30",
-          "url": "https://easternherald.com/market/brent-crude-oil-price-december-30-2026-us-crude-build-houthi-saudi/"
+          "url": "https://thedefensepost.com/2026/12/30/projectile-hits-tanker-moored-at-saudi-red-sea-refinery-ukmto-says/"
         },
         {
-          "title": "Yamal LNG carrier heads for apparent STS transfer off Morocco before EU ban",
-          "summary": "Tracking data showed the Arc7 carrier Georgiy Brusilov, loaded at Yamal on Dec 21, approaching the Clean Horizon off Morocco's Atlantic coast on Dec 31; both are managed by Dynagas. It would be the first known Arc7 transfer of Yamal LNG off Africa. The EU ban on Russian LNG under long-term contracts starts Jan 1, 2027.",
-          "source": "gCaptain",
-          "date": "2026-12-31",
-          "url": "https://gcaptain.com/arctic-lng-tanker-heads-to-africa-for-unprecedented-cargo-transfer-hours-before-eu-ban/"
+          "title": "EU ban on Russian LNG purchases takes effect Jan 1",
+          "summary": "The last Yamal LNG cargoes for the EU, on the Georgiy Ushakov and Georgiy Brusilov, were due by Dec 31; pipeline gas is to follow by the end of 2027. EU gas storage was 54.84% full on Dec 27 (Germany 45.41%), per GIE, the lowest for the date since 2021 according to Bloomberg.",
+          "source": "OilPrice.com",
+          "date": "2026-12-28",
+          "url": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.html"
         },
         {
           "title": "Owners carrying Russian LNG seek new insurance before UK services ban",
@@ -87,25 +87,11 @@
           "url": "https://www.businessinsurance.com/shipowners-scramble-to-replace-coverage-for-lng-cargo/"
         },
         {
-          "title": "China's 2026 LNG imports at about 61.4 Mt, lowest since 2018",
-          "summary": "Kpler estimates deliveries 7.8% below 2025, with spot prices about double pre-war levels; re-exports topped 3 Mt, over three times last year's. Customs data points to a seven-year low. S&P Global expects about 67 Mt in 2027.",
-          "source": "gCaptain (Bloomberg)",
-          "date": "2026-12-31",
-          "url": "https://gcaptain.com/chinas-lng-imports-set-for-eight-year-low-as-war-curbs-demand/"
-        },
-        {
-          "title": "COSCO orders 12 x 6,000 teu boxships for about $1bn",
-          "summary": "COSCO Asset Management approved the ships at Huangpu Wenchong at $83.99m each (RMB6.75bn total) for 2029–2030 delivery. OOCL announced a $4.2bn order for 27 containerships less than three weeks earlier.",
-          "source": "Splash247",
-          "date": "2026-12-31",
-          "url": "https://splash247.com/cosco-rounds-off-year-with-1bn-boxship-order/"
-        },
-        {
-          "title": "Ambrey: rising US enforcement risk for Cuba-bound shipping",
-          "summary": "Ambrey says enforcement now reaches containerised fuel as well as tankers, though the wider Caribbean threat to merchant ships remains limited. The US blacklisted five Cuban tankers and their managers in November; Treasury guidance says authorised humanitarian and agricultural trades may continue.",
-          "source": "Splash247",
+          "title": "Indian crew missing after tanker Al Tarf hit off Shinas, Oman",
+          "summary": "The Nicaragua-flagged tanker Al Tarf was struck by a projectile at anchor off Shinas in the Gulf of Oman on Dec 24. Two Indian seafarers are missing and three were hospitalised in Sohar and Shinas; Oman's coast guard is leading the search.",
+          "source": "Deccan Chronicle",
           "date": "2026-12-24",
-          "url": "https://splash247.com/cuba-bound-shipping-faces-mounting-us-enforcement-risks/"
+          "url": "https://www.deccanchronicle.com/amp/nation/indians-hit-on-oil-tanker-in-hormuz-2-missing-2017164"
         }
       ]
     },
@@ -113,53 +99,53 @@
       "name": "Markets",
       "items": [
         {
-          "title": "Wed Dec 30 close: S&P 500 7,331.44 (−61.96, −0.84%), Dow 49,962.51 (−493.43, −0.98%), Nasdaq 24,729.82 (−206.51, −0.83%)",
-          "summary": "This is the latest completed session; Dec 31 trading is still under way. All 11 S&P sectors fell for a third straight decline after the Fed minutes pointed to further rate increases; the Russell 2000 lost 1.53% to 2,645.18.",
-          "source": "JournalArta",
-          "date": "2026-12-30",
-          "url": "https://journalarta.com/en/2026/12/31/stock-market-today-dow-and-nasdaq-futures-slipped-on-fed-concerns-and-iran-risks/"
+          "title": "Thu Dec 31 close: S&P 500 7,265.61 (−65.83, −0.90%), Dow 49,520.78 (−441.73, −0.88%), Nasdaq 24,493.17 (−236.65, −0.96%)",
+          "summary": "Stocks fell in the last session of 2026 as oil rose on reports the US is weighing new strikes on Iran, and Treasury yields climbed; energy was the only S&P sector higher. The Russell 2000 closed at 2,621.44 (−0.9%). US markets are closed Jan 1 and reopen Monday, Jan 4.",
+          "source": "StockTitan / AP",
+          "date": "2026-12-31",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
         },
         {
-          "title": "Dec 31 midday: S&P 500 7,232.44 (−1.35%) at 1:05 pm ET",
-          "summary": "The Dow was down 1.28% and the Nasdaq 1.58% at that time, with all 11 sectors lower, after reports that the US is weighing new strikes on Iran lifted oil and yields. The S&P 500 was up about 5.7% for 2026 at that point. Markets are closed Jan 1; the bond market closes at 1 pm CT today.",
+          "title": "2026 full year: S&P 500 +6.1%, Nasdaq +5.4%, Dow +3.0%",
+          "summary": "The S&P 500 gained 420.11 points in 2026, its fourth straight annual rise and the smallest since 2022; December was its fourth monthly loss in a row, the longest such run since 2011. The Dow rose 1,457.49 points and the Nasdaq 1,251.18 points; for the week the S&P fell 2.2%.",
+          "source": "Yahoo Finance (AP)",
+          "date": "2026-12-31",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
+        },
+        {
+          "title": "Oil settles Dec 31: Brent (Mar) $90.33 (+7.1%), WTI (Feb) $80.87 (+5.9%)",
+          "summary": "Brent rose from $84.32 and WTI from $76.36 after a Financial Times report that the US president was weighing new strikes on Iran. For 2026 Brent gained about 48% and WTI nearly 41%, per CNBC. EIA data released Dec 30 showed a 5m-barrel US crude build to 428.3m barrels in the week to Dec 25. US natural gas settlement was not available in the sources checked.",
+          "source": "Edge Consultancy / StockTitan",
+          "date": "2026-12-31",
+          "url": "https://edgeconsultancykw.com/oil-update-31-december-2026/"
+        },
+        {
+          "title": "10-year Treasury yield ends 2026 at 5.21%, highest year-end since 1999",
+          "summary": "The Treasury's daily measure of the 10-year yield rose to 5.21% on Dec 31 from 5.06% on Dec 30, versus 4.18% at the end of 2025.",
           "source": "StockTitan",
           "date": "2026-12-31",
           "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
         },
         {
-          "title": "Oil up about 6% on Iran strike reports: Brent (Mar) $89.45, WTI (Feb) $80.86",
-          "summary": "Brent March was $89.45 at 1:05 pm ET, up 6.08% from Wednesday's $84.32 settle; WTI February traded at $80.86 (+5.89%) early in the day. Houthi claims of attacks on Saudi energy sites, not confirmed by Riyadh, added support. Brent is up about 43% and WTI about 33% for 2026, per Arbiterz. No settlement prices yet for Dec 31.",
-          "source": "StockTitan / Arbiterz",
+          "title": "Jobless claims 188,000 in week to Dec 26; continuing claims 1.637 million",
+          "summary": "Initial claims rose from a revised 182,000 and were just under the 190,000 forecast. Continuing claims for the week to Dec 19 fell by 1,000 to 1.637 million.",
+          "source": "StockTitan (US Labor Department)",
           "date": "2026-12-31",
           "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
         },
         {
-          "title": "10-year Treasury yield 5.19%; Fed minutes show median of two hikes in 2027",
-          "summary": "The 10-year yield was 5.193% at 1:05 pm ET, up from 5.056% at Wednesday's close; the 2-year was about 4.90% early in the day. The minutes' median projection shows two quarter-point increases in 2027, and 8 of 19 officials expect three. The dollar index was 107.04 early Thursday.",
-          "source": "JournalArta / StockTitan",
-          "date": "2026-12-31",
-          "url": "https://journalarta.com/en/2026/12/31/stock-market-today-dow-and-nasdaq-futures-slipped-on-fed-concerns-and-iran-risks/"
-        },
-        {
-          "title": "Jobless claims 188,000, near forecasts",
-          "summary": "Initial claims for the week ended Dec 26 were 188,000 against a 190,000 consensus; the prior week was revised to 182,000. Continuing claims fell 1,000 to 1.637m for the week ended Dec 19.",
+          "title": "Comex copper settles $6.0310/lb (+10.06%) as 15% refined-copper tariff starts; airlines lower",
+          "summary": "March copper rose ahead of the US tariff effective Jan 1, and Freeport-McMoRan closed up 12.53%. Higher oil weighed on travel stocks: JetBlue −13.13%, United −4.21%, Carnival −4.00%. Exxon rose 1.19% and Chevron 1.29%.",
           "source": "StockTitan",
           "date": "2026-12-31",
           "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
         },
         {
-          "title": "15% US tariff on refined copper from Jan 1; Comex copper up 10%",
-          "summary": "Comex March copper was $6.0320/lb at 1:05 pm ET, up 10.08%; ores and concentrates are excluded from the tariff. Freeport-McMoRan was up about 12%. Gold rose 1.42% to $3,572.70 by 11:31 am ET, per The Motley Fool.",
-          "source": "StockTitan / The Motley Fool",
-          "date": "2026-12-31",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/"
-        },
-        {
-          "title": "Asia and Europe: Shanghai +0.77% on Dec 31; Japan closed",
-          "summary": "The Shanghai Composite ended the year at 3,610.97. The ASX 200 fell 0.92% and the Hang Seng was little changed. On Dec 30 the FTSE 100 closed at 10,948.63 and the DAX at 26,585.06.",
-          "source": "JournalArta / Business Recorder",
-          "date": "2026-12-31",
-          "url": "https://journalarta.com/en/2026/12/31/stock-market-today-dow-and-nasdaq-futures-slipped-on-fed-concerns-and-iran-risks/"
+          "title": "US to raise tariffs on Canadian vehicles and auto parts to 35% from 25%",
+          "summary": "Announced Dec 31, the higher rate takes effect within a week of a Commerce Department notice in the Federal Register; USMCA-qualifying goods are charged only on non-US content. Prime Minister Mark Carney called the decision unjustified and said Canada is reviewing responses.",
+          "source": "Dainik Jagran English",
+          "date": "2027-01-01",
+          "url": "https://english.dainikjagranmpcg.com/international/world-news-roundup-new-year-2027-celebrations-trumps-canada-tariff/article-55759"
         }
       ]
     },
@@ -167,11 +153,46 @@
       "name": "World",
       "items": [
         {
-          "title": "US weighs new strikes on Iran; Tehran says forces are ready",
-          "summary": "Axios, The New York Times and Reuters reported that President Trump met his national security team at Mar-a-Lago on Dec 30 to discuss new strikes, citing Iranian attacks in Hormuz and stalled talks; an official said no decision had been made. On Dec 31 Foreign Minister Abbas Araghchi said Iran's forces were ready to respond to any new attack.",
-          "source": "The New Arab",
-          "date": "2026-12-31",
-          "url": "https://www.newarab.com/news/irans-araghchi-warns-any-us-attack-threatens-entire-region"
+          "title": "US officials review Iran military options; Tehran to host regional ministers Jan 3",
+          "summary": "The New York Times reported that administration officials met Wednesday at the president's Florida residence to discuss military options on Iran. Iran is preparing a regional security meeting in Tehran on Jan 3, with foreign ministers from Pakistan, Qatar, Turkey, Saudi Arabia and Egypt expected.",
+          "source": "AP via WHAV / Dainik Jagran English",
+          "date": "2027-01-01",
+          "url": "https://whav.net/2027/01/01/jan-1-national-world-news-summary/"
+        },
+        {
+          "title": "Israeli strikes kill at least 14 in Gaza; strike on Yemen's al-Salif port kills six",
+          "summary": "At least 14 people were killed across Gaza early Jan 1, including children; Israel said the strikes targeted Hamas. In Yemen, the Houthi-run health ministry said a strike on al-Salif port killed six on Dec 31 and blamed Saudi Arabia; the Saudi-led coalition said it intercepted Houthi attacks.",
+          "source": "AP via WHAV",
+          "date": "2027-01-01",
+          "url": "https://whav.net/2027/01/01/jan-1-national-world-news-summary/"
+        },
+        {
+          "title": "Cuba says dialogue with US still possible after Havana strike",
+          "summary": "Cuban Deputy Foreign Minister Carlos Fernández de Cossío said there is potential for dialogue following the US strike on a Havana Bay naval shipyard, while Cuba increased its military presence in Havana. Seven activists and religious leaders were detained after the strike; opposition figure Manuel Cuesta Morúa was released to house arrest.",
+          "source": "AP via WHAV",
+          "date": "2027-01-01",
+          "url": "https://whav.net/2027/01/01/jan-1-national-world-news-summary/"
+        },
+        {
+          "title": "New Congress: Jeffries set to become House speaker, Schumer returns as Senate majority leader",
+          "summary": "Hakeem Jeffries is due to become the first Black speaker of the House and Chuck Schumer returns as Senate majority leader as the new Congress convenes.",
+          "source": "AP via WHAV",
+          "date": "2027-01-01",
+          "url": "https://whav.net/2027/01/01/jan-1-national-world-news-summary/"
+        },
+        {
+          "title": "Aviation safety reforms signed after 2025 Potomac midair collision",
+          "summary": "The president signed an aviation safety package this week prompted by the January 2025 collision of an American Airlines jet and an Army Black Hawk that killed 67. An effective date was not given.",
+          "source": "AP via WHAV",
+          "date": "2027-01-01",
+          "url": "https://whav.net/2027/01/01/jan-1-national-world-news-summary/"
+        },
+        {
+          "title": "California storm: tornado near Los Angeles; Rose Parade moved to Saturday",
+          "summary": "Los Angeles prepared for up to 10 inches of rain and mountains for 6–12 feet of snow by week's end, with mudslides and road closures in central and northern California. The Rose Parade moved to Saturday at 8 a.m. PT; the Rose Bowl stays Friday at 5 p.m. PT.",
+          "source": "AP via WHAV",
+          "date": "2027-01-01",
+          "url": "https://whav.net/2027/01/01/jan-1-national-world-news-summary/"
         },
         {
           "title": "Russia and Ukraine begin two-day New Year truce; final 350-for-350 prisoner swap",
@@ -179,41 +200,6 @@
           "source": "Meduza",
           "date": "2026-12-31",
           "url": "https://meduza.io/en/feature/2026/12/31/moscow-and-kyiv-begin-new-year-s-truce-a-day-after-ukrainian-strike-kills-23-in-russian-city"
-        },
-        {
-          "title": "Cuba severs diplomatic ties with US after Havana strike",
-          "summary": "The Dec 28 strike hit the Granma Military Industrial Enterprise, which the White House says housed a missile and drone programme; it has given no evidence and Cuba denies the claim. The UN Security Council took no action, and the FAA narrowed airspace limits to eastern Cuba.",
-          "source": "PBS NewsHour (AP)",
-          "date": "2026-12-29",
-          "url": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
-        },
-        {
-          "title": "UNIFIL mandate in Lebanon ends; phased withdrawal starts Jan 1",
-          "summary": "The UN force ends its 48-year mission on Dec 31, and world powers are discussing a replacement multinational force south of the Litani. UN Secretary-General Guterres's term also ends today; Catherine Pollard will serve as caretaker for two months.",
-          "source": "The New Arab",
-          "date": "2026-12-31",
-          "url": "https://www.newarab.com/news/irans-araghchi-warns-any-us-attack-threatens-entire-region"
-        },
-        {
-          "title": "Turkey says its S-400 systems have left the country",
-          "summary": "The Defence Ministry said the transfer began Dec 24 as Ankara seeks relief from US sanctions; US Ambassador Tom Barrack said verification comes next. Officials have pointed to Indonesia as the destination, which Jakarta denies.",
-          "source": "The New Arab",
-          "date": "2026-12-31",
-          "url": "https://www.newarab.com/news/irans-araghchi-warns-any-us-attack-threatens-entire-region"
-        },
-        {
-          "title": "Medicaid work requirements begin Jan 1 in 12 states",
-          "summary": "Enrollees must log 80 hours a month of work or community activity, or earn at least $580 a month; children and people 65 and over are exempt. Thirty states plus DC have delayed enforcement to July, and seven states, including Texas, have no requirement. CBO estimates 18.5 million people will need to show compliance.",
-          "source": "Yahoo News",
-          "date": "2026-12-30",
-          "url": "https://www.yahoo.com/news/politics/article/medicaid-work-requirements-are-coming-on-friday-heres-what-you-need-to-know-to-get-ready-162610173.html"
-        },
-        {
-          "title": "Major storm hits California; heaviest rain expected Dec 31–Jan 1",
-          "summary": "Flash flooding began Dec 29 in the Bay Area, and forecasts call for 3–8 inches of rain in Southern California lowlands and 6–12 feet of snow in the mountains. Evacuation warnings covered parts of Ventura and Los Angeles counties; organisers were weighing changes to the Rose Parade.",
-          "source": "Yahoo News (USA Today)",
-          "date": "2026-12-30",
-          "url": "https://www.yahoo.com/news/weather-news/articles/relentless-storm-takes-hold-california-134807825.html"
         }
       ]
     },
@@ -235,11 +221,11 @@
           "url": "https://rollcoverage.com/game/59345"
         },
         {
-          "title": "United Cup opens Jan 1 in Perth and Sydney",
-          "summary": "Eighteen teams in six groups compete for $12m in prize money through the Jan 10 final in Sydney. The US is in Group A in Perth with Croatia and Kazakhstan.",
-          "source": "Wikipedia",
-          "date": "2026-12-28",
-          "url": "https://en.wikipedia.org/wiki/2027_United_Cup"
+          "title": "United Cup opens in Perth: Croatia beat Kazakhstan 2-1",
+          "summary": "Dino Prižmić beat Alexandr Shevchenko 4-6, 6-3, 6-4, Yulia Putintseva levelled by beating Donna Vekić 7-5, 6-3, and Vekić and Mate Pavić won the mixed doubles 6-4, 2-6, 10-3. Group stage runs to Jan 6; the final is in Sydney on Jan 10.",
+          "source": "Tennis Temple",
+          "date": "2027-01-01",
+          "url": "https://en.tennistemple.com/actu/croatia-beats-kazakhstan-in-united-cup-season/UjLnj"
         },
         {
           "title": "Brisbane and Auckland events start Jan 3; Australian Open Jan 17–31",
