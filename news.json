@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T05:50:00-06:00",
+  "updated": "2027-01-01T13:05:00-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
@@ -33,11 +33,11 @@
           "url": "https://www.indexbox.io/blog/refined-products-tanker-freight-ends-2026-on-a-firmer-but-uneven-footing/"
         },
         {
-          "title": "Product tanker owners report MR earnings near $100,000/day in some trades",
-          "summary": "At a Dec 9 Capital Link webinar, Hafnia said MRs were earning about $100,000/day in certain markets and Scorpio said single US Gulf MR fixtures reached about $150,000/day. Hafnia put the fall in vetted clean fleet deadweight at about 5% this year, with 109 LR2s having moved into dirty trades. d'Amico has 44% of 2027 days covered.",
-          "source": "Capital Link",
-          "date": "2026-12-15",
-          "url": "https://capitallink.substack.com/p/product-tanker-market-enters-2027"
+          "title": "Baltic week to Dec 21: MEG clean LRs above $300,000/day; TC2 UKC–USAC at $20,200/day",
+          "summary": "Baltic Exchange route assessments showed TC1 MEG–Japan (75kt) at WS1079, about $319,400/day round-trip TCE, and TC20 MEG–UK Continent (90kt) at $316,600/day. TC5 MEG–Japan (55kt) was $228,000/day and TC8 fell $2,200 to $245,400/day, while transatlantic TC2 (37kt) dropped $8,000 to $20,200/day.",
+          "source": "IndexBox (Baltic Exchange)",
+          "date": "2026-12-21",
+          "url": "https://www.indexbox.io/blog/tanker-freight-rates-product-and-crude-routes-move-unevenly/"
         },
         {
           "title": "ICIS 2027 outlook: US Gulf chemical tanker rates expected to stay firm",
@@ -52,18 +52,25 @@
       "name": "Shipping, Ports & Security",
       "items": [
         {
-          "title": "Iran's 24-month Hormuz ban on ships that call at Israeli ports starts Jan 1",
-          "summary": "Iran's Persian Gulf Strait Authority said vessels of any flag that call at Israeli ports from January 2027 will be barred from transiting Hormuz for two years, in addition to the existing ban on Israel-linked ships. The authority has not said how it will identify or enforce this. Israel and the US had not commented when the notice was reported.",
-          "source": "Marine Insight",
-          "date": "2026-12-12",
-          "url": "https://www.marineinsight.com/hormuz-ban-israeli-ports/"
+          "title": "Iran closes 2026 with multiple tanker-attack claims; VLCC Al Faya hit",
+          "summary": "Iranian forces claimed on Dec 31 that several tankers caught fire after mine strikes or IRGC action in and around Hormuz; maritime authorities have not confirmed these. India's shipping minister said the Liberian-flagged VLCC Al Faya (319,911 dwt, ANDOC-managed) was attacked with 13 Indian crew aboard and three people missing. JMIC and UKMTO have confirmed 22 vessels struck in the Hormuz area since Dec 1; the IMO counts 192 confirmed incidents and 33 fatalities this year.",
+          "source": "The Maritime Executive",
+          "date": "2027-01-01",
+          "url": "https://maritime-executive.com/article/iran-ends-2026-with-spate-of-claims-of-attacks-on-tankers"
         },
         {
-          "title": "Iran's army says seven ships hit mines near Hormuz; JMIC says mine accounts unconfirmed",
-          "summary": "Iran's army said, per AFP, that seven ships struck naval mines overnight Dec 30–31 after entering a zone without coordinating with its forces; the ships were not named and the claim is unverified. The Joint Maritime Information Center said official reports on December's earlier incidents pointed to projectiles, and that Iranian mine-strike accounts were unconfirmed.",
-          "source": "StockTitan (AFP, Iran International)",
-          "date": "2026-12-31",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+          "title": "UKMTO 001-27: projectile lands near tanker about 10 nm north of Sohar",
+          "summary": "UKMTO's first warning of 2027 reported that at 1600 UTC on Jan 1 an unidentified projectile landed in the sea close to a tanker about 10 nm north of Sohar, Oman. All crew were reported safe and the ship was undamaged; the report came from a third party.",
+          "source": "Defcon Level (UKMTO)",
+          "date": "2027-01-01",
+          "url": "https://www.defconlevel.com/alert/2027-01-01-ukmto-projectile-reported-near-tanker-north-of-sohar-oman"
+        },
+        {
+          "title": "Saudi-led coalition reports clearing 26 drifting mines in southern Red Sea",
+          "summary": "The coalition said it removed 26 drifting naval mines in the southern Red Sea and intercepted a Houthi cruise missile, two drones and an explosives-laden boat. CENTCOM says US aircraft have helped protect more than 4,500 commercial transits of Hormuz. Iran's claim that 13 ships hit mines over two nights has not been verified by Reuters.",
+          "source": "Gulf News",
+          "date": "2027-01-01",
+          "url": "https://gulfnews.com/world/mena/us-iran-war-7-things-uae-residents-need-to-know-today-jan-1-2027-1.500802207"
         },
         {
           "title": "Tanker moored at Aramco's Jazan refinery hit by projectile; crew safe",
@@ -71,6 +78,13 @@
           "source": "The Defense Post",
           "date": "2026-12-30",
           "url": "https://thedefensepost.com/2026/12/30/projectile-hits-tanker-moored-at-saudi-red-sea-refinery-ukmto-says/"
+        },
+        {
+          "title": "Iran's 24-month Hormuz ban on ships calling at Israeli ports takes effect Jan 1",
+          "summary": "Iran's Persian Gulf Strait Authority said vessels of any flag that call at Israeli ports from January 2027 will be barred from transiting Hormuz for two years, in addition to the existing ban on Israel-linked ships. The authority has not said how it will identify or enforce this. Israel and the US had not commented when the notice was reported.",
+          "source": "Marine Insight",
+          "date": "2026-12-12",
+          "url": "https://www.marineinsight.com/hormuz-ban-israeli-ports/"
         },
         {
           "title": "EU ban on Russian LNG purchases takes effect Jan 1",
@@ -85,13 +99,6 @@
           "source": "Business Insurance",
           "date": "2026-12-31",
           "url": "https://www.businessinsurance.com/shipowners-scramble-to-replace-coverage-for-lng-cargo/"
-        },
-        {
-          "title": "Indian crew missing after tanker Al Tarf hit off Shinas, Oman",
-          "summary": "The Nicaragua-flagged tanker Al Tarf was struck by a projectile at anchor off Shinas in the Gulf of Oman on Dec 24. Two Indian seafarers are missing and three were hospitalised in Sohar and Shinas; Oman's coast guard is leading the search.",
-          "source": "Deccan Chronicle",
-          "date": "2026-12-24",
-          "url": "https://www.deccanchronicle.com/amp/nation/indians-hit-on-oil-tanker-in-hormuz-2-missing-2017164"
         }
       ]
     },
@@ -174,15 +181,15 @@
           "url": "https://whav.net/2027/01/01/jan-1-national-world-news-summary/"
         },
         {
-          "title": "New Congress: Jeffries set to become House speaker, Schumer returns as Senate majority leader",
-          "summary": "Hakeem Jeffries is due to become the first Black speaker of the House and Chuck Schumer returns as Senate majority leader as the new Congress convenes.",
-          "source": "AP via WHAV",
-          "date": "2027-01-01",
-          "url": "https://whav.net/2027/01/01/jan-1-national-world-news-summary/"
+          "title": "Federal Medicaid work requirements begin for expansion adults",
+          "summary": "Under the July 2025 budget law, adults aged 19–64 in Medicaid expansion states must show 80 hours a month of work, volunteering or education, starting by Jan 1, 2027, with exemptions for parents of children under 14, pregnant women, people with disabilities and others. KFF estimates about 18.5 million adults are subject to the rule; more than half of affected states will screen without disenrolling anyone through June 2027.",
+          "source": "Commonwealth Fund",
+          "date": "2026-12-22",
+          "url": "https://www.commonwealthfund.org/publications/explainer/2026/dec/work-requirements-medicaid-enrollees"
         },
         {
-          "title": "Aviation safety reforms signed after 2025 Potomac midair collision",
-          "summary": "The president signed an aviation safety package this week prompted by the January 2025 collision of an American Airlines jet and an Army Black Hawk that killed 67. An effective date was not given.",
+          "title": "New Congress: Jeffries set to become House speaker, Schumer returns as Senate majority leader",
+          "summary": "Hakeem Jeffries is due to become the first Black speaker of the House and Chuck Schumer returns as Senate majority leader as the new Congress convenes.",
           "source": "AP via WHAV",
           "date": "2027-01-01",
           "url": "https://whav.net/2027/01/01/jan-1-national-world-news-summary/"
@@ -226,6 +233,13 @@
           "source": "Tennis Temple",
           "date": "2027-01-01",
           "url": "https://en.tennistemple.com/actu/croatia-beats-kazakhstan-in-united-cup-season/UjLnj"
+        },
+        {
+          "title": "United Cup Jan 2: USA play Kazakhstan in Perth",
+          "summary": "Group A continues with Coco Gauff vs Yulia Putintseva and Ben Shelton vs Aleksandr Shevchenko, plus mixed doubles, at 5 pm Perth time Saturday (3 am CT). In Sydney, France play Great Britain and Czechia play Greece, including Jiří Lehečka vs Stefanos Tsitsipas.",
+          "source": "Tennis Tour Calendar",
+          "date": "2027-01-01",
+          "url": "https://tennistourcalendar.com/?p=7451"
         },
         {
           "title": "Brisbane and Auckland events start Jan 3; Australian Open Jan 17–31",
