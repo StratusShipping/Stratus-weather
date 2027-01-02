@@ -1,22 +1,43 @@
 {
-  "updated": "2027-01-01T13:05:00-06:00",
+  "updated": "2027-01-02T05:56:00-06:00",
   "sections": [
     {
       "name": "Tankers & Chemicals",
       "items": [
         {
-          "title": "Clarksons: sanctions now cover about one-fifth of crude tanker capacity",
-          "summary": "Clarksons Research estimates 5% of world shipping tonnage is on individual sanctions lists, with the crude tanker share four times higher. Sanviz data show sanctioned or flagged tankers carried 47% of about 14m barrels loaded at Russian terminals in the week to Dec 20, down six points. The EU's 22nd package, adopted Dec 17, added 74 ships and removed 11, taking its list to 735 vessels.",
-          "source": "Splash247",
-          "date": "2026-12-24",
-          "url": "https://splash247.com/sanctions-now-cover-a-fifth-of-global-crude-tanker-capacity/"
+          "title": "IRGC bars tankers from Gulf and Gulf of Oman oil terminals from Jan 2",
+          "summary": "Iran's Revolutionary Guard said tankers may not berth at oil terminals in the Persian Gulf and Gulf of Oman from 5 pm Tehran time (13:30 GMT) on Saturday, Jan 2, and that terminals which load them would be treated as legitimate targets. It named no terminals and gave no end date; the statement was carried by Fars.",
+          "source": "Türkiye Today",
+          "date": "2027-01-02",
+          "url": "https://www.turkiyetoday.com/region/irgc-bans-tanker-docking-at-gulf-oman-sea-terminals-after-renewed-us-israeli-attacks-3235711"
         },
         {
-          "title": "Gulf ship-to-ship transfers move from Fujairah to Sohar and India",
-          "summary": "After attacks at Fujairah from Dec 4, STS work shifted to Sohar, Oman, and some VLCCs are now loading Saudi crude by transfer in India's Gulf of Kutch. Kpler puts Middle East crude and fuel exports at 23.8m b/d this month, the most since the war began, with Hormuz 7-day exits at 12.9m b/d (about 75% of pre-war).",
-          "source": "gCaptain (Bloomberg)",
-          "date": "2026-12-30",
-          "url": "https://gcaptain.com/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks/"
+          "title": "Loading paused at Sohar and Fujairah transshipment hubs after new strikes",
+          "summary": "Shipping officials told Bloomberg that loadings at ports outside Hormuz, including Sohar (Oman) and Fujairah (UAE), were halted following the air strikes. Vortexa's Clare Jungman said the main risk is to the alternative loading and STS network built up over recent months, with fewer transits and loading delays possible even without a formal closure.",
+          "source": "Seoul Economic Daily (Bloomberg)",
+          "date": "2027-01-02",
+          "url": "https://en.sedaily.com/world/2027/01/02/us-tells-ships-to-avoid-hormuz-halts-security-support"
+        },
+        {
+          "title": "Hormuz war-risk cover at 6–10% of hull value per transit",
+          "summary": "Argus puts the war-risk premium for a single Hormuz transit at 6–10% of hull and machinery value, against about 0.25% before the war (Marsh), or $6–10m for a $100m tanker. Gulf of Oman cover is about 0.4–0.5%, up from 0.2–0.4% in October. Reuters had the MEG–China VLCC rate at WS700 on Dec 21, versus a 2025 average of WS73.",
+          "source": "YourMaritime",
+          "date": "2026-12-29",
+          "url": "https://yourmaritime.com/blog-news/hormuz-war-risk-insurance-attacks-december-2026"
+        },
+        {
+          "title": "Platts: MR index doubles in December to above $87,000/day",
+          "summary": "The Platts Global MR index rose from about $41,000/day on Dec 1 to over $87,000/day by Dec 18, against $25,100/day a year earlier. The LR2 clean index was near $300,000/day, while the Aframax dirty index was down 41% from its October peak to under $188,000/day; more than 75% of LR2s were trading dirty in week 50. A broker said rates were easing slightly into the holidays.",
+          "source": "Hellenic Shipping News (S&P Global Platts)",
+          "date": "2026-12-24",
+          "url": "https://www.hellenicshippingnews.com/clean-tanker-freight-remains-elevated-on-fragile-foundations/"
+        },
+        {
+          "title": "2027 product tanker supply: 130+ MR deliveries due, BIMCO sees 9.7% fleet growth over 2027–28",
+          "summary": "Platts' 2027 outlook cites more than 130 MRs scheduled for delivery this year and a product tanker orderbook at 22% of the fleet. The Platts Clean Tanker Global Index was $113,358/day on Nov 30, 25% below its Oct 27 peak. Owners point to inventory rebuilding as support, with Hafnia estimating up to 2.2m b/d of extra transport demand.",
+          "source": "S&P Global Commodity Insights",
+          "date": "2026-12-01",
+          "url": "https://www.spglobal.com/energy/en/news-research/latest-news/refined-products/120126-commodities-2027-clean-tanker-rates-caught-between-restocking-and-fleet-growth"
         },
         {
           "title": "Top Ships to sell its only suezmax, Eco Oceano CA, for about $31m net",
@@ -24,27 +45,6 @@
           "source": "Splash247",
           "date": "2026-12-29",
           "url": "https://splash247.com/top-ships-cashes-in-on-sole-suezmax/"
-        },
-        {
-          "title": "Platts: LR2 clean index near $300,000/day, global clean index above $155,000/day",
-          "summary": "Platts' Clean Tanker Global Index stood above $155,000/day in mid-December, roughly five times the year-earlier level of about $30,000/day. The Global LR2 Clean index was near $300,000/day, 7.5% under its late-October peak, with only 21 LR2s ballasting toward the MEG against a five-year average of 50. The Global MR index rose from about $41,000/day on Dec 1 to over $87,000/day by Dec 18; the article notes the MR gain may be seasonal.",
-          "source": "IndexBox (S&P Global Platts)",
-          "date": "2026-12-24",
-          "url": "https://www.indexbox.io/blog/refined-products-tanker-freight-ends-2026-on-a-firmer-but-uneven-footing/"
-        },
-        {
-          "title": "Baltic week to Dec 21: MEG clean LRs above $300,000/day; TC2 UKC–USAC at $20,200/day",
-          "summary": "Baltic Exchange route assessments showed TC1 MEG–Japan (75kt) at WS1079, about $319,400/day round-trip TCE, and TC20 MEG–UK Continent (90kt) at $316,600/day. TC5 MEG–Japan (55kt) was $228,000/day and TC8 fell $2,200 to $245,400/day, while transatlantic TC2 (37kt) dropped $8,000 to $20,200/day.",
-          "source": "IndexBox (Baltic Exchange)",
-          "date": "2026-12-21",
-          "url": "https://www.indexbox.io/blog/tanker-freight-rates-product-and-crude-routes-move-unevenly/"
-        },
-        {
-          "title": "ICIS 2027 outlook: US Gulf chemical tanker rates expected to stay firm",
-          "summary": "ICIS expects liquid chemical tanker rates out of the US Gulf to remain strong through 2027, citing few prompt vessels and owners declining to enter Hormuz. Clean and chemical cargo volumes are down significantly year on year; owners estimate trade flows would need at least six months to normalise after the conflict ends.",
-          "source": "ICIS",
-          "date": "2026-12-15",
-          "url": "https://www.icis.com/explore/resources/news/2026/12/15/11245762/outlook-27-us-chem-tanker-freight-rates-to-remain-strong-while-asia-us-container-rates-should-fall-but-volatility-remains/"
         }
       ]
     },
@@ -52,32 +52,39 @@
       "name": "Shipping, Ports & Security",
       "items": [
         {
-          "title": "Iran closes 2026 with multiple tanker-attack claims; VLCC Al Faya hit",
-          "summary": "Iranian forces claimed on Dec 31 that several tankers caught fire after mine strikes or IRGC action in and around Hormuz; maritime authorities have not confirmed these. India's shipping minister said the Liberian-flagged VLCC Al Faya (319,911 dwt, ANDOC-managed) was attacked with 13 Indian crew aboard and three people missing. JMIC and UKMTO have confirmed 22 vessels struck in the Hormuz area since Dec 1; the IMO counts 192 confirmed incidents and 33 fatalities this year.",
-          "source": "The Maritime Executive",
-          "date": "2027-01-01",
-          "url": "https://maritime-executive.com/article/iran-ends-2026-with-spate-of-claims-of-attacks-on-tankers"
+          "title": "US stops Hormuz transit support and advises owners not to transit",
+          "summary": "Citing shipping officials, Bloomberg reported that the US told shipowners it cannot guarantee crew and vessel safety in Hormuz and gave no date for resuming the air cover and intelligence support it has provided since June. JMIC data showed about 39 ships a day transiting with US support in late December, the most in several months. UKMTO warned of more GPS and radio interference.",
+          "source": "Seoul Economic Daily (Bloomberg)",
+          "date": "2027-01-02",
+          "url": "https://en.sedaily.com/world/2027/01/02/us-tells-ships-to-avoid-hormuz-halts-security-support"
         },
         {
-          "title": "UKMTO 001-27: projectile lands near tanker about 10 nm north of Sohar",
-          "summary": "UKMTO's first warning of 2027 reported that at 1600 UTC on Jan 1 an unidentified projectile landed in the sea close to a tanker about 10 nm north of Sohar, Oman. All crew were reported safe and the ship was undamaged; the report came from a third party.",
-          "source": "Defcon Level (UKMTO)",
-          "date": "2027-01-01",
-          "url": "https://www.defconlevel.com/alert/2027-01-01-ukmto-projectile-reported-near-tanker-north-of-sohar-oman"
+          "title": "QatarEnergy suspends port operations at Ras Laffan and Mesaieed",
+          "summary": "QatarEnergy suspended port operations and told vessels to leave Ras Laffan and Mesaieed on Jan 2, according to a Khaleej Times live report; Oman's Sohar port separately told ships to move into international waters. No duration or volumes were given.",
+          "source": "Khaleej Times",
+          "date": "2027-01-02",
+          "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-january-2-2027"
         },
         {
-          "title": "Saudi-led coalition reports clearing 26 drifting mines in southern Red Sea",
-          "summary": "The coalition said it removed 26 drifting naval mines in the southern Red Sea and intercepted a Houthi cruise missile, two drones and an explosives-laden boat. CENTCOM says US aircraft have helped protect more than 4,500 commercial transits of Hormuz. Iran's claim that 13 ships hit mines over two nights has not been verified by Reuters.",
-          "source": "Gulf News",
+          "title": "UKMTO 283-26: tanker reports blast 9 nm north of Sohar",
+          "summary": "A tanker reported an explosion after an unidentified projectile struck or detonated nearby at 2256 UTC on Dec 31, about 9 nm north of Sohar; no casualties were reported and the ship was not named. A vehicle carrier caught fire after being hit off Fujairah on Dec 30.",
+          "source": "Gulf News (UKMTO)",
           "date": "2027-01-01",
-          "url": "https://gulfnews.com/world/mena/us-iran-war-7-things-uae-residents-need-to-know-today-jan-1-2027-1.500802207"
+          "url": "https://gulfnews.com/world/gulf/oman/tanker-reports-explosion-off-oman-as-uk-issues-maritime-warning-near-strait-of-hormuz-1.500802186"
         },
         {
-          "title": "Tanker moored at Aramco's Jazan refinery hit by projectile; crew safe",
-          "summary": "UKMTO reported an unidentified projectile struck a tanker at the Jazan refinery (400,000 b/d) early on Dec 30; crew were safe and no pollution was reported. The vessel was not named. It followed a Houthi notice demanding evacuation of seven Saudi Red Sea ports; Saudi authorities have not confirmed the Houthi attack claims.",
-          "source": "The Defense Post",
-          "date": "2026-12-30",
-          "url": "https://thedefensepost.com/2026/12/30/projectile-hits-tanker-moored-at-saudi-red-sea-refinery-ukmto-says/"
+          "title": "Two US carrier groups in Arabian Sea; Iran claims two tankers set alight east of Hormuz",
+          "summary": "USS Theodore Roosevelt and USS George H.W. Bush launched Tomahawks as part of more than 20 US warships in the region. CENTCOM says 323 merchant ships were turned away and 17 disabled while enforcing the Iran blockade. Iran's navy said two tankers that had switched off AIS caught fire after hitting mines east of Hormuz; this has not been independently confirmed.",
+          "source": "Marine Insight",
+          "date": "2027-01-02",
+          "url": "https://marineinsight.com/us-strikes-iran-two-aircraft-carriers"
+        },
+        {
+          "title": "JMIC: 251 security incidents since March; about 310 ships idle at Gulf anchorages",
+          "summary": "JMIC counted 251 confirmed maritime security incidents in the Middle East since Mar 1, with 16 vessels struck in Hormuz since Dec 1, and rated the strait's threat level severe. About 310 ships were stationary at eight monitored anchorages on Dec 27. Container lines' Hormuz surcharges include Hapag-Lloyd $1,500/TEU and CMA CGM from $2,000/TEU.",
+          "source": "YourMaritime (JMIC)",
+          "date": "2026-12-29",
+          "url": "https://yourmaritime.com/blog-news/hormuz-war-risk-insurance-attacks-december-2026"
         },
         {
           "title": "Iran's 24-month Hormuz ban on ships calling at Israeli ports takes effect Jan 1",
@@ -85,20 +92,6 @@
           "source": "Marine Insight",
           "date": "2026-12-12",
           "url": "https://www.marineinsight.com/hormuz-ban-israeli-ports/"
-        },
-        {
-          "title": "EU ban on Russian LNG purchases takes effect Jan 1",
-          "summary": "The last Yamal LNG cargoes for the EU, on the Georgiy Ushakov and Georgiy Brusilov, were due by Dec 31; pipeline gas is to follow by the end of 2027. EU gas storage was 54.84% full on Dec 27 (Germany 45.41%), per GIE, the lowest for the date since 2021 according to Bloomberg.",
-          "source": "OilPrice.com",
-          "date": "2026-12-28",
-          "url": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.html"
-        },
-        {
-          "title": "Owners carrying Russian LNG seek new insurance before UK services ban",
-          "summary": "Several shipowners are looking for replacement cover ahead of Britain's expanded maritime services ban, effective Jan 1, 2027. The report gives no count of ships or volume of cover affected.",
-          "source": "Business Insurance",
-          "date": "2026-12-31",
-          "url": "https://www.businessinsurance.com/shipowners-scramble-to-replace-coverage-for-lng-cargo/"
         }
       ]
     },
@@ -111,13 +104,6 @@
           "source": "StockTitan / AP",
           "date": "2026-12-31",
           "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
-        },
-        {
-          "title": "2026 full year: S&P 500 +6.1%, Nasdaq +5.4%, Dow +3.0%",
-          "summary": "The S&P 500 gained 420.11 points in 2026, its fourth straight annual rise and the smallest since 2022; December was its fourth monthly loss in a row, the longest such run since 2011. The Dow rose 1,457.49 points and the Nasdaq 1,251.18 points; for the week the S&P fell 2.2%.",
-          "source": "Yahoo Finance (AP)",
-          "date": "2026-12-31",
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
         },
         {
           "title": "Oil settles Dec 31: Brent (Mar) $90.33 (+7.1%), WTI (Feb) $80.87 (+5.9%)",
@@ -134,11 +120,18 @@
           "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
         },
         {
-          "title": "Jobless claims 188,000 in week to Dec 26; continuing claims 1.637 million",
-          "summary": "Initial claims rose from a revised 182,000 and were just under the 190,000 forecast. Continuing claims for the week to Dec 19 fell by 1,000 to 1.637 million.",
-          "source": "StockTitan (US Labor Department)",
+          "title": "Week ahead: December jobs report Jan 8; markets price a January Fed hike",
+          "summary": "A Reuters poll (LSEG) expects December nonfarm payrolls of +67,000 and unemployment of 4.1%, after −6,000 and 4.0% in November. ISM manufacturing and JOLTS are due Jan 5, ISM services Jan 7 and CPI Jan 13. Futures pricing points to a rate increase at the Jan 26–27 FOMC meeting after two 25 bp hikes in 2026.",
+          "source": "Devdiscourse (Reuters)",
           "date": "2026-12-31",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+          "url": "https://www.devdiscourse.com/article/international/4027506-wall-st-week-ahead-jobs-data-could-provide-early-2027-jolt-for-us-stocks"
+        },
+        {
+          "title": "2026 full year: S&P 500 +6.1%, Nasdaq +5.4%, Dow +3.0%",
+          "summary": "The S&P 500 gained 420.11 points in 2026, its fourth straight annual rise and the smallest since 2022; December was its fourth monthly loss in a row, the longest such run since 2011. The Dow rose 1,457.49 points and the Nasdaq 1,251.18 points; for the week the S&P fell 2.2%.",
+          "source": "Yahoo Finance (AP)",
+          "date": "2026-12-31",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
         },
         {
           "title": "Comex copper settles $6.0310/lb (+10.06%) as 15% refined-copper tariff starts; airlines lower",
@@ -160,39 +153,32 @@
       "name": "World",
       "items": [
         {
-          "title": "US officials review Iran military options; Tehran to host regional ministers Jan 3",
-          "summary": "The New York Times reported that administration officials met Wednesday at the president's Florida residence to discuss military options on Iran. Iran is preparing a regional security meeting in Tehran on Jan 3, with foreign ministers from Pakistan, Qatar, Turkey, Saudi Arabia and Egypt expected.",
-          "source": "AP via WHAV / Dainik Jagran English",
-          "date": "2027-01-01",
-          "url": "https://whav.net/2027/01/01/jan-1-national-world-news-summary/"
+          "title": "US and Israel resume large-scale strikes on Iran",
+          "summary": "Strikes began late Jan 1 US time and hit targets in more than 27 of Iran's provinces, including Tehran, Mashhad, Isfahan and the Fordow nuclear site, where Iran's regulator reported no radiation risk. President Trump told the New York Times there was a 50–70% chance the supreme leader and the IRGC chief were killed; this is unconfirmed. Iranian media said former negotiator Saeed Jalili was killed.",
+          "source": "Al Jazeera",
+          "date": "2027-01-02",
+          "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
         },
         {
-          "title": "Israeli strikes kill at least 14 in Gaza; strike on Yemen's al-Salif port kills six",
-          "summary": "At least 14 people were killed across Gaza early Jan 1, including children; Israel said the strikes targeted Hamas. In Yemen, the Houthi-run health ministry said a strike on al-Salif port killed six on Dec 31 and blamed Saudi Arabia; the Saudi-led coalition said it intercepted Houthi attacks.",
-          "source": "AP via WHAV",
-          "date": "2027-01-01",
-          "url": "https://whav.net/2027/01/01/jan-1-national-world-news-summary/"
+          "title": "Iran strikes back at Israel and Gulf states; three killed in Kuwait",
+          "summary": "Kuwait reported three deaths and nine people treated after Iranian attacks, and two drones struck the US embassy in Riyadh. Three Iraqi soldiers were killed in air strikes on a base in Rutba. The UAE is moving schools to remote learning from Jan 4, and IndiGo cancelled Gulf flights until Jan 3.",
+          "source": "Khaleej Times",
+          "date": "2027-01-02",
+          "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-january-2-2027"
         },
         {
-          "title": "Cuba says dialogue with US still possible after Havana strike",
-          "summary": "Cuban Deputy Foreign Minister Carlos Fernández de Cossío said there is potential for dialogue following the US strike on a Havana Bay naval shipyard, while Cuba increased its military presence in Havana. Seven activists and religious leaders were detained after the strike; opposition figure Manuel Cuesta Morúa was released to house arrest.",
-          "source": "AP via WHAV",
+          "title": "Schumer says new Senate majority will use 'every constitutional tool' on Iran",
+          "summary": "As the new Congress prepares to convene, Senate Majority Leader Chuck Schumer said Democrats would seek to limit the administration's Iran campaign. The US Embassy in Bahrain ordered staff to shelter in place and the Jordan travel advisory was raised to Level 4.",
+          "source": "The War Zone",
           "date": "2027-01-01",
-          "url": "https://whav.net/2027/01/01/jan-1-national-world-news-summary/"
+          "url": "https://www.twz.com/news-features/u-s-israel-launch-new-strikes-on-iran"
         },
         {
-          "title": "Federal Medicaid work requirements begin for expansion adults",
-          "summary": "Under the July 2025 budget law, adults aged 19–64 in Medicaid expansion states must show 80 hours a month of work, volunteering or education, starting by Jan 1, 2027, with exemptions for parents of children under 14, pregnant women, people with disabilities and others. KFF estimates about 18.5 million adults are subject to the rule; more than half of affected states will screen without disenrolling anyone through June 2027.",
-          "source": "Commonwealth Fund",
-          "date": "2026-12-22",
-          "url": "https://www.commonwealthfund.org/publications/explainer/2026/dec/work-requirements-medicaid-enrollees"
-        },
-        {
-          "title": "New Congress: Jeffries set to become House speaker, Schumer returns as Senate majority leader",
-          "summary": "Hakeem Jeffries is due to become the first Black speaker of the House and Chuck Schumer returns as Senate majority leader as the new Congress convenes.",
-          "source": "AP via WHAV",
+          "title": "Ukraine New Year truce ends; both sides report violations",
+          "summary": "The 48-hour ceasefire ran to 11:01 pm Kyiv time on Jan 1. Russia's defence ministry claimed 420 Ukrainian violations, while Ukraine's General Staff reported 114 combat engagements and a child killed by a drone in Kharkiv region. Prisoner swaps of 350 each took place on Dec 30 and 31, and another of about 500 is tentatively set for Jan 7.",
+          "source": "The Independent (via Newswav)",
           "date": "2027-01-01",
-          "url": "https://whav.net/2027/01/01/jan-1-national-world-news-summary/"
+          "url": "https://newswav.com/article/ukraine-russia-war-latest-moscow-accused-of-breaking-new-year-s-ceasefire-w-A2612_NUWtDb"
         },
         {
           "title": "California storm: tornado near Los Angeles; Rose Parade moved to Saturday",
@@ -200,13 +186,6 @@
           "source": "AP via WHAV",
           "date": "2027-01-01",
           "url": "https://whav.net/2027/01/01/jan-1-national-world-news-summary/"
-        },
-        {
-          "title": "Russia and Ukraine begin two-day New Year truce; final 350-for-350 prisoner swap",
-          "summary": "The ceasefire runs Dec 31–Jan 1, with a further two-day truce planned for Jan 6–7 and US European Command monitoring. The day before, a strike on Lgov in Russia's Kursk region killed 23 people, according to the regional governor; Ukraine has not commented, and an alternative account blaming air defence is unconfirmed.",
-          "source": "Meduza",
-          "date": "2026-12-31",
-          "url": "https://meduza.io/en/feature/2026/12/31/moscow-and-kyiv-begin-new-year-s-truce-a-day-after-ukrainian-strike-kills-23-in-russian-city"
         }
       ]
     },
@@ -214,39 +193,39 @@
       "name": "Sports",
       "items": [
         {
-          "title": "Broncos (11-4) at Patriots Sunday Jan 3, 7:20 pm CT (Sunday Night Football)",
-          "summary": "Denver has clinched a playoff berth and is competing with Jacksonville for the AFC No. 2 seed. On Wednesday OLB Jonathon Cooper (ankle) was limited, LB Alex Singleton (ankle) did not practice, and DL Sai'vion Jones and OT Frank Crum were designated to return from injured reserve. For New England (8-7), Drake Maye (fibula) did not practice and Tommy DeVito is expected to start.",
-          "source": "Yahoo Sports (SI)",
+          "title": "Broncos (11-4) at Patriots (8-7), Sun Jan 3, 7:20 pm CT on NBC",
+          "summary": "Denver can clinch the AFC West if Kansas City loses to the Chargers on Saturday; it can no longer take the AFC No. 1 seed after the Christmas Day loss to Buffalo. New England holds the last AFC wild-card spot and will start Tommy DeVito, with Drake Maye out with a fractured fibula.",
+          "source": "CBS Sports (AP)",
           "date": "2026-12-31",
-          "url": "https://sports.yahoo.com/nfl/articles/broncos-open-patriots-week-wave-000122434.html"
+          "url": "https://www.cbssports.com/nfl/news/broncos-patriots-clash-in-afc-title-rematch-with-playoff-stakes/"
         },
         {
-          "title": "Texans (6-9) at Packers (8-7) Monday Jan 4, 7:15 pm CT",
-          "summary": "Houston is out of playoff contention and comes off a 17-13 win at Philadelphia; Green Bay lost 21-19 at Chicago. The game at Lambeau Field is on ESPN, per Covers.",
-          "source": "Roll Coverage",
+          "title": "Texans (6-9) at Packers (8-7), Mon Jan 4, 7:15 pm CT on ABC/ESPN",
+          "summary": "Houston is eliminated, ending a run of three straight playoff trips; it won 17-13 at Philadelphia on Dec 24. Green Bay lost 21-19 at Chicago and needs two wins plus two Seattle losses to reach the playoffs. The Packers lead the series 5-1.",
+          "source": "FOX Sports (AP)",
           "date": "2026-12-31",
-          "url": "https://rollcoverage.com/game/59345"
+          "url": "https://www.foxsports.com/articles/nfl/packers-dont-know-whether-theyll-remain-in-playoff-hunt-when-they-host-texans-on-monday-night"
         },
         {
-          "title": "United Cup opens in Perth: Croatia beat Kazakhstan 2-1",
-          "summary": "Dino Prižmić beat Alexandr Shevchenko 4-6, 6-3, 6-4, Yulia Putintseva levelled by beating Donna Vekić 7-5, 6-3, and Vekić and Mate Pavić won the mixed doubles 6-4, 2-6, 10-3. Group stage runs to Jan 6; the final is in Sydney on Jan 10.",
-          "source": "Tennis Temple",
-          "date": "2027-01-01",
-          "url": "https://en.tennistemple.com/actu/croatia-beats-kazakhstan-in-united-cup-season/UjLnj"
+          "title": "United Cup: Gauff beats Putintseva 6-1, 6-1; USA lead Kazakhstan 1-0",
+          "summary": "World No. 4 Coco Gauff won in 64 minutes in Perth, taking her United Cup record to 9-1. Ben Shelton was next against Alexander Shevchenko; Gauff plays Donna Vekić on Monday.",
+          "source": "ATP Tour",
+          "date": "2027-01-02",
+          "url": "https://www.atptour.com/en/news/usa-kazakhstan-united-cup-2027-saturday"
         },
         {
-          "title": "United Cup Jan 2: USA play Kazakhstan in Perth",
-          "summary": "Group A continues with Coco Gauff vs Yulia Putintseva and Ben Shelton vs Aleksandr Shevchenko, plus mixed doubles, at 5 pm Perth time Saturday (3 am CT). In Sydney, France play Great Britain and Czechia play Greece, including Jiří Lehečka vs Stefanos Tsitsipas.",
-          "source": "Tennis Tour Calendar",
-          "date": "2027-01-01",
-          "url": "https://tennistourcalendar.com/?p=7451"
+          "title": "United Cup: Great Britain sweep France 3-0; Denmark beat Italy",
+          "summary": "In Sydney, Emma Raducanu beat Diane Parry 7-5, 6-4 and Arthur Fery beat Geoffrey Blancaneaux 6-0, 6-0 after Arthur Fils withdrew ill. In Perth, Clara Tauson beat Elisabetta Cocciaretto 6-4, 1-6, 6-3 and Holger Rune beat Flavio Cobolli 6-4, 7-6(4). Quarterfinals are Jan 6–8, final Jan 10.",
+          "source": "Swikblog",
+          "date": "2027-01-02",
+          "url": "https://swikblog.com/united-cup-2027-results-standings/"
         },
         {
-          "title": "Brisbane and Auckland events start Jan 3; Australian Open Jan 17–31",
-          "summary": "Aryna Sabalenka has won the last two Brisbane women's titles and Daniil Medvedev is the men's defending champion; both Brisbane singles finals are on Jan 10. Adelaide and Hobart follow, with finals on Jan 16, and the Australian Open women's singles final is on Jan 30.",
+          "title": "Brisbane International starts Jan 3; Rybakina top seed",
+          "summary": "Elena Rybakina, Mirra Andreeva and two-time defending champion Aryna Sabalenka are the top three seeds in the 48-player draw. The singles final is Jan 10 (Brisbane time); the champion earns 500 points and $214,530.",
           "source": "WTA",
-          "date": "2026-12-28",
-          "url": "https://www.wtatennis.com/news/4623711/australian-swing-2027-preview-everything-you-need-to-know-dates-draws-prize-money"
+          "date": "2026-12-30",
+          "url": "https://www.wtatennis.com/news/4624459/brisbane-international-2027-preview-everything-you-need-to-know-dates-draws-prize-money"
         }
       ]
     }
